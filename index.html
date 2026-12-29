@@ -1282,6 +1282,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         .gx-simple #productModal .modal-simulador, .gx-simple #productModal .quantidade-container,
         .gx-simple #modalOpcoesContainer, .gx-simple #tabelaPrecosContainer { display:none!important; }
         .gx-simple #modalAddCartBtn { min-height:46px; }
+        .gx-simple #productModal #modalDescCollapse { display:block; max-height:none; overflow:visible; opacity:1; }
+        .gx-simple #gxProductInfoTitle { color:var(--cor-texto); font-size:1rem; margin:14px 0 8px; }
+        .gx-simple #modalDesc { text-align:left; line-height:1.6; overflow-wrap:anywhere; }
+        .gx-simple #modalDesc p { margin:0 0 10px; }
+        .gx-simple #modalDesc ul, .gx-simple #modalDesc ol { margin:8px 0 12px; padding-left:22px; }
+        .gx-simple #modalDesc li { margin:5px 0; }
+        .gx-simple #productModal .modal-gallery { display:flex; flex-wrap:nowrap; overflow-x:auto; scroll-snap-type:x mandatory; }
+        .gx-simple #productModal .modal-gallery img { flex:0 0 100%; width:100%; max-width:100%; object-fit:contain; scroll-snap-align:center; }
+        .gx-simple #gxProductPhotoHint, .gx-simple .gx-want-help { font-size:.85rem; opacity:.8; margin:6px 0 10px; line-height:1.4; }
+        .gx-simple #gxWantProduct { display:flex; align-items:center; justify-content:center; width:100%; min-height:50px; text-decoration:none; }
+        .gx-simple #modalAddCartBtn { display:block; width:100%; margin:8px 0 0; background:transparent; color:var(--cor-texto); border:1px solid var(--vidro-borda); box-shadow:none; font:inherit; font-size:.9rem; }
+        .gx-simple #productModal #contadorAoVivo, .gx-simple #productModal #avaliacoesContainer,
+        .gx-simple #productModal #sugestoesContainer, .gx-simple #gxLegacyShare { display:none; }
         .gx-simple.modo-claro .easy-order-box { background:var(--vidro-fundo); }
         .gx-simple.modo-claro .gx-inline-error { color:#ae1b46; }
         @media(max-width:900px) { .gx-category-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } }
@@ -1348,19 +1361,20 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     </div>
 
     <!-- 🔥 MODAL DO PRODUTO COM BOTÃO DE DETALHES EXPANSÍVEL E DIMENSÕES -->
-    <div id="productModal">
+    <div id="productModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
         <div class="modal-box">
-            <button class="close-modal" onclick="fecharModal()">×</button>
+            <button class="close-modal" onclick="fecharModal()" aria-label="Fechar informações do item">×</button>
             <div id="modalGallery" class="modal-gallery"></div>
+            <p id="gxProductPhotoHint" hidden>Deslize para ver mais fotos.</p>
             <div id="modalVideoGudyx" class="modal-video-gudyx" style="display:none;"></div>
             <h2 id="modalTitle">Título</h2>
+            <div id="modalPriceContainer"></div>
+            <div id="modalPrecoProgressivo" class="modal-desc-progressivo"></div>
 
             <!-- 🔥 BOTÃO E ÁREA DE DETALHES (Colapsável) -->
             <div class="detalhes-container">
-                <button id="btnDetalhes" class="btn-detalhes" onclick="toggleDetalhes()">
-                    📖 Detalhes do Produto <i class="fas fa-chevron-down"></i>
-                </button>
-                <div id="modalDescCollapse" class="desc-collapse">
+                <h3 id="gxProductInfoTitle">Informações do item</h3>
+                <div id="modalDescCollapse" class="desc-collapse open">
                     <div id="modalDesc" class="modal-desc"></div>
                 </div>
             </div>
@@ -1371,9 +1385,6 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             </div>
             <!-- FIM DIMENSÕES -->
 
-            <div id="modalPriceContainer"></div>
-            <div id="modalPrecoProgressivo" class="modal-desc-progressivo"></div>
-
             <div id="tabelaPrecosContainer" class="tabela-precos-container" style="display:none;">
                 <h4>📊 Preço por Quantidade</h4>
                 <div id="tabelaPrecosGrid" class="tabela-precos-grid"></div>
@@ -1382,12 +1393,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             <div class="modal-opcoes" id="modalOpcoesContainer"><label>🔧 Opções adicionais:</label><div id="modalOpcoesList"></div></div>
             <div class="modal-simulador"><label>📊 Simular Atacado</label><div class="simulador-inputs"><input type="number" id="simuladorQtd" min="1" placeholder="Ex: 20"><button onclick="simularAtacado()" class="btn-simular">Simular</button></div><div id="resultadoSimulacao"></div></div>
             <div class="quantidade-container"><label>Quantidade:</label><div class="qtd-control"><button onclick="alterarQuantidade(-1)">−</button><span id="qtdModal">1</span><button onclick="alterarQuantidade(1)">+</button></div></div>
-            <div id="modalButtonsContainer"><button id="modalAddCartBtn" class="btn-add-cart-modal" onclick="addToCartFromModal()"><i class="fas fa-cart-plus"></i> Adicionar ao carrinho</button></div>
+            <div id="modalButtonsContainer">
+                <a id="gxWantProduct" class="btn-add-cart-modal" target="_blank" rel="noopener">Eu quero — falar no WhatsApp</a>
+                <p class="gx-want-help">A mensagem já vai com este item. Você só precisa enviar no WhatsApp.</p>
+                <button id="modalAddCartBtn" type="button" class="gx-secondary" onclick="addToCartFromModal()">Adicionar ao meu pedido</button>
+            </div>
             <div id="modalStockStatus" class="stock-status"></div>
             <div class="contador-ao-vivo" id="contadorAoVivo"></div>
             <div class="avaliacoes-container" id="avaliacoesContainer"><h4>⭐ Avaliações</h4><div id="avaliacoesList"></div></div>
             <div class="sugestoes-container" id="sugestoesContainer"><h4>🛒 Quem comprou também comprou</h4><div class="sugestoes-grid" id="sugestoesGrid"></div></div>
-            <div style="margin-top:15px;display:flex;gap:10px;flex-wrap:wrap;"><button onclick="compartilharProduto()" style="padding:8px 16px;background:rgba(255,255,255,0.1);border:1px solid var(--vidro-borda);border-radius:20px;color:var(--cor-texto);cursor:pointer;transition:var(--transicao);"><i class="fas fa-share-alt"></i> Compartilhar</button></div>
+            <div id="gxLegacyShare" style="margin-top:15px;display:flex;gap:10px;flex-wrap:wrap;"><button onclick="compartilharProduto()" style="padding:8px 16px;background:rgba(255,255,255,0.1);border:1px solid var(--vidro-borda);border-radius:20px;color:var(--cor-texto);cursor:pointer;transition:var(--transicao);"><i class="fas fa-share-alt"></i> Compartilhar</button></div>
         </div>
     </div>
 
@@ -1909,6 +1924,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         // 🔥 FUNÇÃO PARA FECHAR TODOS OS MODAIS/DRAWERS
         function closeAllModals() {
             fecharPedidoFacil();
+            if(document.getElementById('productModal').classList.contains('active')) fecharModal();
             document.querySelectorAll('#productModal.active, #agendamentoModal.active, #avaliacaoModal.active, #faqModal.active, #raspadinhaModal.active, #lightboxOverlay.active, #tourOverlay.active, #alertaContainer.active, #welcomeModal.active, #modalSobre.active, #modalContato.active').forEach(el => {
                 if(el) el.classList.remove('active');
             });
@@ -2140,7 +2156,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             helper.replaceChildren(); helper.style.display='none';
             if(!carrinho.length) {
                 const empty=document.createElement('div');empty.className='gx-empty';
-                empty.innerHTML='<strong>Seu pedido está vazio.</strong><p>Escolha um produto ou serviço e toque em “Escolher”.</p>';
+                empty.innerHTML='<strong>Seu pedido está vazio.</strong><p>Para juntar vários itens, abra “Ver informações” e toque em “Adicionar ao meu pedido”.</p>';
                 const button=document.createElement('button');button.type='button';button.className='gx-primary';button.textContent='Ver o catálogo';button.onclick=()=>navegarPara('homeScreen');empty.append(button);body.append(empty);totalEl.textContent=gxMoney(0);return;
             }
             carrinho.forEach(item=>{
@@ -2176,6 +2192,37 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         function gxText(value) { return String(value ?? ''); }
         function gxNormalize(value) { return gxText(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim(); }
         function gxEscape(value) { return gxText(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char])); }
+        let gxSharedProductOpened = null;
+        function gxProductURL(prod) {
+            const url=new URL(window.location.href);
+            url.search='';url.hash='';url.searchParams.set('produto',prod.id);
+            return url.href;
+        }
+        function gxWantMessage(prod) {
+            const service=gxTypeFor(prod)==='servicos';
+            return 'Olá! Eu quero '+(service?'este serviço':'este produto')+' da Gudyx:\n\n*'+gxText(prod.nome)+'*\nValor do catálogo: '+gxMoney(gxResolveProductUnitPrice(prod))+(prod.tipoItem==='kit'?' por kit':' por unidade')+'\n\n'+gxProductURL(prod)+'\n\nQuero combinar a quantidade e os detalhes.';
+        }
+        function gxWantURL(prod) { return 'https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(gxWantMessage(prod)); }
+        function gxClearProductLink() {
+            const url=new URL(window.location.href);
+            if(!url.searchParams.has('produto'))return;
+            url.searchParams.delete('produto');
+            window.history.replaceState(window.history.state,'',url.href);
+        }
+        function gxRenderProductDescription(prod) {
+            const container=document.getElementById('modalDesc');container.replaceChildren();
+            const parsed=new DOMParser().parseFromString(prod.descricao || '', 'text/html');
+            function append(node,parent) {
+                if(node.nodeType===3) {parent.append(document.createTextNode(node.textContent));return;}
+                if(node.nodeType!==1 || ['SCRIPT','STYLE','IFRAME','OBJECT','IMG'].includes(node.tagName))return;
+                const allowed=['P','DIV','UL','OL','LI','STRONG','B','EM','I','BR'];
+                const target=allowed.includes(node.tagName)?document.createElement(node.tagName==='DIV'?'p':node.tagName.toLowerCase()):parent;
+                if(target!==parent)parent.append(target);
+                for(const child of node.childNodes)append(child,target);
+            }
+            for(const node of parsed.body.childNodes)append(node,container);
+            if(!container.textContent.trim())container.textContent='Fale com a Gudyx para combinar os detalhes deste item.';
+        }
         function gxQty(value) { return Math.min(9999, Math.max(1, Math.floor(Number(value) || 1))); }
         function gxOptionsFor(prod) {
             const global = Array.isArray(configPrecificacao.servicos) ? configPrecificacao.servicos : [];
@@ -2718,13 +2765,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
             document.getElementById('modalTitle').textContent=prod.nome;
 
-            // 🔥 INJETAR DESCRIÇÃO DENTRO DO ACCORDION
-            const descContent = document.getElementById('modalDesc');
-            descContent.innerHTML = prod.descricao || 'Sem descrição adicional.';
-            document.getElementById('modalDescCollapse').classList.remove('open');
-            document.getElementById('btnDetalhes').textContent = '📖 Detalhes do Produto ';
-            document.getElementById('btnDetalhes').innerHTML += '<i class="fas fa-chevron-down"></i>';
-            document.getElementById('btnDetalhes').classList.remove('aberto');
+            gxRenderProductDescription(prod);
+            document.getElementById('modalDescCollapse').classList.add('open');
+            document.getElementById('gxWantProduct').href=gxWantURL(prod);
+            document.getElementById('gxWantProduct').setAttribute('aria-label','Eu quero '+prod.nome+' — falar no WhatsApp');
 
             // 🔥 EXIBIR DIMENSÕES
             const dimContainer = document.getElementById('modalDimensoesContainer');
@@ -2737,15 +2781,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             }
 
             document.getElementById('modalGallery').innerHTML = (prod.imagens?.length?prod.imagens:[getImagemPrincipal(prod)]).map(img=>`<img src="${img}" loading="lazy">`).join('');
+            document.getElementById('gxProductPhotoHint').hidden=!(prod.imagens?.length>1);
 
             const cartBtn = document.getElementById('modalAddCartBtn');
-            if(!isEmEstoque(prod)) { cartBtn.disabled=true; cartBtn.textContent='Esgotado'; } else { cartBtn.disabled=false; cartBtn.textContent='Escolher este item'; }
+            if(!isEmEstoque(prod)) { cartBtn.disabled=true; cartBtn.textContent='Esgotado'; } else { cartBtn.disabled=false; cartBtn.textContent='Adicionar ao meu pedido'; }
 
             document.getElementById('productModal').classList.add('active');
             mostrarMiniGluudyx();
-            renderizarAvaliacoes(prodId);
-            renderizarSugestoes(prodId);
-            document.getElementById('contadorAoVivo').textContent = `👀 ${Math.floor(Math.random()*5)+1} pessoas estão vendo este produto agora`;
+            document.getElementById('contadorAoVivo').textContent='';
+            document.getElementById('sugestoesGrid').replaceChildren();
 
             // 🔸 Renderizar a Tabela de Preços Progressivo
             const tabelaContainer = document.getElementById('tabelaPrecosContainer');
@@ -2905,6 +2949,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
         function fecharModal() {
             document.getElementById('productModal').classList.remove('active');
+            gxClearProductLink();
             const videoBox = document.getElementById('modalVideoGudyx');
             if (videoBox) { videoBox.innerHTML = ''; videoBox.style.display = 'none'; }
             esconderMiniGluudyx();
@@ -3027,14 +3072,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
         function comprarWhatsAppModal() {
             if(!produtoModalAtual || !isEmEstoque(produtoModalAtual)) return;
-            const q = parseInt(document.getElementById('qtdModal').textContent);
-            const p = isPromoActive(produtoModalAtual) ? produtoModalAtual.precoPromo : produtoModalAtual.preco;
-            const cat = dados.categorias.find(c => c.id === produtoModalAtual.categoriaId);
-            const ehServico = cat?.tipo === 'servicos';
-            const acao = ehServico ? 'Quero solicitar este serviço e combinar os detalhes.' : 'Quero encomendar este produto e combinar a retirada.';
-            const icone = ehServico ? '💻' : '🛍️';
-            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(`*Gudyx Custom*\n${icone} ${produtoModalAtual.nome}\n💰 ${p} x ${q}\n${acao}`)}`,'_blank');
-            fecharModal();
+            gxOpenWhatsApp(gxWantMessage(produtoModalAtual));
         }
 
         function carregarAvaliacoes() { avaliacoes = JSON.parse(localStorage.getItem('gudyx_avaliacoes')||'{}'); }
@@ -3233,6 +3271,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         }
         function carregarCategoriaPorHash() { gxRestoreRoute(); }
         function gxRestoreRoute() {
+            const sharedId=new URLSearchParams(window.location.search).get('produto');
+            if(sharedId && gxCatalogStatus==='ready' && gxSharedProductOpened!==sharedId) {
+                gxSharedProductOpened=sharedId;
+                const prod=dados.produtos.find(p=>p.id===sharedId);
+                if(prod) {
+                    const tipo=gxTypeFor(prod);
+                    selecionarCategoria(tipo,prod.categoriaId,false);
+                    const url=new URL(window.location.href);url.hash=tipo+'-categoria-'+prod.categoriaId;
+                    window.history.replaceState({screen:tipo+'Screen',categoriaId:prod.categoriaId},'',url.href);
+                    abrirModal(prod.id);return;
+                }
+                gxClearProductLink();mostrarToast('Este item não está mais no catálogo. Escolha uma categoria para ver as opções.','error');
+            }
             const hash=window.location.hash;
             const match=hash.match(/^#(produtos|servicos)-categoria-(.+)$/);
             if(match) {selecionarCategoria(match[1],match[2],false);return;}
@@ -3246,12 +3297,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             const imageButton=document.createElement('button');imageButton.type='button';imageButton.className='gx-product-image';imageButton.setAttribute('aria-label','Ver fotos e detalhes de '+prod.nome);imageButton.onclick=()=>abrirModal(prod.id);
             const image=document.createElement('img');image.src=getImagemPrincipal(prod);image.alt=prod.nome;image.loading='lazy';imageButton.append(image);
             const title=document.createElement('h3');title.textContent=prod.nome;
-            const type=document.createElement('span');type.className='gx-product-type';type.textContent=gxTypeFor(prod)==='servicos'?'Serviço · detalhes pelo WhatsApp':'Personalizado · retirada combinada';
             const price=document.createElement('div');price.className='gx-product-price';price.textContent=gxMoney(gxResolveProductUnitPrice(prod));
             const each=document.createElement('small');each.textContent='por unidade'+(gxOptionsFor(prod).length?' · adicionais à parte':'');price.append(each);
-            const choose=document.createElement('button');choose.type='button';choose.className='gx-primary';choose.textContent='Escolher';choose.setAttribute('aria-label','Escolher '+prod.nome);choose.onclick=()=>abrirPedidoFacil(prod.id);
-            const details=document.createElement('button');details.type='button';details.className='gx-link';details.textContent='Ver fotos e detalhes';details.onclick=()=>abrirModal(prod.id);
-            card.append(imageButton,title,type,price,choose,details);container.append(card);
+            const choose=document.createElement('a');choose.className='gx-primary';choose.textContent='Eu quero';choose.href=gxWantURL(prod);choose.target='_blank';choose.rel='noopener';choose.setAttribute('aria-label','Eu quero '+prod.nome+' — falar no WhatsApp');
+            const details=document.createElement('button');details.type='button';details.className='gx-link';details.textContent='Ver informações';details.onclick=()=>abrirModal(prod.id);
+            card.append(imageButton,title,price,choose,details);container.append(card);
         }
 
 
@@ -3374,7 +3424,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             if (logoCliques === 3) { document.getElementById('tourOverlay').classList.add('active'); tourAtual = 0; mostrarTourStep(); localStorage.removeItem('tour_feito'); }
         });
 
-        function compartilharProduto(){if(!produtoModalAtual)return;const url=window.location.href.split('?')[0]+'?produto='+produtoModalAtual.id;const text=`Olha esse produto da Gudyx: ${produtoModalAtual.nome} - R$ ${produtoModalAtual.preco}\n${url}`;if(navigator.share)navigator.share({title:produtoModalAtual.nome,text,url});else navigator.clipboard.writeText(text).then(()=>alert('Link copiado!'));}
+        function compartilharProduto(){if(!produtoModalAtual)return;const url=gxProductURL(produtoModalAtual);const text=gxWantMessage(produtoModalAtual);if(navigator.share)navigator.share({title:produtoModalAtual.nome,text,url});else navigator.clipboard.writeText(text).then(()=>alert('Link copiado!'));}
         function verificarDataTematica(){const hoje=new Date();const mes=hoje.getMonth()+1;const dia=hoje.getDate();if(mes===12&&dia===25){document.getElementById('mascoteImg').src='https://i.imgur.com/GLuudyx_natal.png';falarMascote('Olha meu visual natalino! 🎄');}}
         verificarDataTematica();
         window.addEventListener('scroll',()=>{document.querySelector('.btn-top').classList.toggle('visible',window.scrollY>300);});
