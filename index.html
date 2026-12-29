@@ -1202,7 +1202,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
     <!-- Complementos de usabilidade: mantém os estilos, a paleta e as imagens originais acima. -->
     <style id="gudyx-usabilidade-original">
-        .gx-simple [hidden] { display:none!important; }
+        body.gx-simple [hidden] { display:none!important; }
         .gx-simple *, .gx-simple *::before, .gx-simple *::after { box-sizing:border-box; }
         .gx-simple button, .gx-simple input, .gx-simple textarea { touch-action:manipulation; }
         .gx-simple :focus-visible { outline:3px solid var(--ciano-brilhante); outline-offset:3px; }
@@ -1231,6 +1231,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         .gx-simple .search-global button { width:auto; min-width:74px; min-height:44px; padding:8px 12px; border-radius:24px; font-size:.9rem; }
         .gx-simple .view-toggle { display:none; }
         .gx-simple .grid-categorias { display:flex!important; flex-wrap:wrap; gap:8px; padding:0; margin:8px 0; width:100%; overflow:visible; }
+        .gx-simple .grid-categorias.gx-category-index { display:grid!important; grid-template-columns:repeat(auto-fill,minmax(170px,1fr)); gap:16px; max-width:1100px; }
+        .gx-simple .grid-categorias[hidden], .gx-simple #stickyCategories[hidden] { display:none!important; }
+        .gx-simple .listagem-header h2 { min-width:0; overflow-wrap:anywhere; }
         .gx-chip { background:var(--vidro-fundo); color:var(--cor-texto); border:1px solid var(--vidro-borda); border-radius:28px; padding:10px 15px; min-height:44px; font:inherit; font-size:.9rem; cursor:pointer; }
         .gx-chip[aria-pressed="true"] { border-color:var(--ciano-brilhante); color:var(--ciano-brilhante); background:rgba(172,40,255,.22); box-shadow:0 0 12px rgba(0,242,254,.12); }
         .gx-filter-details { width:100%; max-width:1100px; border:1px solid var(--vidro-borda); background:var(--vidro-fundo); padding:10px 14px; border-radius:16px; }
@@ -1310,6 +1313,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             .gx-simple .gx-checkout-step input, .gx-simple .gx-checkout-step select { min-height:48px; min-width:0; }
             .gx-home-section, .gx-help-strip, #gxCatalogStatus { order:3; }
             .gx-category-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
+            .gx-simple .grid-categorias.gx-category-index { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; }
             .gx-category { min-height:150px; padding:14px 10px; }
             .gx-category img { width:72px; height:72px; }
             .gx-category b { font-size:.95rem; overflow-wrap:anywhere; }
@@ -1672,7 +1676,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
     <div class="screen" id="servicosScreen">
         <div class="listagem-screen">
-            <div class="listagem-header"><button class="btn-voltar" onclick="navegarPara('homeScreen')"><i class="fas fa-arrow-left"></i> Início</button><h2>Serviços e impressão</h2></div>
+            <div class="listagem-header"><button id="gxServicosBack" class="btn-voltar" onclick="navegarPara('homeScreen')"><i class="fas fa-arrow-left" aria-hidden="true"></i><span>Início</span></button><h2 id="gxServicosTitle">Serviços e impressão</h2></div>
             <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchServicos" aria-label="Buscar servicos" placeholder="Buscar serviços..." oninput="debounceBuscarServicos()"><button onclick="buscarItems('servicos')"><i class="fas fa-search"></i></button></div>
             <div id="servicosCategoriasContainer" class="grid-categorias"></div>
             <p id="gxServicosCount" class="gx-results-summary" role="status"></p>
@@ -1682,15 +1686,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
     <div class="screen" id="produtosScreen">
         <div class="listagem-screen">
-            <div class="listagem-header"><button class="btn-voltar" onclick="navegarPara('homeScreen')"><i class="fas fa-arrow-left"></i> Início</button><h2>Produtos personalizados</h2><div class="view-toggle"><button onclick="alternarVisualizacao('grid')" class="active" id="viewGrid"><i class="fas fa-th"></i> Grade</button><button onclick="alternarVisualizacao('lista')" id="viewList"><i class="fas fa-list"></i> Lista</button></div></div>
+            <div class="listagem-header"><button id="gxProdutosBack" class="btn-voltar" onclick="navegarPara('homeScreen')"><i class="fas fa-arrow-left" aria-hidden="true"></i><span>Início</span></button><h2 id="gxProdutosTitle">Produtos personalizados</h2><div class="view-toggle"><button onclick="alternarVisualizacao('grid')" class="active" id="viewGrid"><i class="fas fa-th"></i> Grade</button><button onclick="alternarVisualizacao('lista')" id="viewList"><i class="fas fa-list"></i> Lista</button></div></div>
             <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchProdutos" aria-label="Buscar produtos" placeholder="Buscar produtos..." oninput="debounceBuscarProdutos()"><button onclick="buscarItems('produtos')"><i class="fas fa-search"></i></button></div>
-            <details class="gx-filter-details"><summary>Ordenar ou filtrar por preço</summary><div class="filtros-container">
+            <details class="gx-filter-details" hidden><summary>Ordenar ou filtrar por preço</summary><div class="filtros-container">
                 <label>Ordenar:</label><select id="filtroOrdenacao" onchange="aplicarFiltros()"><option value="relevancia">Relevância</option><option value="menorPreco">Menor preço</option><option value="maiorPreco">Maior preço</option><option value="maisVendidos">Mais vendidos</option><option value="nome">Nome A-Z</option></select>
                 <div class="preco-range"><label>Preço:</label><input type="number" id="filtroPrecoMin" placeholder="Min" onchange="aplicarFiltros()"><span>–</span><input type="number" id="filtroPrecoMax" placeholder="Max" onchange="aplicarFiltros()"></div>
                 <button onclick="limparFiltros()" style="padding:6px 12px;background:rgba(255,255,255,0.1);border:1px solid var(--vidro-borda);border-radius:8px;color:var(--cor-texto);cursor:pointer;">Limpar</button>
             </div>
             </details>
-            <div id="stickyCategories"></div>
+            <div id="stickyCategories" hidden></div>
             <div id="produtosCategoriasContainer" class="grid-categorias"></div>
             <p id="gxProdutosCount" class="gx-results-summary" role="status"></p>
             <div id="produtosProdutosContainer" class="produtos-grid"></div>
@@ -3149,21 +3153,57 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             if(active==='produtosScreen' || active==='servicosScreen')carregarCategorias(active==='produtosScreen'?'produtos':'servicos');
         }
         function carregarCategorias(tipo) {
-            const container=document.getElementById(tipo==='produtos'?'produtosCategoriasContainer':'servicosCategoriasContainer');
-            container.replaceChildren();
-            const cats=dados.categorias.filter(c=>c.tipo===tipo);
-            for(const cat of [{id:null,nome:tipo==='produtos'?'Todos os produtos':'Todos os serviços'},...cats]) {
-                const button=document.createElement('button');button.type='button';button.className='gx-chip';button.textContent=cat.nome;
-                button.setAttribute('aria-pressed',String(cat.id===(categoriaSelecionada?.tipo===tipo?categoriaSelecionada.id:null)));
-                button.onclick=()=>selecionarCategoria(tipo,cat.id);container.append(button);
-            }
             gxRenderList(tipo);
+        }
+        function gxRenderCategoryIndex(tipo, container) {
+            container.replaceChildren();
+            container.className='grid-categorias gx-category-index';
+            for(const cat of dados.categorias.filter(c=>c.tipo===tipo)) {
+                const count=dados.produtos.filter(p=>p.categoriaId===cat.id).length;
+                if(!count)continue;
+                const button=document.createElement('button');button.type='button';button.className='gx-category';
+                if(cat.imagem){const img=document.createElement('img');img.src=cat.imagem;img.alt='';img.loading='lazy';button.append(img);}
+                else {const icon=document.createElement('span');icon.className='gx-category-icon';icon.textContent=tipo==='produtos'?'✦':'✎';icon.setAttribute('aria-hidden','true');button.append(icon);}
+                const name=document.createElement('b');name.textContent=cat.nome;
+                const number=document.createElement('small');number.textContent=count+' '+(count===1?'opção':'opções');
+                button.append(name,number);button.onclick=()=>selecionarCategoria(tipo,cat.id);container.append(button);
+            }
+            if(!container.childElementCount)gxEmpty(container,gxCatalogStatus==='loading'?'Carregando categorias…':'Nenhuma categoria disponível',gxCatalogStatus==='loading'?'Aguarde um instante.':'Volte ao início ou peça ajuda pelo WhatsApp.');
+        }
+        function gxListHeader(tipo,cat,query) {
+            const suffix=tipo==='produtos'?'Produtos':'Servicos';
+            const back=document.getElementById('gx'+suffix+'Back');
+            back.querySelector('span').textContent=cat || query?'Voltar às categorias':'Início';
+            back.onclick=cat || query?()=>gxVoltarCategorias(tipo):()=>navegarPara('homeScreen');
+            document.getElementById('gx'+suffix+'Title').textContent=cat?cat.nome:query?'Resultado da busca':tipo==='produtos'?'Produtos personalizados':'Serviços e impressão';
+            const input=document.getElementById('search'+suffix);
+            input.placeholder=cat?'Buscar nesta categoria…':tipo==='produtos'?'Buscar produtos…':'Buscar serviços…';
+        }
+        function gxVoltarCategorias(tipo) {
+            clearTimeout(tipo==='produtos'?debounceTimerProd:debounceTimerServ);
+            document.getElementById('filtroPrecoMin').value='';document.getElementById('filtroPrecoMax').value='';document.getElementById('filtroOrdenacao').value='relevancia';
+            selecionarCategoria(tipo,null);
         }
         function gxRenderList(tipo) {
             const container=document.getElementById(tipo==='produtos'?'produtosProdutosContainer':'servicosProdutosContainer');
+            const categories=document.getElementById(tipo==='produtos'?'produtosCategoriasContainer':'servicosCategoriasContainer');
             const input=document.getElementById(tipo==='produtos'?'searchProdutos':'searchServicos');
             const query=input.value.trim();
-            let items=dados.produtos.filter(p=>gxTypeFor(p)===tipo && (!categoriaSelecionada || categoriaSelecionada.tipo!==tipo || !categoriaSelecionada.id || p.categoriaId===categoriaSelecionada.id) && gxMatches(p,query));
+            const selectedId=categoriaSelecionada?.tipo===tipo?categoriaSelecionada.id:null;
+            const cat=dados.categorias.find(c=>c.id===selectedId && c.tipo===tipo);
+            const title=document.getElementById(tipo==='produtos'?'gxProdutosCount':'gxServicosCount');
+            gxListHeader(tipo,cat,query);
+            container.replaceChildren();
+            document.getElementById('paginacaoContainer').replaceChildren();
+            if(!selectedId && !query) {
+                categories.hidden=false;container.hidden=true;
+                title.textContent='Escolha uma categoria.';
+                gxRenderCategoryIndex(tipo,categories);
+                return;
+            }
+            // Uma categoria de cada vez: as demais opções saem da tela por completo.
+            categories.replaceChildren();categories.hidden=true;container.hidden=false;
+            let items=dados.produtos.filter(p=>gxTypeFor(p)===tipo && (!selectedId || p.categoriaId===selectedId) && gxMatches(p,query));
             if(tipo==='produtos') {
                 const min=document.getElementById('filtroPrecoMin').value,max=document.getElementById('filtroPrecoMax').value;
                 items=items.filter(p=>(min===''||gxResolveProductUnitPrice(p)>=Number(min)) && (max===''||gxResolveProductUnitPrice(p)<=Number(max)));
@@ -3173,14 +3213,11 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
                 if(sort==='maisVendidos')items.sort((a,b)=>(b.cliques||0)-(a.cliques||0));
                 if(sort==='nome')items.sort((a,b)=>gxText(a.nome).localeCompare(gxText(b.nome),'pt-BR'));
             }
-            container.replaceChildren();container.className='produtos-grid';container.style.display='grid';
-            const title=document.getElementById(tipo==='produtos'?'gxProdutosCount':'gxServicosCount');
-            const cat=dados.categorias.find(c=>c.id===categoriaSelecionada?.id && c.tipo===tipo);
-            title.textContent=(cat?cat.nome+' · ':'')+items.length+' '+(items.length===1?'item':'itens')+(query?' para “'+query+'”':'');
+            container.className='produtos-grid';container.style.display='grid';
+            title.textContent=items.length+' '+(items.length===1?'opção':'opções')+(query?' para “'+query+'”':'');
             items.slice(0,gxListLimits[tipo]).forEach((prod,index)=>renderizarCardProduto(prod,container,index));
-            if(!items.length)gxEmpty(container,gxCatalogStatus==='loading'?'Carregando itens…':'Nenhum item encontrado',gxCatalogStatus==='loading'?'Aguarde um instante.':'Tente outra palavra ou veja todas as categorias.',gxCatalogStatus==='loading'?null:{label:'Ver todos',run:()=>{input.value='';limparFiltros();selecionarCategoria(tipo,null);}});
+            if(!items.length)gxEmpty(container,gxCatalogStatus==='loading'?'Carregando itens…':'Nenhum item encontrado',gxCatalogStatus==='loading'?'Aguarde um instante.':'Tente outra palavra ou volte às categorias.',gxCatalogStatus==='loading'?null:{label:'Voltar às categorias',run:()=>gxVoltarCategorias(tipo)});
             gxRenderMore(container,items.length,gxListLimits[tipo],()=>{gxListLimits[tipo]+=24;gxRenderList(tipo);});
-            document.getElementById('paginacaoContainer').replaceChildren();
         }
         function aplicarFiltros() { gxListLimits.produtos=24;gxRenderList('produtos'); }
         function limparFiltros() { document.getElementById('filtroPrecoMin').value='';document.getElementById('filtroPrecoMax').value='';document.getElementById('filtroOrdenacao').value='relevancia';gxRenderList('produtos'); }
