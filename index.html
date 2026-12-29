@@ -32,7 +32,7 @@
         #cartDrawerOverlay { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); backdrop-filter:blur(4px); z-index:99999; display:none; opacity:0; transition:opacity 0.4s; } #cartDrawerOverlay.active { display:block; opacity:1; } #cartDrawer { position:fixed; top:0; right:-420px; width:400px; max-width:90vw; height:100vh; background:var(--vidro-fundo); backdrop-filter:blur(16px); border-left:1px solid var(--vidro-borda); z-index:100000; transition:right 0.4s; display:flex; flex-direction:column; box-shadow:-10px 0 40px rgba(0,0,0,0.6); } #cartDrawer.open { right:0; } .cart-drawer-header { display:flex; justify-content:space-between; align-items:center; padding:20px 25px; border-bottom:1px solid var(--vidro-borda); } .cart-drawer-header h3 { font-size:1.4rem; font-weight:600; } .cart-drawer-header .close-drawer { font-size:1.8rem; cursor:pointer; background:none; border:none; color:var(--cor-texto); transition:var(--transicao); } .cart-drawer-header .close-drawer:hover { transform:rotate(90deg); color:var(--rosa-neon); } .cart-drawer-body { flex:1; overflow-y:auto; padding:10px 20px; } .cart-drawer-body .cart-empty { text-align:center; opacity:0.6; padding:40px 0; font-size:1.1rem; } .cart-drawer-item { display:flex; align-items:center; gap:12px; padding:12px 0; border-bottom:1px solid var(--vidro-borda); } .cart-drawer-item .item-img { width:50px; height:50px; border-radius:8px; object-fit:cover; border:1px solid var(--vidro-borda); } .cart-drawer-item .item-info { flex:1; } .cart-drawer-item .item-info h4 { font-size:0.9rem; font-weight:500; } .cart-drawer-item .item-info .item-price { font-size:0.85rem; opacity:0.7; } .cart-drawer-item .item-actions { display:flex; align-items:center; gap:5px; } .cart-drawer-item .item-actions button { width:26px; height:26px; border-radius:50%; border:1px solid var(--vidro-borda); background:rgba(255,255,255,0.05); color:var(--cor-texto); cursor:pointer; transition:var(--transicao); font-size:0.9rem; display:flex; align-items:center; justify-content:center; } .cart-drawer-item .item-actions button:hover { background:rgba(172,40,255,0.2); } .cart-drawer-item .item-actions .qtd { font-size:0.9rem; font-weight:600; min-width:20px; text-align:center; } .cart-drawer-item .item-actions .btn-remove { background:#ff4455; border:none; } .cart-drawer-item .item-actions .btn-remove:hover { background:#cc1122; } .cupom-container { padding:10px 20px; border-top:1px solid var(--vidro-borda); display:flex; gap:10px; align-items:center; flex-wrap:wrap; } .cupom-container input { flex:1; padding:8px; border-radius:8px; border:1px solid var(--vidro-borda); background:rgba(255,255,255,0.05); color:var(--cor-texto); min-width:120px; } .cupom-container button { padding:8px 16px; background:linear-gradient(135deg,#a028ff,#00f2fe); color:#fff; border:none; border-radius:20px; cursor:pointer; transition:var(--transicao); } .cupom-container button:hover { transform:scale(1.05); } .cupom-msg { font-size:0.8rem; padding:0 20px 10px; } .cupom-msg.success { color:var(--ciano-brilhante); } .cupom-msg.error { color:#ff4455; } .cart-drawer-footer { padding:15px 25px; border-top:1px solid var(--vidro-borda); } .cart-drawer-footer .cart-total { font-size:1.3rem; font-weight:700; margin-bottom:10px; color:var(--amarelo-neon); text-align:right; } .cart-drawer-footer .cart-actions { display:flex; gap:10px; justify-content:center; flex-wrap:wrap; } .cart-drawer-footer .cart-actions .btn-agendar-finalizar { padding:12px 25px; color:#fff; border-radius:50px; font-weight:700; border:none; cursor:pointer; transition:var(--transicao); font-size:1rem; text-align:center; flex:1; background: linear-gradient(135deg, #a028ff, #00f2fe); } .cart-drawer-footer .cart-actions .btn-continuar-comprando { padding:12px 20px; background:rgba(255,255,255,0.1); color:#fff; border-radius:50px; font-weight:500; border:1px solid var(--vidro-borda); cursor:pointer; transition:var(--transicao); font-size:1rem; flex:0.6; text-align:center; } .cart-drawer-footer .cart-actions .btn-clear-cart { padding:12px 20px; background:#ff4455; color:#fff; border-radius:50px; font-weight:700; border:none; cursor:pointer; transition:var(--transicao); font-size:1rem; flex:0.5; text-align:center; } .cart-drawer-footer .cart-actions .btn-clear-cart:hover { transform:scale(1.05); } #favDrawerOverlay { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.6); backdrop-filter:blur(4px); z-index:99998; display:none; opacity:0; transition:opacity 0.4s; } #favDrawerOverlay.active { display:block; opacity:1; } #favDrawer { position:fixed; top:0; right:-420px; width:400px; max-width:90vw; height:100vh; background:var(--vidro-fundo); backdrop-filter:blur(16px); border-left:1px solid var(--vidro-borda); z-index:99999; transition:right 0.4s; display:flex; flex-direction:column; box-shadow:-10px 0 40px rgba(0,0,0,0.6); } #favDrawer.open { right:0; } .btn-share-fav { padding:10px 20px; background:var(--ciano-brilhante); color:#000; border:none; border-radius:20px; cursor:pointer; font-weight:600; margin:10px 20px; transition:0.3s; } .btn-share-fav:hover { transform:scale(1.05); } #stickyCategories { position:sticky; top:0; z-index:100; background:var(--vidro-fundo); backdrop-filter:blur(12px); border-bottom:1px solid var(--vidro-borda); padding:10px 15px; display:flex; gap:12px; overflow-x:auto; white-space:nowrap; -webkit-overflow-scrolling:touch; width:100%; max-width:1100px; margin:0 auto; border-radius:0 0 20px 20px; } #stickyCategories button { background:rgba(255,255,255,0.05); border:1px solid var(--vidro-borda); border-radius:30px; padding:6px 18px; color:var(--cor-texto); font-size:0.85rem; cursor:pointer; transition:var(--transicao); flex-shrink:0; } #stickyCategories button:hover { background:rgba(172,40,255,0.2); } #stickyCategories button.active { background:linear-gradient(135deg,#a028ff,#00f2fe); color:#fff; border-color:transparent; } #stickyCategories::-webkit-scrollbar { height:4px; } #stickyCategories::-webkit-scrollbar-thumb { background:var(--vidro-borda); border-radius:10px; } .view-toggle { display:flex; gap:8px; align-items:center; margin-left:auto; } .view-toggle button { background:rgba(255,255,255,0.05); border:1px solid var(--vidro-borda); border-radius:8px; padding:8px 14px; color:var(--cor-texto); cursor:pointer; transition:var(--transicao); font-size:0.9rem; } .view-toggle button.active { background:rgba(172,40,255,0.3); border-color:var(--ciano-brilhante); } .view-toggle button:hover { background:rgba(172,40,255,0.2); } .produtos-grid.lista { display:flex; flex-direction:column; gap:12px; } .produtos-grid.lista .produto-card { display:flex; flex-direction:row; align-items:center; gap:15px; padding:12px 18px; text-align:left; border-radius:12px; min-height:auto; } .produtos-grid.lista .produto-card img { width:80px; height:80px; flex-shrink:0; border-radius:8px; } .produtos-grid.lista .produto-card .info-lista { flex:1; display:flex; flex-direction:column; gap:4px; } .produtos-grid.lista .produto-card .info-lista h5 { font-size:1.1rem; } .produtos-grid.lista .produto-card .info-lista .descricao { font-size:0.9rem; } .produtos-grid.lista .produto-card .info-lista .preco { font-size:1.2rem; } .produtos-grid.lista .produto-card .botoes-lista { display:flex; gap:8px; flex-wrap:wrap; } .produtos-grid.lista .produto-card .botoes-lista .btn-add-cart, .produtos-grid.lista .produto-card .botoes-lista .btn-wa-card { margin-top:0; padding:6px 14px; font-size:0.8rem; } .filtros-container { display:flex; gap:10px; flex-wrap:wrap; align-items:center; width:100%; max-width:1100px; margin:10px auto; } .filtros-container select, .filtros-container input { padding:6px 12px; border-radius:8px; border:1px solid var(--vidro-borda); background:rgba(255,255,255,0.05); color:var(--cor-texto); font-size:0.85rem; } .filtros-container .preco-range { display:flex; gap:5px; align-items:center; } .filtros-container .preco-range input { width:70px; } .filtros-container label { font-size:0.8rem; opacity:0.7; } .paginacao-container { display:flex; gap:8px; justify-content:center; padding:15px 0; flex-wrap:wrap; width:100%; max-width:1100px; } .paginacao-container button { padding:6px 14px; border-radius:8px; border:1px solid var(--vidro-borda); background:rgba(255,255,255,0.05); color:var(--cor-texto); cursor:pointer; transition:var(--transicao); } .paginacao-container button:hover { background:rgba(172,40,255,0.2); } .paginacao-container button.active { background:linear-gradient(135deg,#a028ff,#00f2fe); color:#fff; border-color:transparent; } .float-cart { position:fixed; bottom:30px; right:20px; background:linear-gradient(135deg,#a028ff,#00f2fe); color:#fff; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.8rem; box-shadow:0 4px 20px rgba(0,0,0,0.5); z-index:9998; cursor:pointer; transition:var(--transicao); } .float-cart:hover { transform:scale(1.1); } .cart-badge { position:absolute; top:-5px; right:-5px; background:#ff4455; color:#fff; border-radius:50%; width:24px; height:24px; font-size:0.8rem; display:flex; align-items:center; justify-content:center; font-weight:700; } .float-wa { position:fixed; bottom:100px; right:20px; background:#25D366; color:#fff; width:60px; height:60px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:2rem; box-shadow:0 4px 20px rgba(0,0,0,0.5); z-index:50; text-decoration:none; transition:var(--transicao); animation: waPulse 2s infinite; } .float-wa:hover { transform:scale(1.1); box-shadow:0 0 40px rgba(37,211,102,0.5); } .float-fav { position:fixed; bottom:100px; right:90px; background:linear-gradient(135deg,#a028ff,#00f2fe); color:#fff; width:50px; height:50px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.5rem; box-shadow:0 4px 20px rgba(0,0,0,0.5); z-index:9998; cursor:pointer; transition:0.3s; } .float-fav:hover { transform:scale(1.1); } .float-raspadinha { position:fixed; bottom:100px; right:155px; background:linear-gradient(135deg,#ffd700,#ff8800); color:#000; width:50px; height:50px; border-radius:50%; display:none; align-items:center; justify-content:center; font-size:1.5rem; box-shadow:0 4px 20px rgba(0,0,0,0.5); z-index:9998; cursor:pointer; transition:0.3s; } .float-raspadinha:hover { transform:scale(1.1); } .btn-top { position:fixed; bottom:175px; right:20px; background:rgba(172,40,255,0.5); backdrop-filter:blur(8px); color:#fff; width:50px; height:50px; border-radius:50%; display:flex; align-items:center; justify-content:center; font-size:1.5rem; cursor:pointer; z-index:50; transition:var(--transicao); opacity:0; visibility:hidden; border:1px solid var(--vidro-borda); animation: pulseTopBtn 2s infinite; } .btn-top.visible { opacity:1; visibility:visible; } .btn-top:hover { background:rgba(172,40,255,0.8); } .footer { position:fixed; bottom:0; left:0; width:100%; background:rgba(11,4,28,0.8); backdrop-filter:blur(8px); border-top:1px solid var(--vidro-borda); padding:10px 20px; text-align:center; font-size:0.8rem; color:rgba(255,255,255,0.5); z-index:10; display:flex; justify-content:center; align-items:center; gap:15px; flex-wrap:wrap; } .footer .visit-counter { color:var(--ciano-brilhante); font-weight:600; } .selo-seguranca { display:flex; align-items:center; gap:5px; color:var(--ciano-brilhante); font-size:0.8rem; } #trailContainer { position:fixed; top:0; left:0; width:100%; height:100%; pointer-events:none; z-index:9998; display:none; } #trailContainer.active { display:block; } #peekingHead { position:fixed; bottom:20px; right:20px; z-index:999999; display:none; cursor:pointer; flex-direction:column; align-items:center; animation:peekingFloat 2s ease-in-out infinite; transition:transform 0.3s; } #peekingHead.active { display:flex; } #peekingHead:hover { transform:scale(1.05); } @keyframes peekingFloat { 0%,100% { transform:translateY(0); } 50% { transform:translateY(-10px); } } #peekingHead img { width:80px; height:80px; border-radius:50%; border:2px solid var(--ciano-brilhante); box-shadow:0 0 30px rgba(172,40,255,0.6); } .peeking-fala { background:rgba(11,4,28,0.9); backdrop-filter:blur(8px); border:1px solid var(--vidro-borda); border-radius:16px; padding:8px 14px; font-size:0.8rem; color:#fff; margin-bottom:10px; text-align:center; max-width:200px; box-shadow:0 0 20px rgba(172,40,255,0.4); position:relative; } .peeking-fala::after { content:''; position:absolute; bottom:-10px; left:50%; transform:translateX(-50%); border:6px solid transparent; border-top-color:rgba(11,4,28,0.9); } #firstVisitPopup { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); backdrop-filter:blur(8px); z-index:999999; display:none; justify-content:center; align-items:center; animation:fadeInPopup 0.5s ease; } #firstVisitPopup.active { display:flex; } @keyframes fadeInPopup { from { opacity:0; transform:scale(0.9); } to { opacity:1; transform:scale(1); } } .popup-box { background:var(--vidro-fundo); backdrop-filter:blur(16px); border:1px solid var(--vidro-borda); border-radius:24px; padding:40px; max-width:450px; width:90%; text-align:center; box-shadow:0 0 60px rgba(172,40,255,0.4); position:relative; } .popup-box h2 { font-size:1.8rem; margin-bottom:10px; color:var(--amarelo-neon); } .popup-box p { font-size:1rem; opacity:0.8; margin-bottom:20px; } .popup-box .cupom-box { background:rgba(255,255,255,0.05); border:1px dashed var(--ciano-brilhante); border-radius:12px; padding:12px; font-size:1.4rem; font-weight:700; color:var(--ciano-brilhante); margin-bottom:20px; cursor:pointer; } .popup-box .btn-fechar-popup { background:rgba(255,255,255,0.1); border:none; color:var(--cor-texto); padding:8px 20px; border-radius:30px; cursor:pointer; transition:var(--transicao); font-size:0.9rem; } .popup-box .btn-fechar-popup:hover { background:rgba(255,255,255,0.2); } .popup-box .close-popup-icon { position:absolute; top:15px; right:20px; font-size:1.8rem; cursor:pointer; background:none; border:none; color:var(--cor-texto); transition:var(--transicao); } .popup-box .close-popup-icon:hover { transform:rotate(90deg); color:var(--rosa-neon); } #socialProofContainer { position:fixed; bottom:100px; left:20px; z-index:9999; display:flex; flex-direction:column; gap:10px; max-width:320px; pointer-events:none; } .social-proof-item { background:var(--vidro-fundo); backdrop-filter:blur(12px); border:1px solid var(--vidro-borda); border-radius:16px; padding:12px 16px; display:flex; align-items:center; gap:12px; animation:slideInProof 0.5s ease forwards; pointer-events:auto; box-shadow:0 4px 20px rgba(0,0,0,0.3); } .social-proof-item .proof-text { font-size:0.85rem; line-height:1.3; } .social-proof-item .proof-text strong { color:var(--ciano-brilhante); } @keyframes slideInProof { from { transform:translateX(-60px); opacity:0; } to { transform:translateX(0); opacity:1; } } @keyframes slideOutProof { from { transform:translateX(0); opacity:1; } to { transform:translateX(-60px); opacity:0; } } .modal-page { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); backdrop-filter:blur(8px); z-index:999999; display:none; justify-content:center; align-items:center; padding:20px; } .modal-page.active { display:flex; } .modal-page .modal-box { background:var(--vidro-fundo); backdrop-filter:blur(16px); border:1px solid var(--vidro-borda); border-radius:24px; max-width:600px; width:100%; padding:40px; position:relative; box-shadow:0 0 60px rgba(172,40,255,0.4); max-height:80vh; overflow-y:auto; text-align:center; } .modal-page .modal-box .close-modal-page { position:absolute; top:15px; right:20px; font-size:2rem; cursor:pointer; background:none; border:none; color:var(--cor-texto); transition:var(--transicao); z-index:10; } .modal-page .modal-box .close-modal-page:hover { transform:rotate(90deg); color:var(--rosa-neon); } .modal-page .modal-box h2 { font-size:2rem; margin-bottom:20px; color:var(--ciano-brilhante); text-shadow:0 0 20px rgba(0,242,254,0.4); display:flex; align-items:center; justify-content:center; gap:10px; } .modal-page .modal-box p { font-size:1rem; line-height:1.6; color:var(--cor-texto); opacity:0.9; margin-bottom:15px; } .modal-page .modal-box .info-item { display:flex; align-items:center; justify-content:center; gap:12px; background:rgba(255,255,255,0.05); border-radius:12px; padding:12px 20px; margin:10px auto; max-width:350px; border:1px solid rgba(255,255,255,0.05); transition:var(--transicao); } .modal-page .modal-box .info-item:hover { background:rgba(172,40,255,0.2); border-color:var(--ciano-brilhante); } .modal-page .modal-box .info-item i { font-size:1.4rem; color:var(--ciano-brilhante); width:30px; }
 
         .btn-footer { display: inline-block; padding: 8px 18px; color: var(--cor-texto); background: rgba(172, 40, 255, 0.15); border: 1px solid var(--vidro-borda); border-radius: 30px; text-decoration: none; font-weight: 500; font-size: 0.85rem; transition: var(--transicao); margin: 0 5px; backdrop-filter: blur(4px); } .btn-footer:hover { background: rgba(172, 40, 255, 0.4); border-color: var(--ciano-brilhante); box-shadow: 0 0 20px rgba(172, 40, 255, 0.3); transform: translateY(-2px); } .footer .separator { opacity: 0.3; margin: 0 5px; } #faqModal { position: fixed; top: 0; left: 0; width: 100%; height: 100%; background: rgba(0,0,0,0.7); backdrop-filter: blur(8px); z-index: 999999; display: none; justify-content: center; align-items: center; padding: 20px; } #faqModal.active { display: flex; } .faq-box { background: var(--vidro-fundo); backdrop-filter: blur(16px); border: 1px solid var(--vidro-borda); border-radius: 24px; max-width: 700px; width: 100%; padding: 40px; position: relative; max-height: 80vh; overflow-y: auto; box-shadow: 0 0 60px rgba(172,40,255,0.4); } .faq-box .close-faq { position:absolute; top:15px; right:20px; font-size:2rem; cursor:pointer; background:none; border:none; color:var(--cor-texto); transition:var(--transicao); } .faq-box .close-faq:hover { transform:rotate(90deg); color:var(--rosa-neon); } .faq-box h2 { font-size:1.8rem; margin-bottom:20px; } .faq-item { margin-bottom:15px; border-bottom:1px solid var(--vidro-borda); padding-bottom:10px; } .faq-item .faq-q { font-weight:600; cursor:pointer; display:flex; justify-content:space-between; align-items:center; } .faq-item .faq-q i { transition:var(--transicao); } .faq-item .faq-q.open i { transform:rotate(180deg); } .faq-item .faq-a { display:none; padding-top:8px; opacity:0.8; font-size:0.95rem; } .faq-item .faq-a.open { display:block; } #lightboxOverlay { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.95); z-index:999999; display:none; justify-content:center; align-items:center; cursor:pointer; } #lightboxOverlay.active { display:flex; } #lightboxOverlay img { max-width:95vw; max-height:95vh; object-fit:contain; border-radius:12px; } #tourOverlay { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.7); z-index:999999; display:none; justify-content:center; align-items:center; } #tourOverlay.active { display:flex; } .tour-box { background:var(--vidro-fundo); backdrop-filter:blur(16px); border:2px solid var(--ciano-brilhante); border-radius:20px; padding:25px; max-width:350px; text-align:center; position:relative; box-shadow:0 0 40px rgba(172,40,255,0.6); } .tour-box h3 { margin-bottom:10px; color:var(--ciano-brilhante); } .tour-box p { font-size:0.9rem; opacity:0.8; margin-bottom:15px; } .tour-box button { padding:10px 25px; border-radius:25px; border:none; background:linear-gradient(135deg,#a028ff,#00f2fe); color:#fff; font-weight:600; cursor:pointer; } .tour-highlight { position:absolute; border:3px solid var(--ciano-brilhante); border-radius:12px; box-shadow:0 0 30px rgba(0,242,254,0.5); pointer-events:none; z-index:999998; animation: pulseTour 1.5s infinite; } @keyframes pulseTour { 0%,100% { box-shadow:0 0 20px rgba(0,242,254,0.5); } 50% { box-shadow:0 0 40px rgba(0,242,254,0.8), 0 0 60px rgba(0,242,254,0.3); } } #raspadinhaModal { position:fixed; top:0; left:0; width:100%; height:100%; background:rgba(0,0,0,0.8); z-index:999999; display:none; justify-content:center; align-items:center; } #raspadinhaModal.active { display:flex; } .raspadinha-box { background:var(--vidro-fundo); backdrop-filter:blur(16px); border:2px solid gold; border-radius:20px; padding:20px; text-align:center; position:relative; } .raspadinha-box h3 { color:gold; margin-bottom:10px; } #raspadinhaCanvas { border-radius:12px; cursor:pointer; touch-action:none; width: 300px; height: 150px; } .mobile-nav { display:none; position:fixed; bottom:0; left:0; width:100%; background:rgba(11,4,28,0.95); backdrop-filter:blur(12px); border-top:1px solid var(--vidro-borda); padding:8px 10px; z-index:9999; justify-content:space-around; align-items:center; } .mobile-nav button { background:none; border:none; color:var(--cor-texto); font-size:1.5rem; display:flex; flex-direction:column; align-items:center; gap:2px; cursor:pointer; } .mobile-nav button span { font-size:0.65rem; } .mobile-nav button.active { color:var(--ciano-brilhante); } @media (max-width:768px) { .mobile-nav { display:flex; } body { padding-bottom: 80px; } html, body { overflow-x: hidden !important; max-width: 100vw !important; } .instagram-grid, .instagram-grid iframe { width: 100% !important; max-width: 100% !important; } .footer { position: relative !important; bottom: auto !important; padding: 15px 20px 95px 20px !important; border-radius: 0; border-top: 1px solid var(--vidro-borda); margin-top: -10px; z-index: 10; } .float-cart { bottom: 95px !important; right: 10px !important; width: 50px; height: 50px; font-size: 1.5rem; z-index: 9998; } .float-fav { bottom: 155px !important; right: 10px !important; width: 44px; height: 44px; font-size: 1.2rem; z-index: 9998; } .float-wa { bottom: 210px !important; right: 10px !important; width: 50px; height: 50px; font-size: 1.5rem; z-index: 9998; } .btn-top { bottom: 270px !important; right: 10px !important; width: 40px; height: 40px; font-size: 1.2rem; z-index: 9998; opacity: 0.8; } .float-raspadinha { display: none !important; } #spyGluudyx { display: none !important; } .fala-container { right:-20px; width:130px; font-size:0.7rem; top:-5px; } .cart-badge { width:20px; height:20px; font-size:0.7rem; } .produtos-grid { grid-template-columns:repeat(2,1fr); gap:10px; } .produto-card img { height:100px; } #cartDrawer { width:100vw; max-width:100vw; right:-100vw; } #cartDrawer.open { right:0; } #socialProofContainer { bottom:80px; left:10px; } #peekingHead img { width:60px; height:60px; } .peeking-fala { font-size:0.7rem; max-width:150px; padding:6px 10px; } .search-global { margin-top: 20px; } #dynamicSliderContainer .slide-item { padding: 15px 10px; } .promo-slider-container { padding-left: 0; } .slider-box { overflow: hidden; } .fire-badge { z-index: 20; right: 8px; top: 8px; }
-            
+
             /* 🔥 DESATIVAR EFEITOS PESADOS NO MOBILE (LEVEZA TOTAL) */
             #meteorCanvas { display: none !important; }
             .bg-container { filter: none !important; transform: none !important; }
@@ -56,7 +56,7 @@
                 background: linear-gradient(135deg, #a028ff, #00f2fe) !important;
             }
             .btn-wa-card, .btn-wa-cart { background: #25D366 !important; }
-            
+
             /* 🔥 TOUCH TARGETS MAIORES */
             .cart-drawer-item .item-actions button, .qtd-control button {
                 width: 44px !important; height: 44px !important; font-size: 1.2rem !important; min-width: 44px !important;
@@ -90,7 +90,7 @@
         #spyGluudyx { position: fixed; bottom: 20px; right: 20px; z-index: 9999; display: none; align-items: center; gap: 10px; animation: slideInRight 0.5s ease, peekingFloat 2s ease-in-out infinite; cursor: pointer; } #spyGluudyx img { width: 60px; height: 60px; border-radius: 50%; border: 2px solid var(--ciano-brilhante); box-shadow: 0 0 30px rgba(172,40,255,0.6); } .spy-fala { background: rgba(11,4,28,0.95); backdrop-filter: blur(8px); border: 1px solid var(--vidro-borda); padding: 8px 12px; border-radius: 12px; font-size: 0.8rem; color: #fff; max-width: 180px; position: relative; } .spy-fala::after { content: ''; position: absolute; top: 50%; right: -8px; transform: translateY(-50%); border: 5px solid transparent; border-left-color: rgba(11,4,28,0.95); } @keyframes slideInRight { from { opacity: 0; transform: translateX(50px); } to { opacity: 1; transform: translateX(0); } }
 
         #modalWaBtn, .btn-whatsapp-modal { display: none !important; }
-        
+
         /* TOAST CSS */
         #toastContainer { position: fixed; top: 20px; right: 20px; z-index: 9999999; display: flex; flex-direction: column; gap: 10px; pointer-events: none; max-width: 350px; width: 100%; }
         .toast-item { background: var(--vidro-fundo); backdrop-filter: blur(16px); border: 1px solid var(--vidro-borda); border-radius: 12px; padding: 15px 20px; box-shadow: 0 10px 40px rgba(0,0,0,0.6); color: #fff; display: flex; align-items: center; gap: 12px; animation: slideInToast 0.4s ease forwards; pointer-events: auto; }
@@ -153,7 +153,7 @@
             transform: translateY(-3px);
             box-shadow: 0 0 50px rgba(172,40,255,0.8);
         }
-    
+
 /* ==============================
    GUDYX MOBILE — VITRINE V3
    Somente ajustes de interface.
@@ -1199,8 +1199,169 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 @media(max-width:640px){.easy-qty-input{font-size:1.85rem!important;min-height:48px!important}}
 
 </style>
+
+    <style id="gudyx-catalogo-simples">
+        body.gx-simple { --cor-texto:#292039; --branco-espacial:#292039; --ciano-brilhante:#632792; --amarelo-neon:#7133a7; --rosa-neon:#92377f; --vidro-fundo:#fff; --vidro-borda:#ddd3ec; --bg-body:#f8f6fc; background:#f8f6fc!important; color:#292039; font-size:16px; line-height:1.5; padding:0 0 84px; }
+        .gx-simple *, .gx-simple *::before, .gx-simple *::after { box-sizing:border-box; }
+        .gx-simple [hidden] { display:none!important; }
+        .gx-simple .bg-container, .gx-simple #meteorCanvas, .gx-simple .main-area,
+        .gx-simple .mobile-vitrine-extra, .gx-simple #atalhosContainer,
+        .gx-simple .mais-vendidos-section, .gx-simple .depoimentos-section, .gx-simple .instagram-section,
+        .gx-simple .float-fav, .gx-simple .float-wa, .gx-simple .float-raspadinha,
+        .gx-simple #spyGluudyx, .gx-simple #miniGluudyx, .gx-simple #peekingHead,
+        .gx-simple .view-toggle, .gx-simple #contadorAoVivo, .gx-simple #modoToggle,
+        .gx-simple .btn-top, .gx-simple #btnSorteHome, .gx-simple #btnSorte { display:none!important; }
+        .gx-simple .screen { min-height:calc(100dvh - 155px); animation:none; }
+        .gx-simple .home-screen { display:flex; flex-direction:column; max-width:1120px; padding:24px 24px 40px; gap:24px; }
+        .gx-simple .header-top { order:0!important; padding:12px 0 0; gap:10px; }
+        .gx-simple .logo-wrapper { margin:0!important; }
+        .gx-simple .logo-img { width:154px!important; max-height:100px; height:auto!important; object-fit:contain; filter:none; animation:none; }
+        .gx-simple .subtitle { font-size:.8rem; letter-spacing:1.4px; color:#665475; }
+        .gx-simple .slogan { display:none; }
+        .gx-simple .header-top h1 { font-size:clamp(1.8rem,4vw,2.5rem); line-height:1.2; letter-spacing:-.6px; margin:6px 0 0; color:#2b1845; }
+        .gx-intro { color:#655970; margin:0; max-width:560px; }
+        .gx-home-actions { display:flex; gap:10px; flex-wrap:wrap; justify-content:center; margin:10px 0 0; }
+        .gx-primary, .gx-secondary, .gx-link, .gx-category, .gx-simple button { font:inherit; touch-action:manipulation; }
+        .gx-primary, .gx-secondary { display:inline-flex; align-items:center; justify-content:center; gap:8px; min-height:48px; border-radius:12px; padding:12px 20px; cursor:pointer; font-weight:700; text-decoration:none; border:1px solid #7133a7; }
+        .gx-primary { background:#7133a7; color:white; }
+        .gx-primary:hover { background:#592287; }
+        .gx-secondary { background:white; color:#602590; border-color:#d8c5e8; }
+        .gx-simple button:disabled { opacity:.5; cursor:not-allowed; }
+        .gx-simple :focus-visible { outline:3px solid #238aaf!important; outline-offset:3px; }
+        .gx-simple .gudyx-fulfillment-strip { background:none; border:none; color:#62556f; box-shadow:none; font-size:.85rem; padding:4px; }
+        .gx-simple .search-global, .gx-simple .search-box { order:0!important; width:100%!important; max-width:none; margin:0; background:white!important; border:1px solid #c9bad8!important; box-shadow:none; min-height:54px; border-radius:12px; padding:3px 6px 3px 16px; }
+        .gx-simple .search-global input, .gx-simple .search-box input { font:inherit; color:#292039!important; width:100%; min-width:0; height:46px; }
+        .gx-simple input::placeholder, .gx-simple textarea::placeholder { color:#74697d; opacity:1; }
+        .gx-simple .search-global button, .gx-simple .search-box button { background:#f0e8f8; color:#632792; min-width:46px; min-height:44px; border-radius:9px; }
+        .gx-simple .search-global > i, .gx-simple .search-box > i { display:none; }
+        .gx-simple .search-global button span { font-size:.9rem; }
+        .gx-home-section h2 { font-size:1.25rem; margin:0; color:#30203f; }
+        .gx-section-head { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+        .gx-section-head p, .gx-results-summary { margin:3px 0 0; color:#716478; font-size:.94rem; }
+        .gx-category-grid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:12px; }
+        .gx-category { display:flex; flex-direction:column; align-items:flex-start; text-align:left; gap:8px; background:#fff; border:1px solid #e0d6eb; border-radius:16px; padding:16px; color:#38234d; cursor:pointer; min-height:118px; }
+        .gx-category:hover { border-color:#7133a7; background:#f4ecfb; }
+        .gx-category img { width:52px; height:52px; object-fit:cover; border-radius:10px; }
+        .gx-category b { font-size:1rem; line-height:1.3; }
+        .gx-category small { color:#76647f; }
+        .gx-category-icon { font-size:1.7rem; color:#7133a7; line-height:1.4; }
+        .gx-link { border:none; background:none; color:#652692; cursor:pointer; font-weight:650; padding:8px 0; min-height:44px; text-decoration:underline; text-underline-offset:3px; }
+        .gx-help-strip { display:flex; align-items:center; justify-content:space-between; gap:16px; padding:18px 20px; border:1px solid #ded3eb; border-radius:16px; background:#f0e9f8; }
+        .gx-help-strip p { margin:3px 0 0; color:#665570; }
+        .gx-help-strip a { white-space:nowrap; }
+        .gx-simple .listagem-screen { background:transparent!important; display:flex; align-items:stretch; max-width:1120px; margin:auto; padding:24px 24px 40px!important; gap:18px; }
+        .gx-simple .listagem-header { display:flex; gap:12px; width:100%; justify-content:space-between; flex-wrap:wrap; align-items:center; background:#f8f6fc; backdrop-filter:none; position:static; }
+        .gx-simple .listagem-header h2 { font-size:1.5rem; text-shadow:none; letter-spacing:0; color:#30203f; flex:1; text-align:left; }
+        .gx-simple .btn-voltar { background:white; color:#602590; border:1px solid #d8c5e8; box-shadow:none; min-height:44px; padding:10px 14px; border-radius:10px; font-size:.95rem; }
+        .gx-simple .grid-categorias { display:flex!important; flex-wrap:wrap; gap:8px; width:100%; overflow:visible; padding:0; margin:0; }
+        .gx-chip { border:1px solid #ddcfe8; border-radius:22px; padding:10px 15px; background:#fff; color:#53415f; cursor:pointer; min-height:44px; font-size:.9rem!important; }
+        .gx-chip[aria-pressed="true"] { background:#7133a7; color:#fff; border-color:#7133a7; font-weight:650; }
+        .gx-filter-details { width:100%; background:#fff; border:1px solid #e0d6eb; padding:10px 14px; border-radius:12px; }
+        .gx-filter-details summary { cursor:pointer; color:#62516e; min-height:28px; }
+        .gx-simple .filtros-container { background:none; border:none; margin:12px 0 0; color:#292039; display:flex; flex-wrap:wrap; padding:0; gap:10px; }
+        .gx-simple .filtros-container input, .gx-simple .filtros-container select { background:white; color:#292039; border:1px solid #cbbbd7; min-height:42px; border-radius:8px; }
+        .gx-simple .produtos-grid, .gx-simple #gxHomeResults { width:100%; max-width:none; display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:16px; margin:0; }
+        .gx-simple .produto-card { background:#fff!important; border:1px solid #e1d7ea; box-shadow:none; backdrop-filter:none; border-radius:16px; padding:12px!important; display:flex!important; flex-direction:column!important; align-items:stretch; justify-content:flex-start; min-height:0; gap:10px; text-align:left; overflow:hidden; cursor:default; transform:none!important; }
+        .gx-simple .produto-card img { width:100%!important; height:174px!important; object-fit:contain; border-radius:10px; background:#f5f1f9; }
+        .gx-simple .produto-card h3 { font-size:1rem; color:#31203f; line-height:1.4; margin:0; font-weight:650; }
+        .gx-simple .gx-product-image { background:none; border:none; padding:0; cursor:pointer; }
+        .gx-product-type { font-size:.76rem; color:#776183; }
+        .gx-simple .gx-product-price { color:#592580; font-size:1.3rem; font-weight:750; margin-top:auto; }
+        .gx-simple .gx-product-price small { display:block; font-size:.76rem; font-weight:400; color:#796b81; }
+        .gx-simple .produto-card .gx-primary { width:100%; padding:10px 8px; min-height:46px; font-size:.95rem; }
+        .gx-simple .produto-card .gx-link { align-self:center; font-size:.87rem; min-height:34px; padding:4px; }
+        .gx-empty { grid-column:1/-1; text-align:center; padding:28px 16px; background:#fff; border:1px dashed #d7c4e7; border-radius:14px; }
+        .gx-empty p { margin:5px 0 12px; color:#77647f; }
+        .gx-simple .easy-order-modal { backdrop-filter:none; background:rgba(29,13,47,.65); }
+        .gx-simple .easy-order-box { width:min(560px,100%); background:white; border:0; border-radius:20px; padding:24px; color:#292039; box-shadow:0 24px 90px #1c0d4b33; }
+        .gx-simple .easy-order-close, .gx-simple .close-drawer, .gx-simple .close-modal { background:#f2edf7; border:0; color:#543365; border-radius:50%; width:44px; height:44px; padding:0; line-height:44px; top:12px; right:12px; font-size:1.6rem; }
+        .gx-simple .easy-order-top h2 { color:#332043; font-size:1.4rem; padding-right:36px; margin:0 0 18px; }
+        .gx-simple .easy-product-preview { background:#faf7fd; border:1px solid #e8ddf0; padding:12px; border-radius:12px; margin:0 0 16px; }
+        .gx-simple .easy-product-preview img { width:74px; height:78px; border-radius:8px; }
+        .gx-simple .easy-product-preview h3 { font-size:1.03rem; color:#392547; }
+        .gx-simple .easy-product-price { color:#6a2b9b; font-size:1rem; }
+        .gx-simple .easy-mini-label { color:#71617c; }
+        .gx-form-label { display:block; font-weight:650; margin:16px 0 8px; }
+        .gx-form-label small { font-weight:400; color:#7b6b85; }
+        .gx-simple .easy-qty-picker { justify-content:flex-start; gap:16px; margin:0 0 12px; }
+        .gx-simple .easy-qty-picker button { background:#f0e6f8; color:#652792; border:1px solid #dac4e9; width:48px; height:48px; border-radius:10px; box-shadow:none; }
+        .gx-simple .easy-qty-input { background:white!important; color:#292039!important; border:1px solid #cbbbd7!important; width:86px; min-height:48px; font-size:1.25rem; border-radius:9px; }
+        .gx-simple .easy-qty-value small { display:none; }
+        .gx-simple .easy-note { background:white; color:#292039; font:inherit; border:1px solid #ccbdd9; border-radius:10px; min-height:88px; padding:12px; width:100%; }
+        .gx-option { display:flex; align-items:center; gap:12px; border:1px solid #e0d3ea; border-radius:10px; padding:12px; margin:6px 0; cursor:pointer; }
+        .gx-option input { width:22px; height:22px; accent-color:#7133a7; flex-shrink:0; }
+        .gx-option span { flex:1; }
+        .gx-option small { color:#6e4289; }
+        .gx-simple #gxEasyDetails { margin-bottom:12px; padding:8px 0; color:#665570; }
+        .gx-simple #gxEasyDetails summary { cursor:pointer; text-decoration:underline; }
+        .gx-simple #gxEasyDescription { font-size:.94rem; padding:8px 0; }
+        .gx-easy-total { display:flex; justify-content:space-between; align-items:center; margin:18px 0 12px; padding:14px 0; border-top:1px solid #e4dbea; }
+        .gx-easy-total strong { font-size:1.6rem; color:#652792; }
+        #gxEasyUnit { color:#76657f; font-size:.9rem; }
+        #gxEasyForm > .gx-primary { width:100%; }
+        .gx-simple .easy-secondary { background:none; color:#68338e; box-shadow:none; border:0; margin-top:6px; min-height:44px; }
+        .gx-inline-error { color:#a12636; font-weight:550; margin:8px 0; }
+        .gx-simple #cartDrawer { background:white!important; color:#292039; border:0; visibility:hidden; box-shadow:-15px 0 70px #1c0d4b22; }
+        .gx-simple #cartDrawer.open { visibility:visible; }
+        .gx-simple #favDrawer:not(.open) { visibility:hidden; }
+        .gx-simple .cart-drawer-header { background:white; border-bottom:1px solid #e6dced; padding:22px 64px 16px 20px; }
+        .gx-simple .cart-drawer-header h3 { color:#352043; font-size:1.4rem; }
+        .gx-simple .cart-drawer-header p { color:#72627c; }
+        .gx-simple .cart-drawer-footer { background:#faf8fd; border-top:1px solid #e3d9ec; padding:14px 20px calc(16px + env(safe-area-inset-bottom)); }
+        .gx-simple .cart-total { color:#652792; font-size:1.9rem; text-shadow:none; }
+        .gx-simple .gx-cart-item { background:white!important; border:1px solid #e6dced; color:#292039; border-radius:12px; padding:12px; }
+        .gx-simple .gx-cart-item .item-img { width:64px; height:64px; }
+        .gx-simple .gx-cart-item h4 { font-size:1rem; color:#352043; }
+        .gx-simple .gx-item-price, .gx-simple .gx-item-note { color:#796583; }
+        .gx-simple .gx-item-subtotal { color:#652792; }
+        .gx-simple .gx-cart-controls .gx-qty-row button { color:#652792; background:#eee3f6; border:1px solid #d8c4e7; min-width:42px; min-height:42px; }
+        .gx-simple .gx-remove-item { color:#a13a52; }
+        .gx-simple .gx-qty-label, .gx-simple .gx-total-help, .gx-simple .gx-total-label { color:#72607d; }
+        .gx-simple .btn-agendar-finalizar, .gx-simple .btn-confirmar-agendamento { background:#7133a7!important; color:#fff!important; box-shadow:none!important; min-height:50px; border:0; }
+        .gx-simple .btn-continuar-comprando, .gx-simple .gx-back-cart { background:white; color:#652792; border:1px solid #d9c8e8; min-height:44px; }
+        .gx-simple .btn-clear-cart { color:#906c7d; }
+        .gx-simple .gx-coupon-details { background:white; border:0; color:#725e7f; padding:8px 20px; }
+        .gx-simple .gx-coupon-details input { color:#292039; background:white; border:1px solid #cbbbda; }
+        .gx-simple .cupom-container button { background:#7133a7; color:white; min-height:44px; }
+        .gx-simple #agendamentoModal { background:rgba(29,13,47,.65); backdrop-filter:none; }
+        .gx-simple .agendamento-box { background:white; color:#292039; border:0; padding:26px; border-radius:20px; }
+        .gx-simple .agendamento-box h2 { color:#352043; font-size:1.4rem; padding-right:28px; }
+        .gx-simple .gx-checkout-step { background:none; border:0; padding:0; margin:16px 0; }
+        .gx-simple .gx-checkout-step .gx-field-number { display:none; }
+        .gx-simple .gx-checkout-step label { color:#453151; }
+        .gx-simple .gx-checkout-step input, .gx-simple .gx-checkout-step select { width:100%; color:#292039; border:1px solid #cbbbda; background:white; font:inherit; min-height:48px; padding:10px 12px; border-radius:10px; }
+        .gx-simple .gx-checkout-intro, .gx-simple .gx-checkout-step small, .gx-simple .info-prazo { color:#72607d; }
+        .gx-simple .gx-checkout-reassurance { background:#f3edf9; border-color:#e0d1ed; color:#665474; }
+        .gx-simple .gx-checkout-reassurance i { color:#7133a7; }
+        .gx-simple .float-cart { display:flex; width:auto; height:52px; padding:0 20px; border-radius:14px; background:#7133a7; color:white; gap:10px; bottom:20px!important; right:20px!important; font-size:1rem; box-shadow:0 5px 25px #35105033; border:2px solid white; z-index:100; }
+        .gx-simple .float-cart .cart-badge { position:static; background:white; color:#7133a7; width:24px; height:24px; font-size:.8rem; }
+        .gx-simple .footer { position:relative!important; color:#80708a; background:transparent; backdrop-filter:none; border-top:1px solid #e5daee; padding:20px!important; gap:10px; }
+        .gx-simple .footer .btn-footer { background:white; color:#705280; border-color:#e0d3ea; box-shadow:none; }
+        .gx-simple .visit-counter, .gx-simple .selo-seguranca { display:none; }
+        .gx-simple .mobile-nav { background:white!important; color:#6d4f80; border-top:1px solid #e0d5e9; backdrop-filter:none; padding:8px 8px calc(8px + env(safe-area-inset-bottom)); }
+        .gx-simple .mobile-nav button, .gx-simple .mobile-nav a { color:#735e80!important; min-height:48px; flex:1; font-size:1.15rem; text-decoration:none; }
+        .gx-simple .mobile-nav button.active, .gx-simple .mobile-nav button[data-cart]:not([data-empty="true"]) { color:#652792!important; font-weight:700; }
+        .gx-simple .mobile-nav span { font-size:.78rem; }
+        .gx-simple .gx-mobile-count { background:#7133a7; color:white; border-radius:12px; padding:1px 5px; margin-left:4px; font-size:.7rem; }
+        .gx-simple .modal-content { background:white!important; color:#292039; }
+        .gx-simple .modal-price { color:#652792; text-shadow:none; }
+        .gx-simple #contadorAoVivo, .gx-simple #contadorAoVivo + .contador-produto { display:none; }
+        .gx-simple .modal-page .modal-box { background:white; color:#292039; }
+        .gx-simple .modal-page h2 { color:#652792; }
+        .gx-simple #productModal .modal-box { background:white; color:#292039; box-shadow:0 20px 70px #210f4133; }
+        .gx-simple #productModal .modal-simulador, .gx-simple #productModal .quantidade-container,
+        .gx-simple #modalOpcoesContainer, .gx-simple #tabelaPrecosContainer,
+        .gx-simple #avaliacoesContainer, .gx-simple #sugestoesContainer { display:none!important; }
+        .gx-simple #modalAddCartBtn { min-height:48px; background:#7133a7; color:white; box-shadow:none; }
+        .gx-simple #modalDimensoesTexto { color:#632792!important; }
+        .gx-simple .opcao-preco { color:#632792; }
+        @media(max-width:900px) { .gx-category-grid { grid-template-columns:repeat(3,minmax(0,1fr)); } .gx-simple .produtos-grid, .gx-simple #gxHomeResults { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+        @media(max-width:768px) { .gx-simple .home-screen, .gx-simple .listagem-screen { padding:16px 14px 28px!important; gap:20px; } .gx-simple .header-top { gap:8px; } .gx-simple .subtitle { font-size:.7rem; letter-spacing:.7px; } .gx-simple .logo-img { width:126px!important; max-height:80px; } .gx-simple .header-top h1 { font-size:1.8rem; } .gx-intro { font-size:.95rem; } .gx-simple .gudyx-fulfillment-strip { font-size:.76rem; display:block; line-height:1.8; } .gx-category-grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .gx-category { min-height:112px; padding:14px; } .gx-simple .produtos-grid, .gx-simple #gxHomeResults { grid-template-columns:repeat(2,minmax(0,1fr)); gap:10px; } .gx-simple .produto-card { padding:10px!important; gap:8px; } .gx-simple .produto-card img { height:138px!important; } .gx-simple .produto-card h3 { font-size:.94rem; } .gx-simple .produto-card .gx-primary { font-size:.88rem; } .gx-help-strip { flex-direction:column; align-items:flex-start; padding:16px; } .gx-help-strip a { width:100%; } .gx-simple .float-cart { display:none!important; } .gx-simple .easy-order-modal { align-items:flex-end; padding:0; } .gx-simple .easy-order-box { max-height:94dvh; border-radius:20px 20px 0 0; padding:22px 18px calc(20px + env(safe-area-inset-bottom)); } .gx-simple .agendamento-box { width:100%; max-height:94dvh; overflow:auto; padding:24px 18px; } .gx-simple #cartDrawer { width:100vw!important; max-width:100vw!important; } .gx-simple .cart-drawer-footer { padding:12px 16px calc(12px + env(safe-area-inset-bottom)); } .gx-simple .cart-drawer-header { padding:18px 62px 12px 16px; } .gx-simple .cart-total { font-size:1.6rem; } .gx-simple .gx-total-help { font-size:.8rem; margin:4px 0; } .gx-simple .cart-actions { gap:7px; } .gx-simple .btn-clear-cart { padding:6px; min-height:34px; } .gx-simple .footer { font-size:.8rem; } }
+        @media(prefers-reduced-motion:reduce) { .gx-simple *, .gx-simple *::before, .gx-simple *::after { animation:none!important; transition:none!important; scroll-behavior:auto!important; } }
+    </style>
+
 </head>
-<body>
+<body class="gx-simple">
     <!-- CONTAINER DE TOASTS -->
     <div id="toastContainer"></div>
 
@@ -1224,7 +1385,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             <div id="modalGallery" class="modal-gallery"></div>
             <div id="modalVideoGudyx" class="modal-video-gudyx" style="display:none;"></div>
             <h2 id="modalTitle">Título</h2>
-            
+
             <!-- 🔥 BOTÃO E ÁREA DE DETALHES (Colapsável) -->
             <div class="detalhes-container">
                 <button id="btnDetalhes" class="btn-detalhes" onclick="toggleDetalhes()">
@@ -1234,7 +1395,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
                     <div id="modalDesc" class="modal-desc"></div>
                 </div>
             </div>
-            
+
             <!-- 🔥 EXIBIÇÃO DE DIMENSÕES DO ITEM -->
             <div id="modalDimensoesContainer" style="display:none; margin: 10px 0 5px 0; border-top: 1px dashed var(--vidro-borda); padding-top: 10px; font-size: 0.95rem;">
                 <strong>📐 Dimensões:</strong> <span id="modalDimensoesTexto" style="color: var(--ciano-brilhante); font-weight: 600;"></span>
@@ -1275,91 +1436,38 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
     <div id="easyOrderModal" class="easy-order-modal" role="dialog" aria-modal="true" aria-labelledby="easyOrderTitle">
         <div class="easy-order-box">
-            <button class="easy-order-close" type="button" onclick="fecharPedidoFacil()" aria-label="Fechar">×</button>
-            <div class="easy-order-top">
-                <span class="easy-order-kicker">PEDIDO FÁCIL</span>
-                <h2 id="easyOrderTitle">Vamos montar seu pedido juntos 💜</h2>
-                <p>Você pode adicionar quantos itens quiser. Eu vou te guiando passo a passo.</p>
-            </div>
-            <div class="easy-order-progress" aria-label="Etapas do pedido">
-                <div class="active" data-easy-step="1"><span>1</span><b>Produto</b></div>
-                <div data-easy-step="2"><span>2</span><b>Quantidade</b></div>
-                <div data-easy-step="3"><span>3</span><b>Observação</b></div>
-                <div data-easy-step="4"><span>4</span><b>Confirmar</b></div>
-            </div>
-            <div class="easy-order-content">
-                <section class="easy-step active" id="easyStep1">
-                    <div class="easy-product-preview">
-                        <img id="easyProductImg" alt="">
-                        <div><span class="easy-mini-label">Você escolheu</span><h3 id="easyProductName">Produto</h3><div id="easyProductPrice" class="easy-product-price"></div></div>
-                    </div>
-                    <div class="easy-choice-note"><i class="fas fa-circle-info"></i><span>Confira se é este produto. Se estiver certo, continue.</span></div>
-                    <button type="button" class="easy-primary" onclick="easyGoToStep(2)">Sim, é este produto <i class="fas fa-arrow-right"></i></button>
-                    <button type="button" class="easy-secondary" onclick="fecharPedidoFacil()">Voltar ao catálogo</button>
-                </section>
-                <section class="easy-step" id="easyStep2">
-                    <h3>Quantos você quer?</h3>
-                    <p class="easy-help">Use os botões abaixo. Você pode ajustar depois no carrinho também.</p>
-                    <div class="easy-qty-picker">
-                        <button type="button" onclick="easyChangeQty(-1)" aria-label="Diminuir quantidade">−</button>
-                        <div class="easy-qty-value">
-                            <input id="easyQtyInput" class="easy-qty-input" type="number" min="1" step="1"
-                                   inputmode="numeric" pattern="[0-9]*" value="1"
-                                   aria-label="Digite a quantidade desejada"
-                                   oninput="easyQtyInputChanged(this.value)"
-                                   onblur="easyQtyNormalizeInput()">
-                            <small>unidade(s)</small>
-                        </div>
-                        <button type="button" onclick="easyChangeQty(1)" aria-label="Aumentar quantidade">+</button>
-                    </div>
-                    <div class="easy-quick-qty">
-                        <button type="button" onclick="easySetQty(1)">1</button><button type="button" onclick="easySetQty(2)">2</button><button type="button" onclick="easySetQty(5)">5</button><button type="button" onclick="easySetQty(10)">10</button>
-                    </div>
-                    <div class="easy-nav-buttons"><button type="button" class="easy-secondary" onclick="easyGoToStep(1)"><i class="fas fa-arrow-left"></i> Voltar</button><button type="button" class="easy-primary" onclick="easyQtyNormalizeInput(); easyGoToStep(3)">Continuar <i class="fas fa-arrow-right"></i></button></div>
-                </section>
-                <section class="easy-step" id="easyStep3">
-                    <h3>Quer deixar alguma observação?</h3>
-                    <p class="easy-help">É opcional. Pode escrever cor, tema, nome, idade ou qualquer detalhe importante.</p>
-                    <textarea id="easyOrderNote" class="easy-note" placeholder="Ex.: Quero em tons de lilás, com o nome Maria e 5 anos."></textarea>
-                    <div class="easy-nav-buttons"><button type="button" class="easy-secondary" onclick="easyGoToStep(2)"><i class="fas fa-arrow-left"></i> Voltar</button><button type="button" class="easy-primary" onclick="easyGoToStep(4)">Continuar <i class="fas fa-arrow-right"></i></button></div>
-                </section>
-                <section class="easy-step" id="easyStep4">
-                    <h3>Confira antes de adicionar</h3>
-                    <div class="easy-summary-card">
-                        <div class="easy-summary-row"><span>Produto</span><strong id="easySummaryProduct">—</strong></div>
-                        <div class="easy-summary-row"><span>Quantidade</span><strong id="easySummaryQty">1</strong></div>
-                        <div class="easy-summary-row"><span>Observação</span><strong id="easySummaryNote">Sem observação</strong></div>
-                    </div>
-                    <button type="button" class="easy-primary easy-add-cart" onclick="easyConfirmAddToCart()"><i class="fas fa-cart-plus"></i> Adicionar ao pedido</button>
-                    <button type="button" class="easy-secondary" onclick="easyGoToStep(3)"><i class="fas fa-pen"></i> Alterar</button>
-                </section>
-                <section class="easy-step" id="easyStepDone">
-                    <div class="easy-done-blob">✓</div>
-                    <h3>Item adicionado ao pedido!</h3>
-                    <p>Você pode adicionar outro item ou ir para o carrinho finalizar.</p>
-                    <div class="easy-done-actions">
-                        <button type="button" class="easy-primary" onclick="easyAddAnotherItem()"><i class="fas fa-plus"></i> Adicionar outro item</button>
-                        <button type="button" class="easy-secondary" onclick="easyOpenCart()"><i class="fas fa-cart-shopping"></i> Ir para o carrinho</button>
-                    </div>
-                </section>
-            </div>
+            <button class="easy-order-close" type="button" onclick="fecharPedidoFacil()" aria-label="Fechar escolha do item">×</button>
+            <div class="easy-order-top"><h2 id="easyOrderTitle">Escolha os detalhes</h2></div>
+            <form id="gxEasyForm" onsubmit="event.preventDefault(); easyConfirmAddToCart();">
+                <div class="easy-product-preview"><img id="easyProductImg" alt=""><div><h3 id="easyProductName"></h3><div id="easyProductPrice" class="easy-product-price"></div></div></div>
+                <details id="gxEasyDetails"><summary>Descrição e medidas</summary><div id="gxEasyDescription"></div></details>
+                <label class="gx-form-label" for="easyQtyInput">Quantidade</label>
+                <div class="easy-qty-picker">
+                    <button type="button" onclick="easyChangeQty(-1)" aria-label="Diminuir quantidade">−</button>
+                    <div class="easy-qty-value"><input id="easyQtyInput" class="easy-qty-input" type="number" min="1" max="9999" step="1" inputmode="numeric" value="1" required oninput="easyQtyInputChanged(this.value)" onblur="easyQtyNormalizeInput()"></div>
+                    <button type="button" onclick="easyChangeQty(1)" aria-label="Aumentar quantidade">+</button>
+                </div>
+                <fieldset id="gxEasyOptions" style="border:0;padding:0;margin:0;" hidden><legend class="gx-form-label">Adicionais <small>opcional, por unidade</small></legend><div id="gxEasyOptionsList"></div></fieldset>
+                <label class="gx-form-label" for="easyOrderNote">Personalização ou observação <small>opcional</small></label>
+                <textarea id="easyOrderNote" class="easy-note" maxlength="1500" placeholder="Ex.: nome, tema e cores. Você também pode combinar pelo WhatsApp."></textarea>
+                <div class="gx-easy-total" aria-live="polite"><div>Total deste item<div id="gxEasyUnit"></div></div><strong id="gxEasyTotal"></strong></div>
+                <p id="gxEasyError" class="gx-inline-error" role="alert" hidden></p>
+                <button id="gxEasyAdd" type="submit" class="gx-primary">Adicionar ao pedido</button>
+                <button type="button" class="easy-secondary" onclick="fecharPedidoFacil()">Continuar olhando</button>
+            </form>
         </div>
     </div>
+
 
     <div id="cartDrawerOverlay" onclick="fecharDrawer()"></div>
     <div id="cartDrawer" role="dialog" aria-modal="true" aria-labelledby="gxCartTitle">
         <div class="cart-drawer-header">
             <div>
-                <span class="gx-cart-kicker">PASSO 2 DE 3</span>
-                <h3 id="gxCartTitle">🛒 Confira seu pedido</h3>
-                <p>Você pode aumentar, diminuir ou remover itens antes de continuar.</p>
+
+                <h3 id="gxCartTitle">Meu pedido</h3>
+                <p>Confira os itens e as quantidades.</p>
             </div>
             <button class="close-drawer" onclick="fecharDrawer()" aria-label="Fechar carrinho">×</button>
-        </div>
-        <div class="gx-order-steps" aria-label="Etapas do pedido">
-            <div class="done"><span>1</span><b>Escolher</b></div>
-            <div class="active"><span>2</span><b>Conferir</b></div>
-            <div><span>3</span><b>Finalizar</b></div>
         </div>
         <div class="cart-drawer-body" id="cartDrawerBody"><div class="cart-empty">Seu carrinho está vazio.</div></div>
         <details class="gx-coupon-details">
@@ -1372,9 +1480,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             <div class="gx-total-label">Total do pedido</div>
             <div id="gxCartAccountingHelper" class="gx-cart-accounting-helper" style="display:none;"></div>
             <div class="cart-total" id="cartDrawerTotal">R$ 0,00</div>
-            <p class="gx-total-help">Confira o total. Você pode adicionar vários itens antes de finalizar.</p>
+            <p class="gx-total-help">O pedido será confirmado com a Gudyx pelo WhatsApp.</p>
             <div class="cart-actions">
-                <button class="btn-agendar-finalizar" onclick="finalizarPedidoGudyx()"><i class="fas fa-arrow-right"></i> Continuar pedido</button>
+                <button class="btn-agendar-finalizar" id="gxCartContinue" onclick="finalizarPedidoGudyx()">Continuar para o WhatsApp</button>
                 <button class="btn-continuar-comprando" onclick="fecharDrawer()"><i class="fas fa-plus"></i> Adicionar outro item</button>
                 <button class="btn-clear-cart" onclick="if(confirm('Remover todos os itens do pedido?')) limparCarrinho()"><i class="fas fa-trash"></i> Esvaziar carrinho</button>
             </div>
@@ -1438,15 +1546,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
     <div id="agendamentoModal">
         <div class="agendamento-box gx-checkout-box" role="dialog" aria-modal="true" aria-labelledby="gxCheckoutTitle">
             <button class="close-modal" onclick="fecharModalAgendamento()" aria-label="Fechar">×</button>
-            <span class="gx-cart-kicker">PASSO 3 DE 3</span>
-            <h2 id="gxCheckoutTitle">✨ Só falta confirmar seus dados</h2>
-            <p class="gx-checkout-intro">Preencha os campos abaixo. Depois, o WhatsApp abrirá com o pedido já escrito para você apenas enviar.</p>
+
+            <h2 id="gxCheckoutTitle">Como podemos falar com você?</h2>
+            <p class="gx-checkout-intro">Informe seu contato e escolha a retirada dos produtos. Você enviará o pedido pelo WhatsApp.</p>
 
             <div class="gx-checkout-step">
                 <span class="gx-field-number">1</span>
                 <div>
                     <label for="clienteNome">Qual é o seu nome? <b>Obrigatório</b></label>
-                    <input type="text" id="clienteNome" placeholder="Ex.: Maria Silva" autocomplete="name">
+                    <input type="text" id="clienteNome" maxlength="100" placeholder="Ex.: Maria Silva" autocomplete="name">
                 </div>
             </div>
 
@@ -1454,7 +1562,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
                 <span class="gx-field-number">2</span>
                 <div>
                     <label for="clienteWhatsApp">Qual é o seu WhatsApp? <b>Obrigatório</b></label>
-                    <input type="tel" id="clienteWhatsApp" placeholder="Ex.: (21) 99999-9999" autocomplete="tel" inputmode="tel">
+                    <input type="tel" id="clienteWhatsApp" maxlength="20" placeholder="Ex.: (21) 99999-9999" autocomplete="tel" inputmode="tel">
                     <small>Use seu número com DDD. Entraremos em contato por ele.</small>
                 </div>
             </div>
@@ -1475,6 +1583,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
                 </div>
             </div>
 
+            <button type="button" class="gx-link" onclick="gerarOpcoesAgendamento()">Atualizar datas disponíveis</button>
             <div id="infoPrazoAgendamento" class="info-prazo" aria-live="polite">Carregando prazos...</div>
 
             <div class="gx-checkout-reassurance">
@@ -1482,12 +1591,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
                 <span><strong>Não se preocupe:</strong> clicar abaixo não faz pagamento automático. O WhatsApp abrirá para você conferir e enviar o pedido.</span>
             </div>
 
-            <button class="btn-confirmar-agendamento gx-big-confirm" onclick="enviarPedidoComAgendamento()"><i class="fab fa-whatsapp"></i> Abrir WhatsApp e enviar pedido</button>
+            <button class="btn-confirmar-agendamento gx-big-confirm" id="gxCheckoutSend" onclick="enviarPedidoComAgendamento()">Abrir pedido no WhatsApp</button>
+            <p id="gxCheckoutError" class="gx-inline-error" role="alert" hidden></p>
+            <p id="gxCheckoutResult" role="status" hidden></p>
+            <a id="gxCheckoutLink" class="gx-primary" target="_blank" rel="noopener" hidden>Abrir WhatsApp com meu pedido</a>
             <button class="gx-back-cart" type="button" onclick="fecharModalAgendamento(); abrirDrawer();"><i class="fas fa-arrow-left"></i> Voltar e conferir o carrinho</button>
         </div>
     </div>
 
-    <div class="float-cart" onclick="abrirDrawer()"><i class="fas fa-shopping-cart"></i><span class="cart-badge" id="cartBadge">0</span></div>
+    <button type="button" class="float-cart" onclick="abrirDrawer()" aria-label="Abrir meu pedido"><i class="fas fa-shopping-cart" aria-hidden="true"></i><span>Meu pedido</span><span class="cart-badge" id="cartBadge">0</span><span id="gxFloatingTotal"></span></button>
     <div class="float-fav" onclick="abrirFavDrawer()"><i class="fas fa-heart"></i></div>
     <div class="float-raspadinha" onclick="abrirRaspadinha()" id="floatRaspadinha"><i class="fas fa-ticket-alt"></i></div>
     <a class="float-wa" href="https://wa.me/5521976121076" target="_blank"><i class="fab fa-whatsapp"></i></a>
@@ -1519,13 +1631,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             <div class="header-top">
                 <button class="modo-toggle" onclick="alternarModo()" id="modoToggle"><i class="fas fa-sun"></i></button>
                 <div class="logo-wrapper"><img src="https://i.imgur.com/uvur0Sy.png" alt="Gudyx" class="logo-img" loading="lazy"></div>
-                <div class="catalog-access-below-logo">
-                    <button class="btn-acessar" onclick="navegarPara('escolhaScreen')">
-                        <span>Acessar Catálogo</span>
-                    </button>
-                </div>
                 <div class="subtitle">PAPELARIA PERSONALIZADA · GRÁFICA RÁPIDA <span class="badge-vip" id="badgeVip" style="display:none;">⭐ VIP</span></div>
-                <div class="slogan">"Onde cada detalhe é um grude de personalidade"</div>
+                <h1>O que você procura?</h1>
+                <p class="gx-intro">Escolha um item, confira seu pedido e combine os detalhes pelo WhatsApp.</p>
+                <div class="gx-home-actions"><button type="button" class="gx-primary" onclick="navegarPara('produtosScreen')">Ver produtos personalizados</button><button type="button" class="gx-secondary" onclick="navegarPara('servicosScreen')">Ver serviços e impressão</button></div>
                 <div style="margin-top: 10px; display:flex; gap:15px; align-items:center; justify-content:center; flex-wrap:wrap;">
                     <button onclick="abrirComoFunciona()" style="background:rgba(172,40,255,0.2); border:1px solid var(--vidro-borda); border-radius:20px; padding:8px 16px; color:var(--cor-texto); cursor:pointer; transition:0.3s;">✨ Como funciona</button>
                 </div>
@@ -1537,7 +1646,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
                     <span>🚫 Não realizamos entrega física</span>
                 </div>
             </div>
-            <div class="search-global"><i class="fas fa-search"></i><input type="text" id="searchGlobal" placeholder="O que você procura?" oninput="debounceBuscaGlobal()"><button onclick="buscaGlobal()"><i class="fas fa-search"></i></button></div>
+            <div class="search-global"><i class="fas fa-search"></i><input type="text" id="searchGlobal" aria-label="Buscar em todo o catálogo" placeholder="Busque aqui. Ex.: adesivo, sacola, currículo" oninput="debounceBuscaGlobal()"><button type="button" onclick="buscaGlobal()" aria-label="Buscar no catálogo"><span>Buscar</span></button></div>
+            <section id="gxHomeSearch" class="gx-home-section" hidden aria-label="Resultado da busca"><div class="gx-section-head"><h2 id="gxHomeSearchTitle">Resultados</h2><button class="gx-link" type="button" onclick="gxLimparBuscaGlobal()">Limpar busca</button></div><p id="gxHomeSearchCount" class="gx-results-summary" role="status"></p><div id="gxHomeResults"></div></section>
+            <div id="gxCatalogStatus" class="gx-empty" role="status">Carregando o catálogo…</div>
+            <section id="gxHomeProducts" class="gx-home-section"><div class="gx-section-head"><div><h2>Produtos personalizados</h2><p>Toque na categoria para ver os modelos.</p></div></div><div id="gxHomeProductCategories" class="gx-category-grid"></div></section>
+            <section id="gxHomeServices" class="gx-home-section"><div class="gx-section-head"><div><h2>Serviços e impressão</h2><p>Escolha o que você precisa.</p></div></div><div id="gxHomeServiceCategories" class="gx-category-grid"></div></section>
+            <div class="gx-help-strip"><div><strong>Precisa de ajuda para escolher?</strong><p>Fale com a Gudyx e conte o que você precisa.</p></div><a class="gx-secondary" href="https://wa.me/5521976121076?text=Ol%C3%A1!%20Preciso%20de%20ajuda%20para%20escolher%20no%20cat%C3%A1logo." target="_blank" rel="noopener">Pedir ajuda no WhatsApp</a></div>
             <div class="main-area">
                 <div class="mascote-block">
                     <div class="mascote-wrapper" id="mascoteWrapper"><div class="mascote-glow"></div><img src="https://i.imgur.com/Y5H9zqr.png" alt="Gluudyx" id="mascoteImg" loading="lazy"><div class="fala-container" id="falaContainer"><span class="fala-cursor">|</span></div></div>
@@ -1589,36 +1703,39 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
     <div class="screen" id="servicosScreen">
         <div class="listagem-screen">
-            <div class="listagem-header"><button class="btn-voltar" onclick="navegarPara('escolhaScreen')"><i class="fas fa-arrow-left"></i> Voltar</button><h2>SERVIÇOS</h2><button class="btn-voltar" onclick="navegarPara('homeScreen')"><i class="fas fa-home"></i> Início</button></div>
-            <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchServicos" placeholder="Buscar serviços..." oninput="debounceBuscarServicos()"><button onclick="buscarItems('servicos')"><i class="fas fa-search"></i></button></div>
+            <div class="listagem-header"><button class="btn-voltar" onclick="navegarPara('homeScreen')"><i class="fas fa-arrow-left"></i> Início</button><h2>Serviços e impressão</h2></div>
+            <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchServicos" aria-label="Buscar servicos" placeholder="Buscar serviços..." oninput="debounceBuscarServicos()"><button onclick="buscarItems('servicos')"><i class="fas fa-search"></i></button></div>
             <div id="servicosCategoriasContainer" class="grid-categorias"></div>
+            <p id="gxServicosCount" class="gx-results-summary" role="status"></p>
             <div id="servicosProdutosContainer" class="produtos-grid"></div>
         </div>
     </div>
 
     <div class="screen" id="produtosScreen">
         <div class="listagem-screen">
-            <div class="listagem-header"><button class="btn-voltar" onclick="navegarPara('escolhaScreen')"><i class="fas fa-arrow-left"></i> Voltar</button><h2>PRODUTOS</h2><button class="btn-voltar" onclick="navegarPara('homeScreen')"><i class="fas fa-home"></i> Início</button><div class="view-toggle"><button onclick="alternarVisualizacao('grid')" class="active" id="viewGrid"><i class="fas fa-th"></i> Grade</button><button onclick="alternarVisualizacao('lista')" id="viewList"><i class="fas fa-list"></i> Lista</button></div></div>
-            <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchProdutos" placeholder="Buscar produtos..." oninput="debounceBuscarProdutos()"><button onclick="buscarItems('produtos')"><i class="fas fa-search"></i></button></div>
-            <div class="filtros-container">
+            <div class="listagem-header"><button class="btn-voltar" onclick="navegarPara('homeScreen')"><i class="fas fa-arrow-left"></i> Início</button><h2>Produtos personalizados</h2><div class="view-toggle"><button onclick="alternarVisualizacao('grid')" class="active" id="viewGrid"><i class="fas fa-th"></i> Grade</button><button onclick="alternarVisualizacao('lista')" id="viewList"><i class="fas fa-list"></i> Lista</button></div></div>
+            <div class="search-box"><i class="fas fa-search"></i><input type="text" id="searchProdutos" aria-label="Buscar produtos" placeholder="Buscar produtos..." oninput="debounceBuscarProdutos()"><button onclick="buscarItems('produtos')"><i class="fas fa-search"></i></button></div>
+            <details class="gx-filter-details"><summary>Ordenar ou filtrar por preço</summary><div class="filtros-container">
                 <label>Ordenar:</label><select id="filtroOrdenacao" onchange="aplicarFiltros()"><option value="relevancia">Relevância</option><option value="menorPreco">Menor preço</option><option value="maiorPreco">Maior preço</option><option value="maisVendidos">Mais vendidos</option><option value="nome">Nome A-Z</option></select>
                 <div class="preco-range"><label>Preço:</label><input type="number" id="filtroPrecoMin" placeholder="Min" onchange="aplicarFiltros()"><span>–</span><input type="number" id="filtroPrecoMax" placeholder="Max" onchange="aplicarFiltros()"></div>
                 <button onclick="limparFiltros()" style="padding:6px 12px;background:rgba(255,255,255,0.1);border:1px solid var(--vidro-borda);border-radius:8px;color:var(--cor-texto);cursor:pointer;">Limpar</button>
             </div>
+            </details>
             <div id="stickyCategories"></div>
             <div id="produtosCategoriasContainer" class="grid-categorias"></div>
+            <p id="gxProdutosCount" class="gx-results-summary" role="status"></p>
             <div id="produtosProdutosContainer" class="produtos-grid"></div>
             <div class="paginacao-container" id="paginacaoContainer"></div>
         </div>
     </div>
 
-    <nav class="mobile-nav" aria-label="Navegação principal">
-        <button type="button" data-screen="homeScreen" aria-label="Ir para o início" onclick="navegarPara('homeScreen')" class="active"><i class="fas fa-home" aria-hidden="true"></i><span>Início</span></button>
-        <button type="button" data-screen="escolhaScreen" aria-label="Buscar produtos e serviços" onclick="navegarPara('escolhaScreen')"><i class="fas fa-search" aria-hidden="true"></i><span>Buscar</span></button>
-        <button type="button" aria-label="Abrir carrinho" onclick="abrirDrawer()"><i class="fas fa-shopping-cart" aria-hidden="true"></i><span>Carrinho</span><span class="mobile-cart-badge" id="mobileCartBadge" aria-live="polite">0</span></button>
-        <button type="button" aria-label="Abrir favoritos" onclick="abrirFavDrawer()"><i class="fas fa-heart" aria-hidden="true"></i><span>Favoritos</span></button>
-        <a href="https://wa.me/5521976121076" target="_blank" rel="noopener" aria-label="Falar pelo WhatsApp" style="text-decoration:none;color:var(--cor-texto);display:flex;flex-direction:column;align-items:center;gap:2px;"><i class="fab fa-whatsapp" style="color:#25D366;" aria-hidden="true"></i><span>WhatsApp</span></a>
+    <nav class="mobile-nav" aria-label="Menu principal">
+        <button type="button" data-screen="homeScreen" onclick="navegarPara('homeScreen')" class="active"><i class="fas fa-home" aria-hidden="true"></i><span>Início</span></button>
+        <button type="button" data-screen="produtosScreen" onclick="navegarPara('produtosScreen')"><i class="fas fa-th-large" aria-hidden="true"></i><span>Produtos</span></button>
+        <button type="button" data-screen="servicosScreen" onclick="navegarPara('servicosScreen')"><i class="fas fa-print" aria-hidden="true"></i><span>Serviços</span></button>
+        <button type="button" data-cart onclick="abrirDrawer()"><i class="fas fa-shopping-cart" aria-hidden="true"></i><span>Pedido <b id="mobileCartBadge" class="gx-mobile-count" hidden>0</b></span></button>
     </nav>
+
 
     <footer class="footer">
         <span>Gudyx Custom © 2026</span>
@@ -1651,23 +1768,15 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         let debounceTimerGlobal, debounceTimerProd, debounceTimerServ;
         let pedidoAvaliacaoAtual = null;
         let produtosCarregados = 0;
+        let gxCatalogStatus = 'loading';
+        const gxListLimits = { produtos:24, servicos:24, global:24 };
         const PRODUTOS_POR_VEZ = 10;
 
         let inactivityTimer = null;
         const spyMessages = ["E aí, tá comprando ou só olhando? 😂","Gostou de algum produto? 😉","Tô aqui, não te abandonei! 🫶","A Gudyx tem os melhores preços! 🎯","Olha, se eu fosse você, não deixava passar essa promoção! 🔥"];
 
-        function resetInactivityTimer() {
-            clearTimeout(inactivityTimer);
-            const spy = document.getElementById('spyGluudyx');
-            if(spy) spy.style.display = 'none';
-            inactivityTimer = setTimeout(() => {
-                const spy = document.getElementById('spyGluudyx');
-                if(spy) {
-                    spy.style.display = 'flex';
-                    spy.querySelector('.spy-fala').textContent = spyMessages[Math.floor(Math.random() * spyMessages.length)];
-                }
-            }, 20000);
-        }
+        function resetInactivityTimer() { clearTimeout(inactivityTimer); }
+
 
         function salvarEstadoMascote() { localStorage.setItem('gudyx_mascote_state', JSON.stringify({ cliqueCount, ultimoCliqueTime, estaSumido, ultimaIrritacaoTimestamp, timestamp: Date.now() })); }
         function carregarEstadoMascote() { const saved = localStorage.getItem('gudyx_mascote_state'); if (saved) { try { const e = JSON.parse(saved); if (Date.now() - e.timestamp < RESET_INTERVAL) { cliqueCount = e.cliqueCount||0; ultimoCliqueTime = e.ultimoCliqueTime||0; estaSumido = e.estaSumido||false; ultimaIrritacaoTimestamp = e.ultimaIrritacaoTimestamp||0; if (estaSumido) { document.getElementById('peekingHead').classList.add('active'); document.getElementById('mascoteWrapper').classList.add('somiu'); } } } catch(e) {} } }
@@ -1676,16 +1785,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         firebase.initializeApp(firebaseConfig);
         const db = firebase.firestore();
 
-        async function carregarDadosFirebase() { 
-            try { 
+        async function carregarDadosFirebase() {
+            try {
                 const snapCat = await db.collection('categorias').get(); dados.categorias = snapCat.docs.map(d => ({ id: d.id, ...d.data() })); atualizarVitrineMobileSafe();
-                const snapProd = await db.collection('produtos').get(); dados.produtos = snapProd.docs.map(d => ({ id: d.id, ...d.data() })); 
-                const snapFrases = await db.collection('config').doc('frases').get(); dados.frases = snapFrases.exists ? snapFrases.data().lista : []; 
-                const snapFaq = await db.collection('config').doc('faq').get(); dados.faq = snapFaq.exists ? snapFaq.data().perguntas : []; 
-                const snapConfigLoja = await db.collection('config').doc('loja').get(); if (snapConfigLoja.exists) { 
+                const snapProd = await db.collection('produtos').get(); dados.produtos = snapProd.docs.map(d => ({ id: d.id, ...d.data() })); gxCatalogStatus = 'ready'; gxRenderHome(); gxRenderActiveList();
+                const snapFrases = await db.collection('config').doc('frases').get(); dados.frases = snapFrases.exists ? snapFrases.data().lista : [];
+                const snapFaq = await db.collection('config').doc('faq').get(); dados.faq = snapFaq.exists ? snapFaq.data().perguntas : [];
+                const snapConfigLoja = await db.collection('config').doc('loja').get(); if (snapConfigLoja.exists) {
                     configLoja = snapConfigLoja.data();
                     if(!configLoja.contato) configLoja.contato = {};
-                    
+
                     document.getElementById('modalContatoWhatsApp').textContent = configLoja.contato.whatsApp || '(21) 97612-1076';
                     document.getElementById('modalContatoEmail').textContent = configLoja.contato.email || 'contato@gudyx.com';
                     document.getElementById('modalContatoEndereco').textContent = configLoja.contato.endereco || 'Duque de Caxias - RJ';
@@ -1708,8 +1817,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
                     document.getElementById('miniGluudyx').querySelector('img').src = design.mascoteUrl;
                 }
 
-            } catch(e) { console.error('Firestore:', e); } 
-            carregarCarrinho(); carregarFavoritos(); carregarAvaliacoes(); carregarEstadoMascote(); 
+            } catch(e) { console.error('Firestore:', e); gxCatalogStatus = dados.produtos.length ? 'ready' : 'error'; }
+            gxRenderHome(); gxRenderActiveList();
+            carregarCarrinho(); carregarFavoritos(); carregarAvaliacoes(); carregarEstadoMascote();
             verificarLinkAvaliacao();
             atualizarVisibilidadeJogos();
             resetInactivityTimer();
@@ -1732,16 +1842,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             } else { btnRaspa.style.display = 'none'; }
         }
 
-        function iniciarListenerFirebase() { 
-            db.collection('produtos').onSnapshot(s => { dados.produtos = s.docs.map(d => ({ id: d.id, ...d.data() })); if (document.getElementById('homeScreen').classList.contains('active')) { resetarSlider(); carregarMaisVendidos(); } });
-            db.collection('categorias').onSnapshot(s => { dados.categorias = s.docs.map(d => ({ id: d.id, ...d.data() })); atualizarVitrineMobileSafe(); });
+        function iniciarListenerFirebase() {
+            db.collection('produtos').onSnapshot(s => { dados.produtos = s.docs.map(d => ({ id: d.id, ...d.data() })); gxCatalogStatus = 'ready'; gxRenderHome(); gxRenderActiveList(); if (document.getElementById('homeScreen').classList.contains('active')) { resetarSlider(); carregarMaisVendidos(); } });
+            db.collection('categorias').onSnapshot(s => { dados.categorias = s.docs.map(d => ({ id: d.id, ...d.data() })); gxRenderHome(); gxRenderActiveList(); });
             db.collection('config').doc('jogos').onSnapshot(s => { if (s.exists) { configJogos = s.data(); atualizarVisibilidadeJogos(); } });
             db.collection('config').doc('precificacao').onSnapshot(s => { if (s.exists) { configPrecificacao = s.data(); } });
             db.collection('config').doc('design').onSnapshot(s => { if (s.exists) { const d = s.data(); if (d.bgUrl) document.querySelector('.bg-container').style.backgroundImage = `url('${d.bgUrl}')`; if (d.bgColor) document.documentElement.style.setProperty('--bg-body', d.bgColor); if (d.cardBg) document.documentElement.style.setProperty('--vidro-fundo', d.cardBg); if (d.cardBorder) document.documentElement.style.setProperty('--vidro-borda', d.cardBorder); if (d.mascoteUrl) { document.getElementById('mascoteImg').src = d.mascoteUrl; document.querySelector('#peekingHead img').src = d.mascoteUrl; document.querySelector('#chatModal .chat-header img').src = d.mascoteUrl; document.getElementById('miniGluudyx').querySelector('img').src = d.mascoteUrl; } } });
-            
-            db.collection('config').doc('loja').onSnapshot(s => { 
-                if (s.exists) { 
-                    configLoja = s.data(); 
+
+            db.collection('config').doc('loja').onSnapshot(s => {
+                if (s.exists) {
+                    configLoja = s.data();
                     if(!configLoja.contato) configLoja.contato = {};
                     document.getElementById('modalContatoWhatsApp').textContent = configLoja.contato.whatsApp || '(21) 97612-1076';
                     document.getElementById('modalContatoEmail').textContent = configLoja.contato.email || 'contato@gudyx.com';
@@ -1753,34 +1863,13 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
         function getImagemPrincipal(prod) { return prod.imagens?.length ? prod.imagens[0] : prod.imagem || 'https://placehold.co/140x140/0b041c/00f2fe?text=Sem+Img'; }
         function isPromoActive(prod) { if (!prod.promocao) return false; const now = new Date(); if (prod.promoStart && new Date(prod.promoStart) > now) return false; if (prod.promoEnd && new Date(prod.promoEnd) < now) return false; return true; }
-        
+
         function getEstoque(prod) { return 9999; }
         function isEmEstoque(prod) { return true; }
 
         function salvarDados() { localStorage.setItem('gudyxDados', JSON.stringify(dados)); }
 
-        function atualizarVitrineMobileSafe() {
-            const container = document.getElementById('mobileHomeCategories');
-            if (!container) return;
-            container.innerHTML = '';
-            const categorias = (dados.categorias || []).filter(c => c.tipo === 'produtos');
-            const icones = ['fa-cake-candles','fa-box-open','fa-tags','fa-id-card','fa-bag-shopping','fa-image','fa-star','fa-wand-magic-sparkles'];
-            categorias.slice(0, 12).forEach((cat, index) => {
-                const btn = document.createElement('button');
-                btn.type = 'button';
-                btn.className = 'mobile-cat';
-                const img = cat.imagem ? `<img src="${cat.imagem}" loading="lazy" alt="">` : '';
-                btn.innerHTML = `${img}<span class="cat-icon"><i class="fas ${icones[index % icones.length]}"></i></span><span class="cat-label">${cat.nome || 'Categoria'}</span>`;
-                btn.onclick = () => {
-                    navegarPara('produtosScreen');
-                    setTimeout(() => selecionarCategoria('produtos', cat.id), 150);
-                };
-                container.appendChild(btn);
-            });
-            if (!categorias.length) {
-                container.innerHTML = '<span style="opacity:.5;font-size:.75rem;padding:8px 4px;">Cadastre categorias de produtos no Admin para vê-las aqui.</span>';
-            }
-        }
+        function atualizarVitrineMobileSafe() { gxRenderHome(); }
 
         function buscarPorPalavraMobile(termo) {
             navegarPara('produtosScreen');
@@ -1802,20 +1891,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
         // 🔥 SISTEMA DE NAVEGAÇÃO COM HISTÓRICO (BOTÃO VOLTAR DO CELULAR) E SCROLL TOPO
         function navegarPara(id) {
+            if (id === 'escolhaScreen') id = 'homeScreen';
+            closeAllModals();
             mostrarTela(id);
-            window.history.pushState({ screen: id }, '', '#' + id);
-
-            // 🔥 FORÇA O NAVEGADOR A IR PARA O TOPO DA PÁGINA ASSIM QUE A TELA ABRIR
-            requestAnimationFrame(() => {
-                window.scrollTo({ top: 0, behavior: 'smooth' });
-            });
-
-            // 🔥 CARREGA AS CATEGORIAS E PRODUTOS AUTOMATICAMENTE AO ENTRAR NAS TELAS
-            if (id === 'servicosScreen') {
-                carregarCategorias('servicos');
-            } else if (id === 'produtosScreen') {
-                carregarCategorias('produtos');
-            }
+            categoriaSelecionada = null;
+            const input = document.getElementById(id === 'servicosScreen' ? 'searchServicos' : 'searchProdutos');
+            if (input) input.value = '';
+            window.history.pushState({ screen:id }, '', '#' + id);
+            if (id === 'produtosScreen' || id === 'servicosScreen') carregarCategorias(id === 'produtosScreen' ? 'produtos' : 'servicos');
+            if (id === 'homeScreen') gxRenderHome();
+            window.scrollTo({ top:0, behavior:'instant' });
         }
 
         function atualizarNavegacaoMobile(id) {
@@ -1830,7 +1915,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         // 🔥 FUNÇÃO PARA DETECTAR SE ALGUM MODAL / CARRINHO ESTÁ ABERTO
         function isAnyModalOpen() {
             return document.querySelector(
-                '#productModal.active, #cartDrawer.open, #favDrawer.open, ' +
+                '#easyOrderModal.active, #productModal.active, #cartDrawer.open, #favDrawer.open, ' +
                 '#agendamentoModal.active, #avaliacaoModal.active, #welcomeModal.active, ' +
                 '#modalSobre.active, #modalContato.active, #comoFuncionaModal.active, ' +
                 '#faqModal.active, #raspadinhaModal.active, #lightboxOverlay.active, ' +
@@ -1840,6 +1925,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
         // 🔥 FUNÇÃO PARA FECHAR TODOS OS MODAIS/DRAWERS
         function closeAllModals() {
+            fecharPedidoFacil();
             document.querySelectorAll('#productModal.active, #agendamentoModal.active, #avaliacaoModal.active, #faqModal.active, #raspadinhaModal.active, #lightboxOverlay.active, #tourOverlay.active, #alertaContainer.active, #welcomeModal.active, #modalSobre.active, #modalContato.active').forEach(el => {
                 if(el) el.classList.remove('active');
             });
@@ -1855,40 +1941,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         }
 
         // 🔥 NOVO LISTENER DO BOTÃO VOLTAR (100% CORRETO E À PROVA DE FALHAS)
-        window.addEventListener('popstate', function(event) {
-            // 1. PRIORIDADE ABSOLUTA: Se algum modal/drawer estiver aberto, feche e TRAVE a saída
-            if (isAnyModalOpen()) {
-                closeAllModals();
-                const currentHash = window.location.hash || '#homeScreen';
-                const currentScreen = currentHash.replace('#', '');
-                history.pushState({ screen: currentScreen }, '', currentHash);
-                return;
-            }
-
-            // 2. Se não houver modal, lidar com a navegação normal de telas
-            if (event.state && event.state.screen) {
-                // Se houver um estado de categoria, recarregue-a
-                if (event.state.categoriaId && (event.state.screen === 'produtosScreen' || event.state.screen === 'servicosScreen')) {
-                    const tipo = event.state.screen.includes('produtos') ? 'produtos' : 'servicos';
-                    mostrarTela(event.state.screen);
-                    carregarCategorias(tipo);
-                    setTimeout(() => selecionarCategoria(tipo, event.state.categoriaId), 100);
-                } else {
-                    mostrarTela(event.state.screen);
-                }
-            } else {
-                carregarCategoriaPorHash();
-                if (!window.location.hash.includes('categoria')) {
-                    mostrarTela('homeScreen');
-                }
-            }
+        window.addEventListener('popstate', function() {
+            closeAllModals();
+            gxRestoreRoute();
         });
 
         if (window.location.hash === '') {
             window.history.replaceState({ screen: 'homeScreen' }, '', '#homeScreen');
         } else {
             const hash = window.location.hash.replace('#', '');
-            if (document.getElementById(hash)) {
+            if (hash !== 'escolhaScreen' && document.getElementById(hash)) {
                 mostrarTela(hash);
                 window.history.replaceState({ screen: hash }, '', '#' + hash);
             }
@@ -1962,31 +2024,25 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             });
         }
 
-        function gxMakeCartKey(prodId, note='') {
-            const cleanNote = String(note || '').trim().toLowerCase();
-            let hash = 0;
-            for (let i = 0; i < cleanNote.length; i++) {
-                hash = ((hash << 5) - hash) + cleanNote.charCodeAt(i);
-                hash |= 0;
-            }
-            return `${prodId}__${Math.abs(hash)}`;
+        function gxMakeCartKey(prodId, note='', options=[]) {
+            return JSON.stringify([String(prodId), String(note).trim(), options.map(o => [o.nome, gxParseCurrency(o.preco)]).sort((a,b)=>JSON.stringify(a).localeCompare(JSON.stringify(b)))]);
         }
 
         function gxGetCartItemKey(item) {
-            if (!item.cartKey) item.cartKey = gxMakeCartKey(item.id, item.observacao || '');
+            if (!item.cartKey) item.cartKey = gxMakeCartKey(item.id, item.observacao || '', item.opcoes || []);
             return item.cartKey;
         }
 
-        function gxResolveProductUnitPrice(prod, qtd=1) {
+        function gxResolveProductUnitPrice(prod, qtd=1, options=[]) {
             if (!prod) return 0;
-            return gxParseCurrency(calcularPrecoTotal(prod, [], Math.max(1, Number(qtd) || 1)));
+            return gxParseCurrency(calcularPrecoTotal(prod, [], Math.max(1, Number(qtd) || 1))) + options.reduce((total,o)=>total + gxParseCurrency(o.preco),0);
         }
 
         function gxRefreshCartItemPrice(item) {
             if (!item) return 0;
             const prod = dados.produtos.find(p => p.id === item.id);
             if (prod) {
-                const resolved = gxResolveProductUnitPrice(prod, item.quantidade);
+                const resolved = gxResolveProductUnitPrice(prod, item.quantidade, item.opcoes || []);
                 item.preco = resolved.toFixed(2).replace('.', ',');
                 item.precoNumerico = resolved;
                 item.nome = item.nome || prod.nome;
@@ -2001,7 +2057,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
         function gxMigrateCartItems() {
             carrinho = (Array.isArray(carrinho) ? carrinho : []).map(item => {
-                item.quantidade = Math.max(1, Number(item.quantidade) || 1);
+                item.quantidade = gxQty(item.quantidade);
                 gxGetCartItemKey(item);
                 gxRefreshCartItemPrice(item);
                 return item;
@@ -2067,7 +2123,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             drawer.addEventListener('touchend', e => {
                 if (!drawer.classList.contains('open')) return;
                 const diff = touchCurrentXDrawer - touchStartXDrawer;
-                if (diff > 80) { fecharDrawer(); drawer.style.transform = ''; } 
+                if (diff > 80) { fecharDrawer(); drawer.style.transform = ''; }
                 else { drawer.style.transform = ''; }
                 touchStartXDrawer = 0; touchCurrentXDrawer = 0;
             });
@@ -2085,198 +2141,234 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             drawer.addEventListener('touchend', e => {
                 if (!drawer.classList.contains('open')) return;
                 const diff = touchCurrentXDrawer - touchStartXDrawer;
-                if (diff > 80) { fecharFavDrawer(); drawer.style.transform = ''; } 
+                if (diff > 80) { fecharFavDrawer(); drawer.style.transform = ''; }
                 else { drawer.style.transform = ''; }
                 touchStartXDrawer = 0; touchCurrentXDrawer = 0;
             });
         }
 
         function renderizarDrawer() {
-            const body = document.getElementById('cartDrawerBody');
-            const totalEl = document.getElementById('cartDrawerTotal');
-
-            if (!carrinho.length) {
-                body.innerHTML = '<div class="cart-empty"><strong>Seu carrinho está vazio.</strong><br><span>Escolha um item e toque em “Fazer pedido fácil”.</span></div>';
-                totalEl.textContent = 'R$ 0,00';
-                return;
+            const body=document.getElementById('cartDrawerBody');
+            const totalEl=document.getElementById('cartDrawerTotal');
+            const next=document.getElementById('gxCartContinue');
+            body.replaceChildren();
+            next.disabled=!carrinho.length;
+            const helper=document.getElementById('gxCartAccountingHelper');
+            helper.replaceChildren(); helper.style.display='none';
+            if(!carrinho.length) {
+                const empty=document.createElement('div');empty.className='gx-empty';
+                empty.innerHTML='<strong>Seu pedido está vazio.</strong><p>Escolha um produto ou serviço e toque em “Escolher”.</p>';
+                const button=document.createElement('button');button.type='button';button.className='gx-primary';button.textContent='Ver o catálogo';button.onclick=()=>navegarPara('homeScreen');empty.append(button);body.append(empty);totalEl.textContent=gxMoney(0);return;
             }
-
-            let html = '';
-            let subtotal = 0;
-
-            carrinho.forEach(item => {
-                const key = gxGetCartItemKey(item);
-                const precoNumerico = gxRefreshCartItemPrice(item);
-                const quantidade = Math.max(1, Number(item.quantidade) || 1);
-                const sub = precoNumerico * quantidade;
-                subtotal += sub;
-
-                html += `<div class="cart-drawer-item gx-cart-item" data-cart-key="${key}">
-                    <div class="gx-cart-item-main">
-                        <img src="${item.imagem||'https://placehold.co/50'}" class="item-img" loading="lazy" alt="${item.nome}">
-                        <div class="item-info">
-                            <h4>${item.nome}</h4>
-                            <div class="gx-item-price">${gxMoney(precoNumerico)} cada</div>
-                            <div class="gx-item-subtotal">Subtotal: ${gxMoney(sub)}</div>
-                            ${item.observacao ? `<div class="gx-item-note"><i class="fas fa-note-sticky"></i> ${item.observacao}</div>` : ''}
-                        </div>
-                    </div>
-                    <div class="gx-cart-controls" aria-label="Quantidade de ${item.nome}">
-                        <span class="gx-qty-label">Quantidade</span>
-                        <div class="gx-qty-row">
-                            <button type="button" onclick="alterarQtdCarrinho('${key}',-1)">−</button>
-                            <span class="qtd" aria-live="polite">${quantidade}</span>
-                            <button type="button" onclick="alterarQtdCarrinho('${key}',1)">+</button>
-                        </div>
-                        <button class="gx-remove-item" type="button" onclick="removerItemCarrinho('${key}')">
-                            <i class="fas fa-trash"></i> Remover item
-                        </button>
-                    </div>
-                </div>`;
+            carrinho.forEach(item=>{
+                const key=gxGetCartItemKey(item), unit=gxRefreshCartItemPrice(item);
+                const card=document.createElement('div');card.className='cart-drawer-item gx-cart-item';
+                const header=document.createElement('div');header.className='gx-cart-item-main';
+                const img=document.createElement('img');img.src=item.imagem || 'https://placehold.co/64';img.alt=item.nome;img.className='item-img';
+                const info=document.createElement('div');info.className='item-info';
+                const title=document.createElement('h4');title.textContent=item.nome;
+                const price=document.createElement('div');price.className='gx-item-price';price.textContent=gxMoney(unit)+' cada';
+                const subtotal=document.createElement('div');subtotal.className='gx-item-subtotal';subtotal.textContent='Subtotal: '+gxMoney(unit*item.quantidade);
+                info.append(title,price,subtotal);
+                for(const note of [item.opcoes?.length?'Adicionais: '+item.opcoes.map(o=>o.nome).join(', '):'',item.observacao]) if(note){const el=document.createElement('div');el.className='gx-item-note';el.textContent=note;info.append(el);}
+                header.append(img,info);
+                const controls=document.createElement('div');controls.className='gx-cart-controls';
+                const qty=document.createElement('div');qty.className='gx-qty-row';
+                const less=document.createElement('button');less.type='button';less.textContent='−';less.setAttribute('aria-label','Diminuir quantidade de '+item.nome);less.onclick=()=>alterarQtdCarrinho(key,-1);
+                const count=document.createElement('span');count.className='qtd';count.textContent=item.quantidade;count.setAttribute('aria-label','Quantidade: '+item.quantidade);
+                const more=document.createElement('button');more.type='button';more.textContent='+';more.setAttribute('aria-label','Aumentar quantidade de '+item.nome);more.disabled=item.quantidade>=9999;more.onclick=()=>alterarQtdCarrinho(key,1);
+                qty.append(less,count,more);
+                const edit=document.createElement('button');edit.type='button';edit.className='gx-link';edit.textContent='Alterar detalhes';edit.onclick=()=>gxEditCartItem(key);
+                const remove=document.createElement('button');remove.type='button';remove.className='gx-remove-item';remove.textContent='Remover';remove.setAttribute('aria-label','Remover '+item.nome);remove.onclick=()=>removerItemCarrinho(key);
+                controls.append(qty,edit,remove);card.append(header,controls);body.append(card);
             });
-
-            body.innerHTML = html;
-            const total = gxApplyCoupon(subtotal);
-            totalEl.textContent = gxMoney(total);
-
-            const helper = document.getElementById('gxCartAccountingHelper');
-            if (helper) {
-                if (cupomAtual) {
-                    helper.innerHTML = `<span>Subtotal: <b>${gxMoney(subtotal)}</b></span><span>Desconto aplicado</span>`;
-                    helper.style.display = 'flex';
-                } else {
-                    helper.style.display = 'none';
-                }
-            }
+            const subtotal=gxCartSubtotal();totalEl.textContent=gxMoney(gxApplyCoupon(subtotal));
+            if(cupomAtual){helper.textContent='Subtotal: '+gxMoney(subtotal)+' · Cupom '+cupomAtual.codigo+' aplicado';helper.style.display='block';}
         }
-        
 
-        let easyOrderState = { productId:null, quantity:1, note:'', step:1 };
 
-        function abrirPedidoFacil(prodId, initialQty=1) {
-            const prod = dados.produtos.find(p => p.id === prodId);
-            if (!prod) return mostrarToast('Produto não encontrado!', 'error');
+        let easyOrderState = { productId:null, quantity:1, options:[], note:'', editingKey:null };
+        let gxReturnFocus = null;
 
-            easyOrderState = { productId:prodId, quantity:Math.max(1,Number(initialQty)||1), note:'', step:1 };
+        function gxText(value) { return String(value ?? ''); }
+        function gxNormalize(value) { return gxText(value).normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().trim(); }
+        function gxEscape(value) { return gxText(value).replace(/[&<>"']/g, char => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[char])); }
+        function gxQty(value) { return Math.min(9999, Math.max(1, Math.floor(Number(value) || 1))); }
+        function gxOptionsFor(prod) {
+            const global = Array.isArray(configPrecificacao.servicos) ? configPrecificacao.servicos : [];
+            const own = Array.isArray(prod.opcoesProduto) ? prod.opcoesProduto : [];
+            return [...global, ...own].filter(o=>o && o.nome && o.nome !== 'precoManual').map(o=>({nome:String(o.nome),preco:gxParseCurrency(o.preco)}));
+        }
+
+        function abrirPedidoFacil(prodId, initialQty=1, settings={}) {
+            const prod = dados.produtos.find(p=>p.id===prodId);
+            if(!prod) return mostrarToast('Este item não está disponível. Escolha outro.', 'error');
+            gxReturnFocus = document.activeElement;
+            easyOrderState = { productId:prodId, quantity:gxQty(initialQty), options:settings.options || [], note:settings.note || '', editingKey:settings.editingKey || null };
             document.getElementById('easyProductImg').src = getImagemPrincipal(prod);
-            document.getElementById('easyProductImg').alt = prod.nome || 'Produto';
-            document.getElementById('easyProductName').textContent = prod.nome || 'Produto';
-            document.getElementById('easyProductPrice').textContent = `A partir de R$ ${calcularPrecoTotal(prod, []) || '0,00'}`;
-            document.getElementById('easyOrderNote').value = '';
+            document.getElementById('easyProductImg').alt = prod.nome || 'Item escolhido';
+            document.getElementById('easyProductName').textContent = prod.nome || 'Item escolhido';
+            document.getElementById('easyOrderTitle').textContent = settings.editingKey ? 'Alterar este item' : 'Escolha os detalhes';
+            document.getElementById('gxEasyAdd').textContent = settings.editingKey ? 'Salvar alterações' : 'Adicionar ao pedido';
+            document.getElementById('easyOrderNote').value = easyOrderState.note;
+            document.getElementById('gxEasyError').hidden = true;
+            const description = document.getElementById('gxEasyDescription');
+            // A descrição cadastrada é exibida como texto nesta tela enxuta.
+            const parsed = new DOMParser().parseFromString(prod.descricao || '', 'text/html');
+            description.textContent = parsed.body.textContent || 'Os detalhes da personalização serão combinados pelo WhatsApp.';
+            if(prod.mostrarDimensoes && prod.dimensoes) description.append(document.createElement('br'), document.createTextNode('Medidas: ' + prod.dimensoes));
+            document.getElementById('gxEasyDetails').open = false;
+            const options = gxOptionsFor(prod);
+            const container = document.getElementById('gxEasyOptionsList');
+            container.replaceChildren();
+            // Também mantém adicionais de um pedido antigo que deixaram de constar na configuração.
+            for(const old of easyOrderState.options) if(!options.some(o=>o.nome===old.nome && o.preco===gxParseCurrency(old.preco))) options.push(old);
+            options.forEach((option,index)=>{
+                const label = document.createElement('label'); label.className='gx-option';
+                const checkbox = document.createElement('input'); checkbox.type='checkbox'; checkbox.dataset.index=index;
+                checkbox.checked=easyOrderState.options.some(o=>o.nome===option.nome && gxParseCurrency(o.preco)===gxParseCurrency(option.preco));
+                const name=document.createElement('span'); name.textContent=option.nome;
+                const price=document.createElement('small'); price.textContent='+ ' + gxMoney(option.preco);
+                checkbox.addEventListener('change',()=>{
+                    easyOrderState.options=[...container.querySelectorAll('input:checked')].map(input=>options[Number(input.dataset.index)]);
+                    easySyncQty();
+                });
+                label.append(checkbox,name,price); container.append(label);
+            });
+            document.getElementById('gxEasyOptions').hidden=!options.length;
             easySyncQty();
-            easyGoToStep(1);
+            fecharDrawer();
             document.getElementById('easyOrderModal').classList.add('active');
-            document.body.style.overflow = 'hidden';
+            document.getElementById('easyQtyInput').focus({preventScroll:true});
+            document.getElementById('easyQtyInput').select();
         }
 
         function fecharPedidoFacil() {
-            document.getElementById('easyOrderModal')?.classList.remove('active');
-            document.body.style.overflow = '';
+            const modal=document.getElementById('easyOrderModal');
+            const wasOpen=modal?.classList.contains('active');
+            modal?.classList.remove('active');
+            if(wasOpen && gxReturnFocus?.isConnected) gxReturnFocus.focus({preventScroll:true});
         }
-
-        function easyGoToStep(step) {
-            easyOrderState.step = step;
-            document.querySelectorAll('.easy-step').forEach(s => s.classList.remove('active'));
-            document.getElementById(`easyStep${step}`)?.classList.add('active');
-            document.querySelectorAll('.easy-order-progress > div').forEach(el => {
-                const n = Number(el.dataset.easyStep || 0);
-                el.classList.toggle('active', n === step);
-                el.classList.toggle('done', n < step);
-            });
-            if (step === 4) easyUpdateSummary();
-        }
-
-        function easyChangeQty(delta) {
-            easyOrderState.quantity = Math.max(1, easyOrderState.quantity + delta);
-            easySyncQty();
-        }
-        function easySetQty(value) {
-            easyOrderState.quantity = Math.max(1, Number(value) || 1);
-            easySyncQty();
-        }
+        function easyChangeQty(delta) { easyOrderState.quantity=gxQty(easyOrderState.quantity+delta); easySyncQty(); }
+        function easySetQty(value) { easyOrderState.quantity=gxQty(value); easySyncQty(); }
         function easySyncQty() {
-            const input = document.getElementById('easyQtyInput');
-            if(input) input.value = easyOrderState.quantity;
-        }
-
-        function easyQtyInputChanged(value) {
-            const parsed = parseInt(value, 10);
-            if(value === '' || Number.isNaN(parsed)) return;
-            easyOrderState.quantity = Math.max(1, parsed);
-        }
-
-        function easyQtyNormalizeInput() {
-            const input = document.getElementById('easyQtyInput');
-            if(!input) return;
-            let parsed = parseInt(input.value, 10);
-            if(Number.isNaN(parsed) || parsed < 1) parsed = 1;
-            easyOrderState.quantity = parsed;
-            input.value = parsed;
-        }
-
-        function easyUpdateSummary() {
-            const prod = dados.produtos.find(p => p.id === easyOrderState.productId);
+            document.getElementById('easyQtyInput').value=easyOrderState.quantity;
+            const prod=dados.produtos.find(p=>p.id===easyOrderState.productId);
             if(!prod) return;
-            easyOrderState.note = document.getElementById('easyOrderNote')?.value.trim() || '';
-            document.getElementById('easySummaryProduct').textContent = prod.nome || 'Produto';
-            document.getElementById('easySummaryQty').textContent = `${easyOrderState.quantity} unidade(s)`;
-            document.getElementById('easySummaryNote').textContent = easyOrderState.note || 'Sem observação';
+            const unit=gxResolveProductUnitPrice(prod,easyOrderState.quantity,easyOrderState.options);
+            document.getElementById('easyProductPrice').textContent=gxMoney(unit)+' cada';
+            document.getElementById('gxEasyUnit').textContent=easyOrderState.quantity+' × '+gxMoney(unit);
+            document.getElementById('gxEasyTotal').textContent=gxMoney(unit*easyOrderState.quantity);
         }
+        function easyQtyInputChanged(value) {
+            if(!/^\d+$/.test(value) || Number(value)<1 || Number(value)>9999) return;
+            easyOrderState.quantity=Number(value);
+            easySyncQty();
+        }
+        function easyQtyNormalizeInput() { easyOrderState.quantity=gxQty(document.getElementById('easyQtyInput').value); easySyncQty(); }
 
         function easyConfirmAddToCart() {
-            const prod = dados.produtos.find(p => p.id === easyOrderState.productId);
-            if(!prod) return;
-
-            easyOrderState.note = document.getElementById('easyOrderNote')?.value.trim() || '';
-            const note = easyOrderState.note;
-            const key = gxMakeCartKey(prod.id, note);
-            const existing = carrinho.find(c => gxGetCartItemKey(c) === key);
-
-            if(existing) {
-                existing.quantidade += easyOrderState.quantity;
-                gxRefreshCartItemPrice(existing);
-            } else {
-                const item = {
-                    id:prod.id,
-                    cartKey:key,
-                    quantidade:easyOrderState.quantity,
-                    observacao:note,
-                    nome:prod.nome,
-                    imagem:getImagemPrincipal(prod)
-                };
-                gxRefreshCartItemPrice(item);
-                carrinho.push(item);
-            }
-
+            if(!document.getElementById('easyOrderModal').classList.contains('active')) return;
+            const prod=dados.produtos.find(p=>p.id===easyOrderState.productId);
+            if(!prod) { document.getElementById('gxEasyError').hidden=false; document.getElementById('gxEasyError').textContent='Este item foi removido do catálogo. Escolha outro.'; return; }
+            const input=document.getElementById('easyQtyInput');
+            if(!input.checkValidity()) { input.reportValidity(); return; }
+            easyQtyNormalizeInput();
+            const note=document.getElementById('easyOrderNote').value.trim();
+            const options=easyOrderState.options.map(o=>({nome:o.nome,preco:gxParseCurrency(o.preco)}));
+            const key=gxMakeCartKey(prod.id,note,options);
+            const editing=easyOrderState.editingKey;
+            const previous=carrinho.find(item=>gxGetCartItemKey(item)===editing);
+            if(editing && !previous) return mostrarToast('O item não está mais no pedido. Abra o pedido novamente.','error');
+            const identical=carrinho.find(item=>gxGetCartItemKey(item)!==editing && gxMakeCartKey(item.id,item.observacao || '',item.opcoes || [])===key);
+            const combinedQty=(identical?.quantidade || 0)+easyOrderState.quantity;
+            if(combinedQty>9999) { const error=document.getElementById('gxEasyError'); error.hidden=false; error.textContent='O limite por item é de 9.999 unidades.'; return; }
+            if(editing) carrinho=carrinho.filter(item=>gxGetCartItemKey(item)!==editing);
+            if(identical) identical.quantidade=combinedQty;
+            else carrinho.push({id:prod.id,cartKey:key,quantidade:easyOrderState.quantity,observacao:note,opcoes:options,nome:prod.nome,imagem:getImagemPrincipal(prod)});
             salvarCarrinho();
-
-            document.querySelectorAll('.easy-step').forEach(s=>s.classList.remove('active'));
-            document.getElementById('easyStepDone').classList.add('active');
-            document.querySelectorAll('.easy-order-progress > div').forEach(el=>{
-                el.classList.remove('active');
-                el.classList.add('done');
-            });
-
-            mostrarToast(`✅ ${prod.nome} adicionado ao pedido.`, 'success');
-        }
-
-        function easyAddAnotherItem() {
-            fecharPedidoFacil();
-            fecharDrawer();
-            mostrarToast('Escolha o próximo item do pedido.', 'success');
-        }
-
-        function easyOpenCart() {
             fecharPedidoFacil();
             abrirDrawer();
+            document.getElementById('gxCartTitle').tabIndex=-1;
+            document.getElementById('gxCartTitle').focus({preventScroll:true});
         }
 
-        function addToCart(prodId, qtd=1) { 
-            const prod = dados.produtos.find(p=>p.id===prodId); 
+        function gxEditCartItem(key) {
+            const item=carrinho.find(i=>gxGetCartItemKey(i)===key);
+            if(item) abrirPedidoFacil(item.id,item.quantidade,{editingKey:key,note:item.observacao || '',options:item.opcoes || []});
+        }
+
+        function gxBuildOrderMessage(title,customer='',pickup='') {
+            let msg='*'+title+'*\n';
+            if(customer) msg+='Cliente: '+customer+'\n';
+            msg+='\n';
+            carrinho.forEach(item=>{
+                const unit=gxRefreshCartItemPrice(item);
+                msg+='*'+item.nome+'*\nQuantidade: '+item.quantidade+'\nValor: '+gxMoney(unit)+' cada\nSubtotal: '+gxMoney(unit*item.quantidade)+'\n';
+                if(item.opcoes?.length) msg+='Adicionais: '+item.opcoes.map(o=>o.nome).join(', ')+'\n';
+                if(item.observacao) msg+='Observação: '+item.observacao+'\n';
+                msg+='\n';
+            });
+            const subtotal=gxCartSubtotal();
+            if(cupomAtual) msg+='Cupom: '+cupomAtual.codigo+'\nSubtotal: '+gxMoney(subtotal)+'\n';
+            msg+='*Total: '+gxMoney(gxApplyCoupon(subtotal))+'*\n';
+            msg+=pickup ? '\nRetirada solicitada: '+pickup+'\nLocal: Duque de Caxias - RJ\n' : '\nAtendimento online. Quero combinar os detalhes e o prazo.\n';
+            msg+='\nAguardo a confirmação da Gudyx.';
+            return msg;
+        }
+        function gxOpenWhatsApp(message) {
+            const url='https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(message);
+            const opened=window.open(url,'_blank');
+            if(opened) opened.opener=null;
+            const box=document.getElementById('gxWhatsAppFallback');
+            if(box) box.remove();
+            const help=document.createElement('div'); help.id='gxWhatsAppFallback'; help.className='gx-empty';
+            const text=document.createElement('p'); text.textContent='Se o WhatsApp não abriu, use o botão abaixo. Confira a mensagem e toque em enviar no WhatsApp.';
+            const link=document.createElement('a'); link.href=url; link.target='_blank'; link.rel='noopener'; link.className='gx-primary'; link.textContent='Abrir meu pedido no WhatsApp';
+            help.append(text,link); document.getElementById('cartDrawerBody').prepend(help);
+            return url;
+        }
+
+        function gxInitSimpleCatalog() {
+            document.getElementById('searchGlobal').addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();buscaGlobal();}});
+            ['Produtos','Servicos'].forEach(tipo=>document.getElementById('search'+tipo).addEventListener('keydown',e=>{if(e.key==='Enter'){e.preventDefault();buscarItems(tipo.toLowerCase());}}));
+            document.getElementById('easyOrderModal').addEventListener('click',e=>{if(e.target.id==='easyOrderModal')fecharPedidoFacil();});
+            document.getElementById('modoToggle').setAttribute('aria-label','Alterar aparência');
+            document.getElementById('searchProdutos').nextElementSibling.setAttribute('aria-label','Buscar produtos');
+            document.getElementById('searchServicos').nextElementSibling.setAttribute('aria-label','Buscar serviços');
+            const overlays=['easyOrderModal','productModal','agendamentoModal','cartDrawer','favDrawer','comoFuncionaModal','modalSobre','modalContato'];
+            const openOverlays=()=>overlays.map(id=>document.getElementById(id)).filter(el=>el&&(el.classList.contains('active')||el.classList.contains('open')));
+            function sync() {
+                const open=openOverlays();
+                document.body.style.overflow=open.length?'hidden':'';
+                document.querySelectorAll('.screen').forEach(el=>{el.inert=!!open.length;});
+                ['cartDrawer','favDrawer'].forEach(id=>{const el=document.getElementById(id);el.setAttribute('aria-hidden',String(!el.classList.contains('open')));});
+            }
+            const observer=new MutationObserver(sync);
+            overlays.forEach(id=>{const el=document.getElementById(id);if(el)observer.observe(el,{attributes:true,attributeFilter:['class']});});
+            window.addEventListener('pagehide',()=>observer.disconnect(),{once:true});
+            document.addEventListener('keydown',event=>{
+                const open=openOverlays(); if(!open.length) return;
+                // Agendamento/edição ficam acima do carrinho.
+                const modal=open.find(el=>el.id==='agendamentoModal') || open.find(el=>el.id==='easyOrderModal') || open[0];
+                if(event.key==='Escape') { event.preventDefault();closeAllModals();return; }
+                if(event.key!=='Tab')return;
+                const controls=[...modal.querySelectorAll('button,a[href],input,select,textarea,[tabindex="0"]')].filter(el=>!el.disabled && el.getClientRects().length && !el.closest('[hidden]'));
+                if(!controls.length)return;
+                const first=controls[0],last=controls[controls.length-1];
+                if(event.shiftKey && (document.activeElement===first || !modal.contains(document.activeElement))) {event.preventDefault();last.focus();}
+                else if(!event.shiftKey && (document.activeElement===last || !modal.contains(document.activeElement))) {event.preventDefault();first.focus();}
+            });
+            sync(); gxRenderHome();
+        }
+
+
+        function addToCart(prodId, qtd=1) {
+            const prod = dados.produtos.find(p=>p.id===prodId);
             if(!prod) {
                 mostrarToast('Produto não encontrado!', 'error');
                 return;
-            } 
+            }
 
             if(prod.tipoItem === 'kit' && prod.componentes && prod.componentes.length > 0) {
                 prod.componentes.forEach(comp => {
@@ -2320,9 +2412,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
         function addToCartFromModal() {
             if(produtoModalAtual) {
+                const options = [...document.querySelectorAll('#modalOpcoesList input:checked')].map(cb=>({nome:cb.nextElementSibling.textContent,preco:cb.dataset.preco}));
                 const id = produtoModalAtual.id;
                 fecharModal();
-                abrirPedidoFacil(id, quantidadeModal || 1);
+                abrirPedidoFacil(id, quantidadeModal || 1, { options });
             }
         }
         function alterarQtdCarrinho(key, delta) {
@@ -2349,37 +2442,36 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             mostrarToast(`${item.nome} removido do carrinho.`, 'success');
         }
         function atualizarBadgeCarrinho() {
-            const t = carrinho.reduce((a,c)=>a+c.quantidade,0);
-            ['cartBadge','mobileCartBadge'].forEach(id => {
-                const b = document.getElementById(id);
-                if (!b) return;
-                b.textContent = t;
-                b.style.display = t ? 'flex' : 'none';
-                b.setAttribute('aria-label', `${t} ${t === 1 ? 'item' : 'itens'} no carrinho`);
-            });
+            const n = carrinho.reduce((total,item)=>total + item.quantidade,0);
+            ['cartBadge','mobileCartBadge'].forEach(id => { const el=document.getElementById(id); if(el) { el.textContent=n; el.hidden=!n; el.style.display=n?'inline-flex':'none'; } });
+            const button = document.querySelector('[data-cart]');
+            if(button) { button.dataset.empty=String(!n); button.setAttribute('aria-label', `Meu pedido: ${n} ${n===1?'item':'itens'}`); }
+            const total = document.getElementById('gxFloatingTotal');
+            if(total) total.textContent=n?gxMoney(gxApplyCoupon(gxCartSubtotal())):'';
         }
+
         function abrirDrawer() { renderizarDrawer(); document.getElementById('cartDrawerOverlay').classList.add('active'); document.getElementById('cartDrawer').classList.add('open'); mostrarMiniGluudyx(); }
         function fecharDrawer() { document.getElementById('cartDrawerOverlay').classList.remove('active'); document.getElementById('cartDrawer').classList.remove('open'); esconderMiniGluudyx(); }
         function limparCarrinho() { carrinho=[]; cupomAtual=null; salvarCarrinho(); }
-        function aplicarCupom() { 
-            const input = document.getElementById('cupomInput').value.trim().toUpperCase(); 
+        function aplicarCupom() {
+            const input = document.getElementById('cupomInput').value.trim().toUpperCase();
             let cupomEncontrado = null;
             if(dados.cupons && dados.cupons.length > 0){
                 cupomEncontrado = dados.cupons.find(c => c.codigo === input);
             }
             if(!cupomEncontrado){
-                const cuponsFixos = {'BEMVINDO10':{tipo:'percentual',valor:10},'GUDYX5':{tipo:'fixo',valor:5}}; 
+                const cuponsFixos = {'BEMVINDO10':{tipo:'percentual',valor:10},'GUDYX5':{tipo:'fixo',valor:5}};
                 if(cuponsFixos[input]) { cupomEncontrado = {codigo:input,...cuponsFixos[input]}; }
             }
 
-            if(cupomEncontrado) { 
-                cupomAtual = cupomEncontrado; 
-                document.getElementById('cupomMsg').textContent='Cupom aplicado!'; document.getElementById('cupomMsg').className='cupom-msg success'; 
-            } else { 
-                cupomAtual=null; 
-                document.getElementById('cupomMsg').textContent='Cupom inválido'; document.getElementById('cupomMsg').className='cupom-msg error'; 
-            } 
-            salvarCarrinho(); 
+            if(cupomEncontrado) {
+                cupomAtual = cupomEncontrado;
+                document.getElementById('cupomMsg').textContent='Cupom aplicado!'; document.getElementById('cupomMsg').className='cupom-msg success';
+            } else {
+                cupomAtual=null;
+                document.getElementById('cupomMsg').textContent='Cupom inválido'; document.getElementById('cupomMsg').className='cupom-msg error';
+            }
+            salvarCarrinho();
         }
         function itemSurpresa() {
             if (!configJogos.sorte || !configJogos.sorte.ativo) { return alert('Promoção indisponível no momento.'); }
@@ -2430,19 +2522,19 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             canvas.addEventListener('touchmove', (e) => { e.preventDefault(); raspar(e); });
         }
         function verificarRaspagem(ctx, canvas) { const imageData = ctx.getImageData(0, 0, canvas.width, canvas.height).data; let transparentes = 0; for (let i = 3; i < imageData.length; i += 4) { if (imageData[i] === 0) transparentes++; } const percentual = transparentes / (canvas.width * canvas.height); return percentual > 0.30; }
-        function revelarCupom(ctx, canvas) { 
+        function revelarCupom(ctx, canvas) {
             const cupons = configJogos.raspa.cupons && configJogos.raspa.cupons.length > 0 ? configJogos.raspa.cupons : [{codigo: 'RASPA5', valor: 5, tipo: 'percentual', descricao: '5% OFF'}];
-            const cupom = cupons[Math.floor(Math.random() * cupons.length)]; 
+            const cupom = cupons[Math.floor(Math.random() * cupons.length)];
             ctx.clearRect(0, 0, canvas.width, canvas.height); ctx.fillStyle = '#0b041c'; ctx.fillRect(0, 0, canvas.width, canvas.height);
             ctx.fillStyle = 'gold'; ctx.font = 'bold 26px Poppins'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-            if (cupom.valor > 0) { 
-                ctx.fillText(`${cupom.descricao}!`, canvas.width/2, canvas.height/2 - 20); 
+            if (cupom.valor > 0) {
+                ctx.fillText(`${cupom.descricao}!`, canvas.width/2, canvas.height/2 - 20);
                 ctx.font = 'bold 22px Poppins'; ctx.fillStyle = '#00f2fe';
-                ctx.fillText(`Cupom: ${cupom.codigo}`, canvas.width/2, canvas.height/2 + 30); 
-                aplicarCupomRaspadinha(cupom); 
+                ctx.fillText(`Cupom: ${cupom.codigo}`, canvas.width/2, canvas.height/2 + 30);
+                aplicarCupomRaspadinha(cupom);
                 setTimeout(() => { confetti({particleCount: 150, spread: 70, origin: { y: 0.5 }}); }, 100);
-            } else { ctx.fillStyle = '#ff4455'; ctx.fillText('Tente novamente!', canvas.width/2, canvas.height/2); } 
-            setTimeout(fecharRaspadinha, 6000); 
+            } else { ctx.fillStyle = '#ff4455'; ctx.fillText('Tente novamente!', canvas.width/2, canvas.height/2); }
+            setTimeout(fecharRaspadinha, 6000);
         }
         function aplicarCupomRaspadinha(cupom) { cupomAtual = cupom; document.getElementById('cupomMsg').textContent = `🎟️ Cupom ${cupom.codigo} aplicado!`; document.getElementById('cupomMsg').className = 'cupom-msg success'; salvarCarrinho(); }
 
@@ -2460,7 +2552,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         function atualizarFavoritosUI() { document.querySelectorAll('.btn-favorite').forEach(b => { const id = b.dataset.id; if(favoritos.includes(id)) { b.classList.add('active'); b.querySelector('i').className='fas fa-heart'; } else { b.classList.remove('active'); b.querySelector('i').className='far fa-heart'; } }); }
         function abrirFavDrawer() { renderizarFavDrawer(); document.getElementById('favDrawerOverlay').classList.add('active'); document.getElementById('favDrawer').classList.add('open'); }
         function fecharFavDrawer() { document.getElementById('favDrawerOverlay').classList.remove('active'); document.getElementById('favDrawer').classList.remove('open'); }
-        function renderizarFavDrawer() { const body = document.getElementById('favDrawerBody'); if (favoritos.length === 0) { body.innerHTML = '<div class="cart-empty">Nenhum favorito ainda.</div>'; return; } let html = ''; favoritos.forEach(id => { const prod = dados.produtos.find(p => p.id === id); if (!prod) return; 
+        function renderizarFavDrawer() { const body = document.getElementById('favDrawerBody'); if (favoritos.length === 0) { body.innerHTML = '<div class="cart-empty">Nenhum favorito ainda.</div>'; return; } let html = ''; favoritos.forEach(id => { const prod = dados.produtos.find(p => p.id === id); if (!prod) return;
             const precoFav = calcularPrecoTotal(prod, []) || '0,00';
             html += `<div class="cart-drawer-item"><img src="${getImagemPrincipal(prod)}" class="item-img" loading="lazy"><div class="item-info"><h4>${prod.nome}</h4><div class="item-price">R$ ${precoFav}</div></div><div class="item-actions"><button onclick="abrirModal('${prod.id}'); fecharFavDrawer();"><i class="fas fa-eye"></i></button><button class="btn-remove" onclick="toggleFavorito('${prod.id}'); renderizarFavDrawer();"><i class="fas fa-heart-broken"></i></button></div></div>`; }); body.innerHTML = html; }
         function compartilharFavoritos() { if (favoritos.length === 0) return alert('Nenhum favorito para compartilhar.'); const prods = favoritos.map(id => dados.produtos.find(p => p.id === id)).filter(p => p); const texto = prods.map(p => `🛒 ${p.nome} - R$ ${calcularPrecoTotal(p, []) || '0,00'}`).join('\n'); const msg = `*Minha lista de desejos da Gudyx:*\n\n${texto}\n\nQuero esses produtos!`; window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank'); }
@@ -2468,7 +2560,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         function alterarQuantidade(delta) { quantidadeModal = Math.max(1, quantidadeModal+delta); document.getElementById('qtdModal').textContent = quantidadeModal; atualizarPrecoECalculadora(quantidadeModal); }
 
         function calcularPrecoTotal(prod, opcoesSelecionadas, qtd = 1) {
-            let precoManualField = prod.precoManual; 
+            const base = gxParseCurrency(gxBasePrice(prod, [], qtd));
+            const extras = (opcoesSelecionadas || []).reduce((total,op)=>total + gxParseCurrency(op.preco),0);
+            return (base + extras).toFixed(2).replace('.', ',');
+        }
+        function gxBasePrice(prod, opcoesSelecionadas, qtd = 1) {
+            let precoManualField = prod.precoManual;
             if (!precoManualField && prod.opcoesProduto) {
                 if (Array.isArray(prod.opcoesProduto)) {
                     const found = prod.opcoesProduto.find(o => o.nome === 'precoManual');
@@ -2561,10 +2658,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         function toggleDetalhes() {
             const content = document.getElementById('modalDescCollapse');
             const btn = document.getElementById('btnDetalhes');
-            
+
             content.classList.toggle('open');
             btn.classList.toggle('aberto');
-            
+
             if (content.classList.contains('open')) {
                 btn.innerHTML = '📖 Ocultar Detalhes <i class="fas fa-chevron-up"></i>';
             } else {
@@ -2623,17 +2720,17 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             }
         }
 
-        function abrirModal(prodId) { 
-            const prod = dados.produtos.find(p=>p.id===prodId); 
-            if(!prod) return; 
+        function abrirModal(prodId) {
+            const prod = dados.produtos.find(p=>p.id===prodId);
+            if(!prod) return;
             produtoModalAtual=prod;
-            renderizarVideoProdutoGudyx(prod); 
-            quantidadeModal=1; 
-            document.getElementById('qtdModal').textContent='1'; 
-            prod.cliques=(prod.cliques||0)+1; salvarDados(); carregarMaisVendidos(); 
-            
-            document.getElementById('modalTitle').textContent=prod.nome; 
-            
+            renderizarVideoProdutoGudyx(prod);
+            quantidadeModal=1;
+            document.getElementById('qtdModal').textContent='1';
+            prod.cliques=(prod.cliques||0)+1; salvarDados(); carregarMaisVendidos();
+
+            document.getElementById('modalTitle').textContent=prod.nome;
+
             // 🔥 INJETAR DESCRIÇÃO DENTRO DO ACCORDION
             const descContent = document.getElementById('modalDesc');
             descContent.innerHTML = prod.descricao || 'Sem descrição adicional.';
@@ -2651,33 +2748,33 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             } else {
                 dimContainer.style.display = 'none';
             }
-            
-            document.getElementById('modalGallery').innerHTML = (prod.imagens?.length?prod.imagens:[getImagemPrincipal(prod)]).map(img=>`<img src="${img}" loading="lazy">`).join(''); 
-            
+
+            document.getElementById('modalGallery').innerHTML = (prod.imagens?.length?prod.imagens:[getImagemPrincipal(prod)]).map(img=>`<img src="${img}" loading="lazy">`).join('');
+
             const cartBtn = document.getElementById('modalAddCartBtn');
-            if(!isEmEstoque(prod)) { cartBtn.disabled=true; cartBtn.textContent='Esgotado'; } else { cartBtn.disabled=false; cartBtn.innerHTML='<i class="fas fa-cart-plus"></i> Adicionar'; } 
-            
-            document.getElementById('productModal').classList.add('active'); 
-            mostrarMiniGluudyx(); 
-            renderizarAvaliacoes(prodId); 
-            renderizarSugestoes(prodId); 
-            document.getElementById('contadorAoVivo').textContent = `👀 ${Math.floor(Math.random()*5)+1} pessoas estão vendo este produto agora`; 
+            if(!isEmEstoque(prod)) { cartBtn.disabled=true; cartBtn.textContent='Esgotado'; } else { cartBtn.disabled=false; cartBtn.textContent='Escolher este item'; }
+
+            document.getElementById('productModal').classList.add('active');
+            mostrarMiniGluudyx();
+            renderizarAvaliacoes(prodId);
+            renderizarSugestoes(prodId);
+            document.getElementById('contadorAoVivo').textContent = `👀 ${Math.floor(Math.random()*5)+1} pessoas estão vendo este produto agora`;
 
             // 🔸 Renderizar a Tabela de Preços Progressivo
             const tabelaContainer = document.getElementById('tabelaPrecosContainer');
             const tabelaGrid = document.getElementById('tabelaPrecosGrid');
             tabelaGrid.innerHTML = '';
-            
+
             if (prod.descontoProgressivo && prod.descontoProgressivo.length > 0) {
                 tabelaContainer.style.display = 'block';
                 prod.descontoProgressivo.forEach((regra, index) => {
                     const div = document.createElement('div');
                     div.className = 'linha-tabela';
                     div.dataset.index = index;
-                    
+
                     let valorExibido = '0,00';
                     if (regra.preco_final && regra.preco_final > 0) {
-                        valorExibido = regra.preco_final.toFixed(2).replace('.', ',');
+                        valorExibido = gxParseCurrency(regra.preco_final).toFixed(2).replace('.', ',');
                     } else if (regra.desconto && regra.desconto > 0) {
                         const base = parseFloat(String(prod.precoMaoObra || prod.preco || '0').replace(',', '.')) || 0;
                         const final = base * (1 - regra.desconto / 100);
@@ -2691,47 +2788,47 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
                 tabelaContainer.style.display = 'none';
             }
 
-            document.getElementById('resultadoSimulacao').innerHTML = ''; 
+            document.getElementById('resultadoSimulacao').innerHTML = '';
             document.getElementById('simuladorQtd').value = '';
-            
+
             // 🔸 Limpar opções e configurar opções
-            const opcoesContainer = document.getElementById('modalOpcoesList'); 
-            const opcoesContainerBox = document.getElementById('modalOpcoesContainer'); 
-            opcoesContainer.innerHTML = ''; 
+            const opcoesContainer = document.getElementById('modalOpcoesList');
+            const opcoesContainerBox = document.getElementById('modalOpcoesContainer');
+            opcoesContainer.innerHTML = '';
             let todasOpcoes = [];
-            if (configPrecificacao.servicos && configPrecificacao.servicos.length > 0) { 
-                configPrecificacao.servicos.forEach(serv => { 
-                    todasOpcoes.push({ nome: serv.nome, preco: serv.preco, tipo: 'global' }); 
-                }); 
+            if (configPrecificacao.servicos && configPrecificacao.servicos.length > 0) {
+                configPrecificacao.servicos.forEach(serv => {
+                    todasOpcoes.push({ nome: serv.nome, preco: serv.preco, tipo: 'global' });
+                });
             }
-            if (prod.opcoesProduto && prod.opcoesProduto.length > 0) { 
-                prod.opcoesProduto.forEach(op => { 
-                    todasOpcoes.push({ nome: op.nome, preco: op.preco, tipo: 'produto' }); 
-                }); 
+            if (prod.opcoesProduto && prod.opcoesProduto.length > 0) {
+                prod.opcoesProduto.forEach(op => {
+                    todasOpcoes.push({ nome: op.nome, preco: op.preco, tipo: 'produto' });
+                });
             }
-            if (todasOpcoes.length > 0) { 
-                opcoesContainerBox.style.display = 'block'; 
-                todasOpcoes.forEach((op, index) => { 
-                    const div = document.createElement('div'); 
-                    div.className = 'opcao-item'; 
-                    div.innerHTML = `<input type="checkbox" id="opcao_${index}" data-preco="${op.preco}" onchange="atualizarPrecoComOpcoes()"><label for="opcao_${index}" class="opcao-nome">${op.nome}</label><span class="opcao-preco">+ R$ ${op.preco}</span>`; 
-                    opcoesContainer.appendChild(div); 
-                }); 
-            } else { 
-                opcoesContainerBox.style.display = 'none'; 
+            if (todasOpcoes.length > 0) {
+                opcoesContainerBox.style.display = 'block';
+                todasOpcoes.forEach((op, index) => {
+                    const div = document.createElement('div');
+                    div.className = 'opcao-item';
+                    div.innerHTML = `<input type="checkbox" id="opcao_${index}" data-preco="${op.preco}" onchange="atualizarPrecoComOpcoes()"><label for="opcao_${index}" class="opcao-nome">${op.nome}</label><span class="opcao-preco">+ R$ ${op.preco}</span>`;
+                    opcoesContainer.appendChild(div);
+                });
+            } else {
+                opcoesContainerBox.style.display = 'none';
             }
 
             // 🔥 CALCULAR O PREÇO INICIAL (Agora sem exibir "Preço unitário")
             atualizarPrecoECalculadora(1);
 
-            setTimeout(() => { 
-                document.querySelectorAll('#modalGallery img').forEach(img => { 
-                    img.onclick = (e) => { 
-                        e.stopPropagation(); 
-                        abrirLightbox(img.src); 
-                    }; 
-                }); 
-            }, 100); 
+            setTimeout(() => {
+                document.querySelectorAll('#modalGallery img').forEach(img => {
+                    img.onclick = (e) => {
+                        e.stopPropagation();
+                        abrirLightbox(img.src);
+                    };
+                });
+            }, 100);
         }
 
         // 🔥 FUNÇÃO QUE CALCULA O PREÇO (Sem a linha do "Preço unitário")
@@ -2740,16 +2837,16 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             const prod = produtoModalAtual;
 
             // Pega as opções selecionadas (se houver)
-            const checkboxes = document.querySelectorAll('#modalOpcoesList input[type="checkbox"]'); 
+            const checkboxes = document.querySelectorAll('#modalOpcoesList input[type="checkbox"]');
             const opcoesSelecionadas = [];
-            checkboxes.forEach(cb => { 
-                if (cb.checked) { 
-                    const preco = cb.getAttribute('data-preco'); 
-                    const nome = cb.nextElementSibling.textContent; 
-                    opcoesSelecionadas.push({ nome, preco }); 
-                } 
+            checkboxes.forEach(cb => {
+                if (cb.checked) {
+                    const preco = cb.getAttribute('data-preco');
+                    const nome = cb.nextElementSibling.textContent;
+                    opcoesSelecionadas.push({ nome, preco });
+                }
             });
-            
+
             // 1. Calcula o preço unitário oficial do produto para esta quantidade
             const precoTexto = calcularPrecoTotal(prod, opcoesSelecionadas, qtd);
             const precoNumerico = parseFloat(precoTexto.replace(',', '.'));
@@ -2762,7 +2859,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             }
 
             // 🔥 REMOVIDO: Não exibe mais o texto "Preço unitário" em nenhuma hipótese
-            document.getElementById('modalPrecoProgressivo').innerHTML = ''; 
+            document.getElementById('modalPrecoProgressivo').innerHTML = '';
 
             // Apenas destaca as linhas da tabela progressiva se existir
             const linhas = document.querySelectorAll('#tabelaPrecosGrid .linha-tabela');
@@ -2788,7 +2885,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         function simularAtacado() {
             const qtdInput = document.getElementById('simuladorQtd');
             const qtd = parseInt(qtdInput.value);
-            
+
             if (!qtd || qtd < 1) {
                 alert('Digite uma quantidade válida.');
                 return;
@@ -2801,10 +2898,10 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             }
 
             // Pega as opções selecionadas
-            const checkboxes = document.querySelectorAll('#modalOpcoesList input[type="checkbox"]'); 
+            const checkboxes = document.querySelectorAll('#modalOpcoesList input[type="checkbox"]');
             const opcoesSelecionadas = [];
             checkboxes.forEach(cb => { if (cb.checked) { const preco = cb.getAttribute('data-preco'); const nome = cb.nextElementSibling.textContent; opcoesSelecionadas.push({ nome, preco }); } });
-            
+
             // Usa a função oficial para calcular o preço unitário na quantidade digitada
             const precoUnitarioTexto = calcularPrecoTotal(prod, opcoesSelecionadas, qtd);
             const precoUnitario = parseFloat(precoUnitarioTexto.replace(',', '.'));
@@ -2831,7 +2928,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         function fecharLightbox() { document.getElementById('lightboxOverlay').classList.remove('active'); }
 
         function renderizarSugestoes(prodId) { const container=document.getElementById('sugestoesGrid'); const prod=dados.produtos.find(p=>p.id===prodId); if(!prod){container.innerHTML='';return;} let sugestoes = dados.produtos.filter(p=>p.id!==prodId&&p.categoriaId===prod.categoriaId&&isEmEstoque(p)).slice(0,3); if (sugestoes.length < 2) { sugestoes = dados.produtos.filter(p=>p.id!==prodId&&isEmEstoque(p)).sort(()=>Math.random()-0.5).slice(0,3); } container.innerHTML=sugestoes.length?sugestoes.map(s=>{const preco=calcularPrecoTotal(s, []) || '0,00'; return`<div class="sugestao-card" onclick="abrirModal('${s.id}')"><img src="${getImagemPrincipal(s)}" loading="lazy"><h5>${s.nome}</h5><div class="preco">R$ ${preco}</div></div>`;}).join(''):'<p style="opacity:0.6;">Nenhum relacionado.</p>'; }
-        
+
         function tipoItemCarrinhoGudyx(item) {
             const prod = dados.produtos.find(p => p.id === item.id);
             if (!prod) return 'produtos';
@@ -2858,24 +2955,8 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
 
         function finalizarServicosDigitaisGudyx() {
             if (!carrinho.length) return;
-            let total = 0;
-            let msg = '*Gudyx Custom - Solicitação de serviço digital*\\n\\n';
-            carrinho.forEach(item => {
-                let val = parseFloat(String(item.preco || '0').replace(',', '.'));
-                if (isNaN(val)) val = 0;
-                total += val * item.quantidade;
-                msg += `💻 *${item.nome}* - ${item.quantidade}x - R$ ${item.preco || '0,00'}\\n`;
-            });
-            if (cupomAtual) {
-                if (cupomAtual.tipo === 'percentual') total *= (1 - cupomAtual.valor / 100);
-                else total = Math.max(0, total - cupomAtual.valor);
-                msg += `💳 Cupom ${cupomAtual.codigo}\\n`;
-            }
-            msg += `\\n💰 *Total estimado: R$ ${total.toFixed(2)}*\\n`;
-            msg += '📲 *Atendimento:* online pelo WhatsApp\\n';
-            msg += '\\nOlá! Quero solicitar estes serviços e combinar briefing, prazo e formato final.';
-            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`, '_blank');
-            fecharDrawer();
+            const msg = gxBuildOrderMessage('Gudyx Custom — Solicitação de serviços');
+            gxOpenWhatsApp(msg);
         }
 
         function abrirModalAgendamento() {
@@ -2885,6 +2966,9 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             if (info && carrinho.some(i => tipoItemCarrinhoGudyx(i) === 'servicos')) {
                 info.textContent = '📦 A data abaixo é somente para retirada dos itens físicos. Os serviços digitais serão combinados pelo WhatsApp.';
             }
+            document.getElementById('gxCheckoutError').hidden = true;
+            document.getElementById('gxCheckoutResult').hidden = true;
+            document.getElementById('gxCheckoutLink').hidden = true;
             gerarOpcoesAgendamento();
         }
         function fecharModalAgendamento() { document.getElementById('agendamentoModal').classList.remove('active'); }
@@ -2900,88 +2984,55 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
                 dataSelect.innerHTML = '';
                 for(let d = new Date(dataInicio); d <= dataFim; d.setDate(d.getDate() + 1)) { if (d.getDay() === 0 || d.getDay() === 6) continue; const dia = String(d.getDate()).padStart(2, '0'); const mes = String(d.getMonth() + 1).padStart(2, '0'); const ano = d.getFullYear(); const diaSemana = ['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'][d.getDay()]; const option = document.createElement('option'); option.value = `${ano}-${mes}-${dia}`; option.textContent = `${dia}/${mes}/${ano} (${diaSemana})`; dataSelect.appendChild(option); }
                 horaSelect.innerHTML = ''; for (let h = 9; h <= 18; h++) { const horaStr = String(h).padStart(2, '0') + ':00'; const option = document.createElement('option'); option.value = horaStr; option.textContent = horaStr; horaSelect.appendChild(option); }
-            } catch(e) { console.error(e); infoPrazo.textContent = '❌ Erro ao carregar datas. Tente novamente.'; }
+            } catch(e) { console.error(e); infoPrazo.textContent = 'Não foi possível carregar as datas. Toque em Tentar novamente.'; }
         }
 
-        function enviarPedidoComAgendamento() {
-            const nome = document.getElementById('clienteNome').value.trim();
-            const telefone = document.getElementById('clienteWhatsApp').value.trim();
-            const data = document.getElementById('dataRetirada').value;
-            const hora = document.getElementById('horaRetirada').value;
-
-            if(!nome || !telefone) return alert('Por favor, preencha seu Nome e WhatsApp.');
-            if(!data || !hora) return alert('Por favor, selecione a data e o horário de retirada.');
-            if(!carrinho.length) return alert('Seu carrinho está vazio.');
-
-            const dataObj = new Date(data + 'T00:00:00');
-            const diaSemana = ['Domingo','Segunda','Terça','Quarta','Quinta','Sexta','Sábado'][dataObj.getDay()];
-            const dataFormatada = `${diaSemana}, ${dataObj.getDate()}/${dataObj.getMonth()+1}/${dataObj.getFullYear()}`;
-
-            let msg = `*Gudyx Custom - Pedido de ${nome}*\n\n`;
-            let subtotal = 0;
-            const itensPedido = [];
-
-            carrinho.forEach(item => {
-                const unit = gxRefreshCartItemPrice(item);
-                const qtd = Math.max(1, Number(item.quantidade) || 1);
-                const sub = unit * qtd;
-                subtotal += sub;
-
-                msg += `🛒 *${item.nome}*\n`;
-                msg += `Quantidade: ${qtd}\n`;
-                msg += `Valor: ${gxMoney(unit)} cada\n`;
-                msg += `Subtotal: ${gxMoney(sub)}\n`;
-                if(item.observacao) msg += `📝 ${item.observacao}\n`;
-                msg += `\n`;
-
-                itensPedido.push({
-                    nome:item.nome,
-                    quantidade:qtd,
-                    precoUnitario:unit.toFixed(2),
-                    subtotal:sub.toFixed(2),
-                    observacao:item.observacao || '',
-                    imagem:item.imagem
-                });
+        let gxCheckoutSaving = false;
+        let gxLastOrder = null;
+        async function enviarPedidoComAgendamento() {
+            if(gxCheckoutSaving)return;
+            const error=document.getElementById('gxCheckoutError');error.hidden=true;
+            const fail=(message,field)=>{error.hidden=false;error.textContent=message;if(field)document.getElementById(field).focus();};
+            const nome=document.getElementById('clienteNome').value.trim();
+            const telefone=document.getElementById('clienteWhatsApp').value.trim();
+            const phone=telefone.replace(/\D/g,'').replace(/^55(?=\d{10,11}$)/,'');
+            const data=document.getElementById('dataRetirada').value,hora=document.getElementById('horaRetirada').value;
+            if(!nome)return fail('Digite seu nome para continuar.','clienteNome');
+            if(!/^\d{10,11}$/.test(phone))return fail('Digite seu WhatsApp com DDD. Exemplo: (21) 99999-9999.','clienteWhatsApp');
+            if(!data || !hora)return fail('Escolha uma data e um horário para a retirada. Se não aparecerem, toque em Atualizar datas disponíveis.','dataRetirada');
+            if(!carrinho.length)return fail('Seu pedido está vazio. Volte ao catálogo para escolher os itens.');
+            const requested=new Date(data+'T00:00:00');
+            if(Number.isNaN(requested.getTime()))return fail('Escolha uma data válida.','dataRetirada');
+            const pickup=requested.toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'2-digit',year:'numeric'})+' às '+hora;
+            const itens=carrinho.map(item=>{
+                const unit=gxRefreshCartItemPrice(item);
+                return {nome:item.nome,quantidade:item.quantidade,precoUnitario:unit.toFixed(2),subtotal:(unit*item.quantidade).toFixed(2),observacao:[item.opcoes?.length?'Adicionais: '+item.opcoes.map(o=>o.nome).join(', '):'',item.observacao || ''].filter(Boolean).join('\n'),imagem:item.imagem || ''};
             });
-
-            const total = gxApplyCoupon(subtotal);
-
-            if(cupomAtual) {
-                msg += `🎟️ Cupom: ${cupomAtual.codigo}\n`;
-                msg += `Subtotal: ${gxMoney(subtotal)}\n`;
-            }
-
-            msg += `\n💰 *Total: ${gxMoney(total)}*\n`;
-            msg += `📅 *Retirada:* ${dataFormatada} às ${hora}\n`;
-            msg += `📍 *Local:* Duque de Caxias - RJ\n`;
-            msg += `\nAguardo a confirmação do meu pedido! 😊`;
-
-            const pedido = {
-                clienteNome:nome,
-                clienteTelefone:telefone,
-                itens:itensPedido,
-                subtotal:Number(subtotal.toFixed(2)),
-                total:Number(total.toFixed(2)),
-                dataRetirada:data,
-                horaRetirada:hora,
-                cupom:cupomAtual ? cupomAtual.codigo : null,
-                status:'Aguardando confirmação',
-                statusPedido:'Novo',
-                statusPagamento:'Pendente',
-                origem:'catalogo',
-                timestamp:firebase.firestore.FieldValue.serverTimestamp()
-            };
-
-            db.collection('pedidos').add(pedido)
-                .then(() => limparCarrinho())
-                .catch(err => console.error('Erro ao salvar pedido:', err));
-
-            fecharModalAgendamento();
-            fecharDrawer();
-            window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(msg)}`,'_blank');
-            playVictorySound();
-            confetti({particleCount:200,spread:100,origin:{y:0.5}});
+            const subtotal=gxCartSubtotal(),total=gxApplyCoupon(subtotal);
+            const snapshot=JSON.stringify({nome,phone,data,hora,itens,total,cupom:cupomAtual?.codigo || null});
+            const message=gxBuildOrderMessage('Gudyx Custom — Pedido de '+nome,'',pickup);
+            const link=document.getElementById('gxCheckoutLink');
+            const button=document.getElementById('gxCheckoutSend');
+            gxCheckoutSaving=true;button.disabled=true;button.textContent='Preparando seu pedido…';
+            // O ID é escolhido antes da gravação: repetir uma tentativa incerta não duplica o pedido.
+            if(!gxLastOrder || gxLastOrder.snapshot!==snapshot)gxLastOrder={snapshot,ref:db.collection('pedidos').doc(),saved:false};
+            const pending=gxLastOrder;
+            try {
+                if(!pending.saved) {
+                    await pending.ref.set({clienteNome:nome,clienteTelefone:telefone,itens,subtotal:Number(subtotal.toFixed(2)),total:Number(total.toFixed(2)),dataRetirada:data,horaRetirada:hora,cupom:cupomAtual?.codigo || null,status:'Aguardando confirmação',statusPedido:'Novo',statusPagamento:'Pendente',origem:'catalogo',timestamp:firebase.firestore.FieldValue.serverTimestamp()});
+                    pending.saved=true;
+                }
+                link.href='https://wa.me/'+WA_NUMBER+'?text='+encodeURIComponent(message);link.hidden=false;
+                const result=document.getElementById('gxCheckoutResult');result.hidden=false;result.textContent='Pedido registrado para confirmação. Agora abra o WhatsApp e envie a mensagem para a Gudyx. O pagamento e a retirada serão confirmados no atendimento.';
+                // Link explícito funciona mesmo quando o navegador bloqueia abas abertas após uma espera.
+                link.focus({preventScroll:true});link.scrollIntoView({block:'nearest'});
+                const opened=window.open(link.href,'_blank');if(opened)opened.opener=null;
+            } catch(err) {
+                console.error('Erro ao preparar pedido:',err);
+                fail('Não foi possível registrar agora. Seus itens continuam no pedido. Tente novamente.');
+            } finally { gxCheckoutSaving=false;button.disabled=false;button.textContent=pending.saved?'Abrir pedido no WhatsApp':'Tentar novamente'; }
         }
+
 
         function abrirComoFunciona() { document.getElementById('comoFuncionaModal').classList.add('active'); }
         function fecharComoFunciona() { document.getElementById('comoFuncionaModal').classList.remove('active'); }
@@ -3019,22 +3070,24 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         function carregarMaisVendidos(){const grid=document.getElementById('maisVendidosGrid');grid.innerHTML='';const top=[...dados.produtos].sort((a,b)=>(b.cliques||0)-(a.cliques||0)).slice(0,5);if(!top.length){grid.innerHTML='<p style="text-align:center;">Sem dados.</p>';return;}top.forEach((p,i)=>{const card=document.createElement('div');card.className='card-vendido';card.onclick=()=>abrirModal(p.id);
         const precoVendido = calcularPrecoTotal(p, []) || '0,00';
         card.innerHTML=`${i<3?'<div class="fire-badge-mini">HOT</div>':''}<img src="${getImagemPrincipal(p)}" style="width:60px;height:60px;border-radius:50%;object-fit:cover;" loading="lazy"><h4>${p.nome}</h4><div class="preco">R$ ${precoVendido}</div>`;grid.appendChild(card);});}
-        function buscaGlobal() { const term = document.getElementById('searchGlobal').value.toLowerCase().trim(); if (term === 'caderno') { document.body.classList.add('festa'); confetti({particleCount:200,spread:100}); falarMascote('🎉 Achou o easter egg do caderno!'); setTimeout(()=>document.body.classList.remove('festa'),3000); return; } if (term === 'desconto') { cupomAtual = {codigo:'SECRETO',tipo:'percentual',valor:15,descricao:'15% OFF easter egg'}; salvarCarrinho(); falarMascote('🎉 Cupom secreto de 15% aplicado!'); return; } if (term === 'festa') { document.body.classList.add('festa'); confetti({particleCount:500,spread:180}); setTimeout(()=>document.body.classList.remove('festa'),5000); return; } if (term.length < 2) return; const resultados = dados.produtos.filter(p => p.nome.toLowerCase().includes(term) || (p.descricao||'').toLowerCase().includes(term)); if (resultados.length === 0) { alert('Nenhum produto encontrado.'); return; } navegarPara('produtosScreen'); carregarCategorias('produtos'); const container = document.getElementById('produtosProdutosContainer'); container.innerHTML = ''; container.style.display = 'grid'; container.className = 'produtos-grid'; resultados.forEach(prod => { renderizarCardProduto(prod, container); }); }
+        function buscaGlobal() { gxListLimits.global=24; gxRenderHomeSearch(); }
+
+
         function carregarAtalhos() { const container = document.getElementById('atalhosContainer'); container.innerHTML = ''; const nomes = ['Caixas', 'Imãs', 'Adesivos', 'Displays', 'Cards']; nomes.forEach(nome => { const cat = dados.categorias.find(c => c.nome.toLowerCase().includes(nome.toLowerCase())); if (cat) { const btn = document.createElement('button'); btn.className = 'atalho-btn'; btn.textContent = cat.nome; btn.onclick = () => { navegarPara('produtosScreen'); carregarCategorias('produtos'); setTimeout(() => selecionarCategoria('produtos', cat.id), 200); }; container.appendChild(btn); } }); }
         function carregarDepoimentos() { const container = document.getElementById('depoimentosGrid'); container.innerHTML = ''; carregarDepoimentosFirebase(); }
         function carregarDepoimentosFirebase() {
             const container = document.getElementById('depoimentosGrid');
             db.collection('avaliacoes').where('aprovado', '==', true).limit(5).get().then(snapshot => {
-                if (snapshot.empty) { 
-                    container.innerHTML = `<div class="depoimento-card"><div class="estrelas">★★★★★</div><div class="texto">"A caixa personalizada ficou perfeita!"</div><div class="autor">— Maria S.</div></div><div class="depoimento-card"><div class="estrelas">★★★★★</div><div class="texto">"Atendimento rápido e produto de qualidade!"</div><div class="autor">— João P.</div></div>`; 
-                    return; 
+                if (snapshot.empty) {
+                    container.innerHTML = `<div class="depoimento-card"><div class="estrelas">★★★★★</div><div class="texto">"A caixa personalizada ficou perfeita!"</div><div class="autor">— Maria S.</div></div><div class="depoimento-card"><div class="estrelas">★★★★★</div><div class="texto">"Atendimento rápido e produto de qualidade!"</div><div class="autor">— João P.</div></div>`;
+                    return;
                 }
-                let html = ''; 
-                snapshot.forEach(doc => { 
-                    const av = doc.data(); 
-                    const estrelas = '★'.repeat(av.nota) + '☆'.repeat(5 - av.nota); 
-                    html += `<div class="depoimento-card"><div class="estrelas">${estrelas}</div><div class="texto">"${av.comentario || 'Ótima experiência!'}"</div><div class="autor">— ${av.autor || 'Cliente'}</div></div>`; 
-                }); 
+                let html = '';
+                snapshot.forEach(doc => {
+                    const av = doc.data();
+                    const estrelas = '★'.repeat(av.nota) + '☆'.repeat(5 - av.nota);
+                    html += `<div class="depoimento-card"><div class="estrelas">${estrelas}</div><div class="texto">"${av.comentario || 'Ótima experiência!'}"</div><div class="autor">— ${av.autor || 'Cliente'}</div></div>`;
+                });
                 container.innerHTML = html;
             }).catch(err => {
                 console.error("Erro ao carregar avaliações (Ignorado):", err);
@@ -3046,134 +3099,149 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         function verificarRetorno() { const ultimaVisita = localStorage.getItem('gudyx_ultima_visita'); const agora = Date.now(); if (ultimaVisita && (agora - parseInt(ultimaVisita)) > 86400000) { setTimeout(() => falarMascote('Que bom te ver de novo! 😍'), 4000); document.getElementById('badgeVip').style.display = 'inline-block'; } localStorage.setItem('gudyx_ultima_visita', agora.toString()); }
 
         let categoriaSelecionada=null;
+        function gxTypeFor(prod) { return dados.categorias.find(c=>c.id===prod.categoriaId)?.tipo === 'servicos' ? 'servicos' : 'produtos'; }
+        function gxMatches(prod,query) {
+            const category=dados.categorias.find(c=>c.id===prod.categoriaId);
+            const text=gxNormalize([prod.nome,category?.nome].join(' '));
+            return gxNormalize(query).split(/\s+/).filter(Boolean).every(word=>text.includes(word));
+        }
+        function gxEmpty(container,title,message,action) {
+            const box=document.createElement('div');box.className='gx-empty';
+            const strong=document.createElement('strong');strong.textContent=title;
+            const p=document.createElement('p');p.textContent=message;box.append(strong,p);
+            if(action){const button=document.createElement('button');button.type='button';button.className='gx-secondary';button.textContent=action.label;button.onclick=action.run;box.append(button);}
+            container.append(box);
+        }
+        function gxRenderHome() {
+            const status=document.getElementById('gxCatalogStatus');
+            if(!status)return;
+            status.replaceChildren(); status.hidden=gxCatalogStatus==='ready' && dados.produtos.length>0;
+            if(!status.hidden) {
+                const text=document.createElement('p');
+                text.textContent=gxCatalogStatus==='loading'?'Carregando o catálogo…':gxCatalogStatus==='error'?'Não foi possível carregar o catálogo. Tente novamente ou peça ajuda pelo WhatsApp.':'Estamos atualizando os itens do catálogo. Fale com a Gudyx para consultar.';
+                status.append(text);
+                if(gxCatalogStatus==='error'){const retry=document.createElement('button');retry.type='button';retry.className='gx-secondary';retry.textContent='Tentar novamente';retry.onclick=()=>{gxCatalogStatus='loading';gxRenderHome();iniciarCatalogo();};status.append(retry);}
+            }
+            for(const type of ['produtos','servicos']) {
+                const container=document.getElementById(type==='produtos'?'gxHomeProductCategories':'gxHomeServiceCategories');
+                container.replaceChildren();
+                const cats=dados.categorias.filter(c=>c.tipo===type);
+                cats.forEach(cat=>{
+                    const count=dados.produtos.filter(p=>p.categoriaId===cat.id).length;
+                    if(!count)return;
+                    const button=document.createElement('button');button.type='button';button.className='gx-category';
+                    if(cat.imagem){const img=document.createElement('img');img.src=cat.imagem;img.alt='';img.loading='lazy';button.append(img);}
+                    else {const icon=document.createElement('span');icon.className='gx-category-icon';icon.textContent=type==='produtos'?'✦':'✎';icon.setAttribute('aria-hidden','true');button.append(icon);}
+                    const title=document.createElement('b');title.textContent=cat.nome;
+                    const info=document.createElement('small');info.textContent=count+' '+(count===1?'opção':'opções');button.append(title,info);
+                    button.onclick=()=>selecionarCategoria(type,cat.id);container.append(button);
+                });
+                document.getElementById(type==='produtos'?'gxHomeProducts':'gxHomeServices').hidden=!container.childElementCount || !!document.getElementById('searchGlobal').value.trim();
+            }
+            gxRenderHomeSearch();
+        }
+        function gxRenderHomeSearch() {
+            const query=document.getElementById('searchGlobal').value.trim();
+            const section=document.getElementById('gxHomeSearch');
+            section.hidden=!query;
+            if(!query) {
+                ['gxHomeProducts','gxHomeServices'].forEach(id=>{const el=document.getElementById(id);el.hidden=!el.querySelector('.gx-category-grid').childElementCount;});return;
+            }
+            document.getElementById('gxHomeProducts').hidden=true;document.getElementById('gxHomeServices').hidden=true;
+            const items=dados.produtos.filter(p=>gxMatches(p,query));
+            const container=document.getElementById('gxHomeResults');container.replaceChildren();
+            document.getElementById('gxHomeSearchTitle').textContent='Resultado da busca';
+            document.getElementById('gxHomeSearchCount').textContent=items.length+' '+(items.length===1?'item encontrado':'itens encontrados');
+            items.slice(0,gxListLimits.global).forEach((prod,index)=>renderizarCardProduto(prod,container,index));
+            if(!items.length)gxEmpty(container,'Nenhum item encontrado','Tente uma palavra mais simples, como “adesivo” ou “cartão”.',{label:'Ver as categorias',run:gxLimparBuscaGlobal});
+            gxRenderMore(container,items.length,gxListLimits.global,()=>{gxListLimits.global+=24;gxRenderHomeSearch();});
+        }
+        function gxLimparBuscaGlobal() { clearTimeout(debounceTimerGlobal);document.getElementById('searchGlobal').value='';gxRenderHome();document.getElementById('searchGlobal').focus({preventScroll:true}); }
+        function gxRenderMore(container,total,limit,run) {
+            if(total<=limit)return;
+            const button=document.createElement('button');button.type='button';button.className='gx-secondary';button.style.gridColumn='1 / -1';button.textContent='Mostrar mais itens ('+(total-limit)+' restantes)';button.onclick=run;container.append(button);
+        }
+        function gxRenderActiveList() {
+            const active=document.querySelector('.screen.active')?.id;
+            if(active==='produtosScreen' || active==='servicosScreen')carregarCategorias(active==='produtosScreen'?'produtos':'servicos');
+        }
         function carregarCategorias(tipo) {
-            const container = document.getElementById(tipo === 'produtos' ? 'produtosCategoriasContainer' : 'servicosCategoriasContainer');
-            container.innerHTML = '<p style="text-align:center; opacity:0.7; padding:20px;">🔄 Carregando categorias...</p>';
-            setTimeout(() => {
-                container.innerHTML = '';
-                dados.categorias.filter(c => c.tipo === tipo).forEach(cat => {
-                    const card = document.createElement('div');
-                    card.className = 'categoria-card';
-                    card.innerHTML = `${cat.imagem ? `<img src="${cat.imagem}" class="categoria-img" loading="lazy">` : '<i class="fas fa-folder" style="font-size:3rem;"></i>'}<h4>${cat.nome}</h4>`;
-                    card.onclick = () => selecionarCategoria(tipo, cat.id);
-                    container.appendChild(card);
-                });
-            }, 50);
-        }
-
-        function carregarCategoriaPorHash() {
-            const hash = window.location.hash;
-            if (hash.startsWith('#produtos-categoria-')) {
-                const catId = hash.replace('#produtos-categoria-', '');
-                mostrarTela('produtosScreen');
-                carregarCategorias('produtos');
-                setTimeout(() => selecionarCategoria('produtos', catId), 300);
-            } else if (hash.startsWith('#servicos-categoria-')) {
-                const catId = hash.replace('#servicos-categoria-', '');
-                mostrarTela('servicosScreen');
-                carregarCategorias('servicos');
-                setTimeout(() => selecionarCategoria('servicos', catId), 300);
+            const container=document.getElementById(tipo==='produtos'?'produtosCategoriasContainer':'servicosCategoriasContainer');
+            container.replaceChildren();
+            const cats=dados.categorias.filter(c=>c.tipo===tipo);
+            for(const cat of [{id:null,nome:tipo==='produtos'?'Todos os produtos':'Todos os serviços'},...cats]) {
+                const button=document.createElement('button');button.type='button';button.className='gx-chip';button.textContent=cat.nome;
+                button.setAttribute('aria-pressed',String(cat.id===(categoriaSelecionada?.tipo===tipo?categoriaSelecionada.id:null)));
+                button.onclick=()=>selecionarCategoria(tipo,cat.id);container.append(button);
             }
+            gxRenderList(tipo);
         }
-
-        // 🔥 FUNÇÃO SELECIONAR CATEGORIA CORRIGIDA (COM SCROLL SUAVE ATÉ OS PRODUTOS)
-        function selecionarCategoria(tipo,catId){
-            // 🔥 VIBRAÇÃO TÁTIL AO SELECIONAR UMA CATEGORIA NO MOBILE
-            if (window.innerWidth <= 768 && navigator.vibrate) {
-                navigator.vibrate(10);
-            }
-
-            categoriaSelecionada={tipo,id:catId};
+        function gxRenderList(tipo) {
             const container=document.getElementById(tipo==='produtos'?'produtosProdutosContainer':'servicosProdutosContainer');
-            container.innerHTML=''; 
-            container.style.display='grid'; 
-            container.className='produtos-grid';
-
-            const novaHash = `#${tipo}-categoria-${catId}`;
-            if (window.location.hash !== novaHash) {
-                window.history.pushState({ screen: tipo === 'produtos' ? 'produtosScreen' : 'servicosScreen', categoriaId: catId }, '', novaHash);
+            const input=document.getElementById(tipo==='produtos'?'searchProdutos':'searchServicos');
+            const query=input.value.trim();
+            let items=dados.produtos.filter(p=>gxTypeFor(p)===tipo && (!categoriaSelecionada || categoriaSelecionada.tipo!==tipo || !categoriaSelecionada.id || p.categoriaId===categoriaSelecionada.id) && gxMatches(p,query));
+            if(tipo==='produtos') {
+                const min=document.getElementById('filtroPrecoMin').value,max=document.getElementById('filtroPrecoMax').value;
+                items=items.filter(p=>(min===''||gxResolveProductUnitPrice(p)>=Number(min)) && (max===''||gxResolveProductUnitPrice(p)<=Number(max)));
+                const sort=document.getElementById('filtroOrdenacao').value;
+                if(sort==='menorPreco')items.sort((a,b)=>gxResolveProductUnitPrice(a)-gxResolveProductUnitPrice(b));
+                if(sort==='maiorPreco')items.sort((a,b)=>gxResolveProductUnitPrice(b)-gxResolveProductUnitPrice(a));
+                if(sort==='maisVendidos')items.sort((a,b)=>(b.cliques||0)-(a.cliques||0));
+                if(sort==='nome')items.sort((a,b)=>gxText(a.nome).localeCompare(gxText(b.nome),'pt-BR'));
             }
-
-            const produtosFiltrados = dados.produtos.filter(p=>p.categoriaId===catId);
-
-            if(window.innerWidth <= 768) {
-                let produtosCarregadosMobile = 0;
-                const PRODUTOS_POR_VEZ_MOBILE = 10;
-
-                function carregarLoteMobile() {
-                    const fim = Math.min(produtosCarregadosMobile + PRODUTOS_POR_VEZ_MOBILE, produtosFiltrados.length);
-                    for (let i = produtosCarregadosMobile; i < fim; i++) {
-                        const prod = produtosFiltrados[i];
-                        renderizarCardProduto(prod, container, i);
-                    }
-                    produtosCarregadosMobile = fim;
-                    if (fim >= produtosFiltrados.length) {
-                        window.removeEventListener('scroll', onScrollMobile);
-                        container.removeEventListener('scroll', onScrollMobile);
-                    }
-                }
-
-                function onScrollMobile() {
-                    const rect = container.getBoundingClientRect();
-                    if (rect.bottom <= window.innerHeight + 100) {
-                        carregarLoteMobile();
-                    }
-                }
-
-                carregarLoteMobile();
-                window.addEventListener('scroll', onScrollMobile);
-                container.addEventListener('scroll', onScrollMobile);
-
-                document.getElementById('paginacaoContainer').innerHTML = '';
-
-                // 🔥 CORREÇÃO: Rolar suavemente até o início da lista de produtos
-                setTimeout(() => {
-                    // Garante que o container já carregou os primeiros elementos
-                    if (container.children.length > 0) {
-                        const headerHeight = document.getElementById('stickyCategories')?.offsetHeight || 0;
-                        // Calcula a posição do topo do container menos a altura do header grudado
-                        const scrollY = container.offsetTop - headerHeight - 10;
-                        window.scrollTo({ top: scrollY, behavior: 'smooth' });
-                    }
-                }, 400);
-            } else {
-                produtosFiltrados.forEach((prod, index) => {
-                    renderizarCardProduto(prod, container, index);
-                });
-                if (produtosFiltrados.length > 10) {
-                    const pagContainer = document.getElementById('paginacaoContainer');
-                    pagContainer.innerHTML = `<p style="opacity:0.6; text-align:center;">${produtosFiltrados.length} itens carregados.</p>`;
-                }
-            }
+            container.replaceChildren();container.className='produtos-grid';container.style.display='grid';
+            const title=document.getElementById(tipo==='produtos'?'gxProdutosCount':'gxServicosCount');
+            const cat=dados.categorias.find(c=>c.id===categoriaSelecionada?.id && c.tipo===tipo);
+            title.textContent=(cat?cat.nome+' · ':'')+items.length+' '+(items.length===1?'item':'itens')+(query?' para “'+query+'”':'');
+            items.slice(0,gxListLimits[tipo]).forEach((prod,index)=>renderizarCardProduto(prod,container,index));
+            if(!items.length)gxEmpty(container,gxCatalogStatus==='loading'?'Carregando itens…':'Nenhum item encontrado',gxCatalogStatus==='loading'?'Aguarde um instante.':'Tente outra palavra ou veja todas as categorias.',gxCatalogStatus==='loading'?null:{label:'Ver todos',run:()=>{input.value='';limparFiltros();selecionarCategoria(tipo,null);}});
+            gxRenderMore(container,items.length,gxListLimits[tipo],()=>{gxListLimits[tipo]+=24;gxRenderList(tipo);});
+            document.getElementById('paginacaoContainer').replaceChildren();
+        }
+        function aplicarFiltros() { gxListLimits.produtos=24;gxRenderList('produtos'); }
+        function limparFiltros() { document.getElementById('filtroPrecoMin').value='';document.getElementById('filtroPrecoMax').value='';document.getElementById('filtroOrdenacao').value='relevancia';gxRenderList('produtos'); }
+        function selecionarCategoria(tipo,catId,push=true) {
+            const screen=tipo==='produtos'?'produtosScreen':'servicosScreen';
+            categoriaSelecionada=catId?{tipo,id:catId}:null;
+            document.getElementById(tipo==='produtos'?'searchProdutos':'searchServicos').value='';
+            gxListLimits[tipo]=24;
+            mostrarTela(screen);carregarCategorias(tipo);
+            const hash=catId?'#'+tipo+'-categoria-'+catId:'#'+screen;
+            if(push && window.location.hash!==hash)window.history.pushState({screen,categoriaId:catId},'',hash);
+            window.scrollTo({top:0,behavior:'instant'});
+        }
+        function carregarCategoriaPorHash() { gxRestoreRoute(); }
+        function gxRestoreRoute() {
+            const hash=window.location.hash;
+            const match=hash.match(/^#(produtos|servicos)-categoria-(.+)$/);
+            if(match) {selecionarCategoria(match[1],match[2],false);return;}
+            const id=['homeScreen','produtosScreen','servicosScreen'].includes(hash.slice(1))?hash.slice(1):'homeScreen';
+            mostrarTela(id);categoriaSelecionada=null;
+            if(id==='produtosScreen'||id==='servicosScreen')carregarCategorias(id==='produtosScreen'?'produtos':'servicos');
+            else gxRenderHome();
+        }
+        function renderizarCardProduto(prod,container,index) {
+            const card=document.createElement('article');card.className='produto-card';card.dataset.id=prod.id;
+            const imageButton=document.createElement('button');imageButton.type='button';imageButton.className='gx-product-image';imageButton.setAttribute('aria-label','Ver fotos e detalhes de '+prod.nome);imageButton.onclick=()=>abrirModal(prod.id);
+            const image=document.createElement('img');image.src=getImagemPrincipal(prod);image.alt=prod.nome;image.loading='lazy';imageButton.append(image);
+            const title=document.createElement('h3');title.textContent=prod.nome;
+            const type=document.createElement('span');type.className='gx-product-type';type.textContent=gxTypeFor(prod)==='servicos'?'Serviço · detalhes pelo WhatsApp':'Personalizado · retirada combinada';
+            const price=document.createElement('div');price.className='gx-product-price';price.textContent=gxMoney(gxResolveProductUnitPrice(prod));
+            const each=document.createElement('small');each.textContent='por unidade'+(gxOptionsFor(prod).length?' · adicionais à parte':'');price.append(each);
+            const choose=document.createElement('button');choose.type='button';choose.className='gx-primary';choose.textContent='Escolher';choose.setAttribute('aria-label','Escolher '+prod.nome);choose.onclick=()=>abrirPedidoFacil(prod.id);
+            const details=document.createElement('button');details.type='button';details.className='gx-link';details.textContent='Ver fotos e detalhes';details.onclick=()=>abrirModal(prod.id);
+            card.append(imageButton,title,type,price,choose,details);container.append(card);
         }
 
-        function renderizarCardProduto(prod, container, index) {
-            const card = document.createElement('div'); card.className = 'produto-card'; card.dataset.id = prod.id; card.onclick = (e) => { if (e.target.closest('.btn-add-cart,.btn-wa-card,.btn-favorite')) return; abrirModal(prod.id); };
-            const promo = isPromoActive(prod), estoque = isEmEstoque(prod); const diasDesdeCriacao = prod.dataCriacao ? Math.floor((Date.now() - new Date(prod.dataCriacao).getTime()) / 86400000) : 999;
-            let badges = '';
-            if (prod.tipoItem === 'kit') badges += '<div class="badge-destaque" style="background:#ff8800;">KIT</div>';
-            if (prod.videoUrl) badges += '<div class="badge-video-gudyx"><i class="fas fa-play"></i> VÍDEO</div>';
-            if (promo) badges += '<div class="badge-promo">PROMO</div>'; if (prod.destaque) badges += '<div class="badge-destaque">DESTAQUE</div>';
-            if (!estoque) badges += '<div class="badge-esgotado">ESGOTADO</div>'; if (diasDesdeCriacao < 7) badges += '<div class="badge-novo">NOVO</div>'; if (estoque && getEstoque(prod) <= 5) badges += '<div class="badge-estoque-baixo">Últimas!</div>';
-            
-            const precoCalculado = calcularPrecoTotal(prod, []) || '0,00'; 
-            let precoHtml = promo && prod.precoPromo ? `<div><span class="preco-promo">R$ ${precoCalculado}</span> <span class="preco-atual">R$ ${prod.precoPromo}</span> <span class="flame-icon">🔥</span></div>` : `<div class="preco">R$ ${precoCalculado}</div>`;
-            const fav = favoritos.includes(prod.id) ? 'active' : '', favIcon = favoritos.includes(prod.id) ? 'fas' : 'far';
-            const btnAdd = estoque
-                ? `<button class="btn-add-cart gx-buy-button" type="button" onclick="event.stopPropagation(); abrirPedidoFacil('${prod.id}')" aria-label="Montar pedido de ${prod.nome}"><i class="fas fa-wand-magic-sparkles"></i><span>Fazer pedido fácil</span></button>`
-                : `<button class="btn-add-cart gx-buy-button" type="button" disabled><i class="fas fa-ban"></i><span>Esgotado</span></button>`;
-            const waBtn = `<a href="https://wa.me/${WA_NUMBER}?text=${encodeURIComponent('Olá! Tenho uma dúvida sobre: ' + prod.nome)}" target="_blank" class="btn-wa-card gx-help-button" onclick="event.stopPropagation();" aria-label="Tirar dúvida sobre ${prod.nome} pelo WhatsApp"><i class="fab fa-whatsapp"></i><span>Tirar dúvida</span></a>`;
-            const favBtn = `<button class="btn-favorite ${fav}" data-id="${prod.id}" onclick="event.stopPropagation(); toggleFavorito('${prod.id}')" aria-label="${fav ? 'Remover' : 'Adicionar'} ${prod.nome} dos favoritos"><i class="${favIcon} fa-heart"></i></button>`;
-            const quickView = `<div class="quick-view">Ver detalhes · R$ ${precoCalculado}</div>`;
-            const contador = Math.floor(Math.random() * 5) + 1; const contadorHtml = `<div class="contador-produto">👀 ${contador} ${contador === 1 ? 'pessoa' : 'pessoas'} olhando agora</div>`;
-            card.innerHTML = `${badges}${favBtn}${quickView}${contadorHtml}<img src="${getImagemPrincipal(prod)}" loading="lazy" alt="${prod.nome}"><h5>${prod.nome}</h5>${precoHtml}<button class="gx-details-button" type="button" onclick="event.stopPropagation(); abrirModal('${prod.id}')"><i class="fas fa-eye"></i><span>Ver detalhes</span></button><div class="botoes-lista">${btnAdd} ${waBtn}</div>`;
-            container.appendChild(card);
-        }
+
         function alternarVisualizacao(modo){viewMode=modo;document.getElementById('viewGrid').classList.toggle('active',modo==='grid');document.getElementById('viewList').classList.toggle('active',modo==='lista');if(categoriaSelecionada)selecionarCategoria(categoriaSelecionada.tipo,categoriaSelecionada.id);}
 
         function animarCarrinho(){const f=document.querySelector('.float-cart');f.classList.add('bounce');setTimeout(()=>f.classList.remove('bounce'),600);}
-        function playClickSound(){const ctx=new(window.AudioContext||window.webkitAudioContext)();const o=ctx.createOscillator(),g=ctx.createGain();o.type='sine';o.frequency.setValueAtTime(800,ctx.currentTime);o.frequency.exponentialRampToValueAtTime(1200,ctx.currentTime+0.1);g.gain.setValueAtTime(0.3,ctx.currentTime);g.gain.exponentialRampToValueAtTime(0.01,ctx.currentTime+0.2);o.connect(g);g.connect(ctx.destination);o.start(ctx.currentTime);o.stop(ctx.currentTime+0.2);}
-        function playVictorySound(){const ctx=new(window.AudioContext||window.webkitAudioContext)();[523.25,659.25,783.99,1046.50].forEach((f,i)=>{const o=ctx.createOscillator(),g=ctx.createGain();o.type='triangle';o.frequency.value=f;g.gain.setValueAtTime(0.3,ctx.currentTime+i*0.12);g.gain.exponentialRampToValueAtTime(0.01,ctx.currentTime+i*0.12+0.2);o.connect(g);g.connect(ctx.destination);o.start(ctx.currentTime+i*0.12);o.stop(ctx.currentTime+i*0.12+0.3);});}
+        function playClickSound() {}
+        function playVictorySound() {}
+
+
         let logoCliques=0,logoTimeout;
         document.querySelector('.logo-img').addEventListener('click',function(){logoCliques++;if(logoCliques===1)logoTimeout=setTimeout(()=>logoCliques=0,800);else if(logoCliques===3){clearTimeout(logoTimeout);logoCliques=0;document.body.classList.add('festa');confetti({particleCount:300,spread:120});setTimeout(()=>document.body.classList.remove('festa'),3000);}});
 
@@ -3181,15 +3249,12 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         function debounceBuscarProdutos() { clearTimeout(debounceTimerProd); debounceTimerProd = setTimeout(() => buscarItems('produtos'), 500); }
         function debounceBuscarServicos() { clearTimeout(debounceTimerServ); debounceTimerServ = setTimeout(() => buscarItems('servicos'), 500); }
 
-        function buscarItems(tipo){const term=document.getElementById(tipo==='produtos'?'searchProdutos':'searchServicos').value.toLowerCase();const container=document.getElementById(tipo==='produtos'?'produtosProdutosContainer':'servicosProdutosContainer');if(term==='gudyx'){container.innerHTML='<div class="produto-card" style="grid-column:1/-1;text-align:center;"><img src="https://i.imgur.com/Y5H9zqr.png" style="width:150px;height:150px;margin:0 auto;border-radius:50%;" loading="lazy"><h5>🥚 Ovo Cósmico</h5><div class="preco">R$ 0,01</div></div>';return;}if(!categoriaSelecionada)return;
-        container.innerHTML=dados.produtos.filter(p=>p.categoriaId===categoriaSelecionada.id&&p.nome.toLowerCase().includes(term)).map(p=>{
-            const precoBusca = calcularPrecoTotal(p, []) || '0,00';
-            return `<div class="produto-card" onclick="abrirModal('${p.id}')"><img src="${getImagemPrincipal(p)}" loading="lazy"><h5>${p.nome}</h5><div class="preco">R$ ${precoBusca}</div></div>`;
-        }).join('')||'<p>Nenhum item.</p>';}
+        function buscarItems(tipo) { gxListLimits[tipo]=24; gxRenderList(tipo); }
+
 
         function abrirFAQ(){document.getElementById('faqModal').classList.add('active');}
         function fecharFAQ(e){if(e&&e.target!==e.currentTarget)return;document.getElementById('faqModal').classList.remove('active');}
-        
+
         function abrirModalSobre(){document.getElementById('modalSobre').classList.add('active');}
         function fecharModalSobre(e){if(e&&e.target!==e.currentTarget)return;document.getElementById('modalSobre').classList.remove('active');}
         function abrirModalContato(){document.getElementById('modalContato').classList.add('active');}
@@ -3203,7 +3268,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
         }
 
         (function(){const c=document.getElementById('meteorCanvas'),ctx=c.getContext('2d');let w,h,meteors=[];let animFrameId = null;function resize(){w=c.width=innerWidth;h=c.height=innerHeight;}window.addEventListener('resize',resize);resize();for(let i=0;i<30;i++)meteors.push({x:Math.random()*w,y:Math.random()*h,size:Math.random()*3+1,speed:Math.random()*5+2});function draw(){
-            if(window.innerWidth <= 768){ 
+            if(window.innerWidth <= 768){
                 if(animFrameId) cancelAnimationFrame(animFrameId);
                 ctx.clearRect(0,0,w,h);
                 return;
@@ -3257,6 +3322,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             return carregarDadosFirebase();
         }
 
+        gxInitSimpleCatalog();
         iniciarCatalogo().then(()=>{
             setTimeout(() => { localStorage.removeItem('gudyx_mascote_state'); const wrapper = document.getElementById('mascoteWrapper'); if (wrapper) { wrapper.classList.remove('somiu', 'fugindo', 'voltando'); wrapper.style.display = 'block'; } if (!dados.frases || dados.frases.length === 0) { dados.frases = ['Olá, sou o Gluudyx! ✦', 'Que bom te ver! 🎉', 'Vamos explorar juntos!', 'Curta a Gudyx! 😍']; } setTimeout(() => falarMascote('Oi! Estou de volta! 🚀'), 500); }, 2000);
             contarVisita(); resetarSlider(); carregarMaisVendidos(); carregarAtalhos(); carregarDepoimentos(); carregarInstagram(); verificarRetorno(); verificarAbandono(); iniciarListenerFirebase();
@@ -3265,7 +3331,7 @@ button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,te
             initSwipeFav();
 
             // 🔥 VERIFICAR SE O USUÁRIO CHEGOU POR UM LINK DE CATEGORIA
-            carregarCategoriaPorHash();
+            gxRestoreRoute();
         });
 
         setInterval(() => {
